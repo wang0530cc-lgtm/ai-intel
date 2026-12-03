@@ -1,0 +1,35 @@
+name: Auto Update AI Companion Intel
+
+on:
+  schedule:
+    # 每天北京时间 8:00 - 23:00，每小时整点自动运行一次（UTC 0:00 - 15:00）
+    - cron: "0 0-15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run Intel Updater
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: "gemini-2.5-flash"
+        run: python3 scripts/update_intel.py
+
+      - name: Commit and Push if changed
+        run: |
+          git config user.name "ai-intel-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(intel): auto update data.json"
+            git push
+          fi
