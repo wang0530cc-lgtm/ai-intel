@@ -2,8 +2,8 @@ name: Auto Update AI Companion Intel
 
 on:
   schedule:
-    # 每天北京时间 8:00 - 23:00，每小时整点自动运行一次（UTC 0:00 - 15:00）
-    - cron: "0 0-15 * * *"
+    # 北京时间 8:00 - 23:00 窗口内，每 10 分钟自动运行一次
+    - cron: "*/10 0-15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -35,3 +35,4 @@ jobs:
             git commit -m "chore(intel): auto update data.json"
             git push
           fi
+
