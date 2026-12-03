@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-03T16:55+08:00",
-    "lastChecked": "2026-12-03T16:55+08:00",
+    "lastUpdated": "2026-12-03T16:56+08:00",
+    "lastChecked": "2026-12-03T16:56+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-03T16:55+08:00",
+    "checkedAt": "2026-12-03T16:56+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-03T16:56+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-03T16:55+08:00",
       "text": "第 #5/#0 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -358,7 +362,7 @@
       "line": "组织",
       "product": "Character.AI",
       "region": "美国 / 全球",
-      "status": "待法院批准",
+      "status": "进行中",
       "judgment": "总价超 5200 万美元的拆卖方案已锁定中标方，远低于峰值估值；关键博弈集中在 12/7–8 特拉华破产法院听证会能否批准数据剥离与资产交割条款，预计 12/31 完成交割。",
       "next": {
         "at": "2026-12-07",
@@ -387,6 +391,18 @@
             {
               "label": "Benzinga（12/03）",
               "url": "https://www.benzinga.com"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T16:56+08:00",
+          "atNote": "Wed, 02 Dec 2026 20:03:46 GMT",
+          "text": "Character.ai Announces Successful Completion of Section 363 Sales Auction - character.ai blog（character.ai blog）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "character.ai blog",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZG9saU94UFJRbGZMb2YtQmo1emhJZjZfVDg4NjJfcTFaWktwLTZweENQYUd5YkUxZktlQXlVQklLN2d3LUw5Z05fUzZ2dnF3OFRkSC1HaWhtVThZYnZudllDRnhqUUxBdW4tZU9YUF83aVhUVnlVb09OVmpTMDNFWGk5aG1SUEVhYzB5WTJaTVFwX01ndjhKYkV3bWJYakM4aGc?oc=5"
             }
           ]
         }
