@@ -4,7 +4,6 @@ import json
 import os
 import re
 import sys
-import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -14,7 +13,6 @@ NOW_BJ = datetime.datetime.now(TZ_BJ)
 NOW_STR = NOW_BJ.strftime("%Y-%m-%dT%H:%M+08:00")
 
 REGIONS = ["us", "gb", "jp", "kr", "ca", "au", "sg", "de", "hk", "cn"]
-# 核心监测 App Store ID（可按观察名单继续扩充）
 TRACKED_IOS_APPS = [
     ("Character.AI", "1671705818"),
     ("Talkie", "6740326134"),
@@ -48,7 +46,6 @@ def fetch_url(url: str, timeout: int = 15) -> str:
 
 
 def scan_app_store() -> tuple[dict, list[str]]:
-    """实测 10 区 App Store 存在性，返回 {app_name: '10位状态串'}"""
     ids = ",".join(app_id for _, app_id in TRACKED_IOS_APPS)
     id_to_name = {app_id: name for name, app_id in TRACKED_IOS_APPS}
     matrix = {name: [] for name, _ in TRACKED_IOS_APPS}
@@ -92,12 +89,10 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
     if not api_key:
         raise RuntimeError("未配置 GEMINI_API_KEY")
 
-model_name = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip().removeprefix("models/")
-endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+    model_name = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip().removeprefix("models/")
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
 
-
-
-prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
+    prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
 请根据最新抓取的【10区商店实测数据】和【近48小时新闻线索】，增量更新现有的 `data.json`。
 
 严格遵守以下红线：
