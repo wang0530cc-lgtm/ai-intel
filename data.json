@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-03T16:13+08:00",
-    "lastChecked": "2026-12-03T16:24+08:00",
+    "lastUpdated": "2026-12-03T16:55+08:00",
+    "lastChecked": "2026-12-03T16:55+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "Apple Lookup (10区×83 App) · Google Play (35包) · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-03T16:24+08:00",
+    "checkedAt": "2026-12-03T16:55+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -183,6 +183,42 @@
         "web": "正常",
         "note": "仅中国大陆区运营",
         "checkedAt": "2026-12-03T16:24+08:00"
+      },
+      {
+        "name": "Talkie Lab",
+        "group": "A",
+        "company": "已核监测名单",
+        "v": "0000000000",
+        "play": "待复测",
+        "web": "待复测",
+        "note": "按监测名单自动同步"
+      },
+      {
+        "name": "星野",
+        "group": "A",
+        "company": "已核监测名单",
+        "v": "0000000001",
+        "play": "待复测",
+        "web": "待复测",
+        "note": "按监测名单自动同步"
+      },
+      {
+        "name": "Crack",
+        "group": "A",
+        "company": "已核监测名单",
+        "v": "1101111110",
+        "play": "待复测",
+        "web": "待复测",
+        "note": "按监测名单自动同步"
+      },
+      {
+        "name": "キャラぷ",
+        "group": "A",
+        "company": "已核监测名单",
+        "v": "1010000000",
+        "play": "待复测",
+        "web": "待复测",
+        "note": "按监测名单自动同步"
       }
     ]
   },
@@ -192,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-03T16:55+08:00",
+      "text": "第 #5/#0 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-03T16:24+08:00",
       "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未触发新突发事件"
@@ -214,6 +254,102 @@
     }
   ],
   "events": [
+    {
+      "id": "friend-tolan-prelulu-tea-store",
+      "title": "When a toy becomes a friend: California will pause sales of AI chatbot toys - 23ABC News Bakersfield",
+      "category": "商店变化",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Friend / Tolan / Prelulu / Teasa",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Friend / Tolan / Prelulu / Teasa 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-03T16:55+08:00",
+          "atNote": "Thu, 03 Dec 2026 02:27:17 GMT",
+          "text": "When a toy becomes a friend: California will pause sales of AI chatbot toys - 23ABC News Bakersfield（23ABC News Bakersfield）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "23ABC News Bakersfield",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOG9zXzdSR0E3TTdjeWJfWkQ0Z1d2R3JKNWtzOFRYSW9QRmxnMVJURlhKWmJ2LXNRb0FDYmhyc3ZXQ25fbk4wbDRwZ2xpMW9fMXZ4NDItekQzOWpNN3Jwa1lqU3FOZGRkd1FYYjY4eEgzTWRHNlkzZ09QMGswTzRsUmZQT1dTRERIV0JsZWotYU5nay05RnB4X05JSWw0dl92YVBXMVFMbDR4cnp2REswWHN5TVoxOEdkZWZMUnJvTGRSM3IyVW9rTk5VNUJmQk8zNmVV?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character-ai-store",
+      "title": "Character.AI to Sell Platform, Disney Gets Tech License - Walt Disney (NYSE:DIS) - Benzinga",
+      "category": "商店变化",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Character.AI",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Character.AI 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-03T16:55+08:00",
+          "atNote": "Thu, 03 Dec 2026 02:54:28 GMT",
+          "text": "Character.AI to Sell Platform, Disney Gets Tech License - Walt Disney (NYSE:DIS) - Benzinga（Benzinga）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWlfakJQTEVaR1UwRmFhY2h1RTZCWVZvYXhEb0dJOWMyLTVxUi1EMXk5VHFLQ24zVEJ0UHNzWFQ1QzYwMTVUWThVa3gzVzg1VkpUR19WNjBoYXRVMWRMeVZCS1hGZTdhZlZDZ19PdWN5eUtXajBPWklQNjNRZy1UNlhxRUpPcWRxQTN2VzByUGlzQWtCZ3lKcmxUN2syb1ZFamRYaXZiNlRuVXlwT0VMRWdSNFEtdUZkVkhOd3hNUXE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T16:55+08:00",
+          "atNote": "Wed, 02 Dec 2026 22:25:43 GMT",
+          "text": "Character.ai to sell app and ongoing business for $24.7 million cash - Reuters（Reuters）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T16:55+08:00",
+          "atNote": "Thu, 03 Dec 2026 07:09:40 GMT",
+          "text": "UK parent asks Character.ai judge to protect 15-year-old son's chats in sale - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXNFZ2VJUzBWVmhockQwVTN2LXhJZ1ZTRGtlUFdYLWg0alJqY1JQR0VGbmhRbTBaY3pGRi16YzlNUGktZWhSYktSMWxINFpEMU5UVXZ5YUNIcW9uNDZDS0R5SFNXRzRMS1Z6SDhTUjdTWU12cnQ0MjRudG13VVRXN1NQc1djYlBCb0Y1UTAzT19OcDBhYUltRQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T16:55+08:00",
+          "atNote": "Wed, 02 Dec 2026 23:55:02 GMT",
+          "text": "Character.ai Selects Smirks and Pangs as Platform Buyer - Unite.AI（Unite.AI）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Unite.AI",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdG9wUThaUGliVC1aMWU4XzBMZjBSM190YzdTdVdmS2s5Nk16YUEzQ002R2NpcnNWZ2ozci1zNmRXaFFnRlZlYzFuVHQ2YTB4cjB6ZjNUZEQwd1pNenZ1VHVwQU5oUm9QcDNFbmtFVVBNNzI4MjJTVEdCTFZ2OGQ1UVdNTQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "characterai-363-auction",
       "title": "五千二百万美元落槌：Character.AI 破产拍卖尘埃落定，未成年数据被强行切割",
@@ -256,5 +392,6 @@
         }
       ]
     }
-  ]
+  ],
+  "aliases": {}
 }
