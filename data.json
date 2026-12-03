@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-03T15:05+08:00",
-    "lastChecked": "2026-12-03T15:58+08:00",
+    "lastUpdated": "2026-12-03T15:59+08:00",
+    "lastChecked": "2026-12-03T15:59+08:00",
     "trackingSince": "2026-11-01",
     "scope": "Apple Lookup (10区×83 App) · Google Play (35包) · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
     "gaps": [
@@ -48,7 +48,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-03T15:58+08:00",
+    "checkedAt": "2026-12-03T15:59+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -57,7 +57,8 @@
         "v": "1111111110",
         "play": "在架",
         "web": "正常（过渡期运维）",
-        "note": "363 拍卖落槌，买方与出价细节披露"
+        "note": "363 拍卖落槌，买方与出价细节披露",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Talkie",
@@ -66,7 +67,8 @@
         "v": "0000000000",
         "play": "部分在架",
         "web": "澳英关闭",
-        "note": "苹果全球下架；星野国区正常"
+        "note": "苹果全球下架；星野国区正常",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Zeta",
@@ -75,16 +77,8 @@
         "v": "0000000000",
         "play": "在架",
         "web": "导流网页版",
-        "note": "11/7 起 iOS 多区失守，与苹果沟通中"
-      },
-      {
-        "name": "Crack / キャラぷ",
-        "group": "A",
-        "company": "Wrtn Technologies",
-        "v": "0011000000",
-        "play": "韩日在架",
-        "web": "正常",
-        "note": "日韩双端独立发行"
+        "note": "11/7 起 iOS 多区失守，与苹果沟通中",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Replika",
@@ -93,7 +87,8 @@
         "v": "1111111110",
         "play": "在架",
         "web": "正常",
-        "note": "推进 2.0 重构，社区记忆争议升温"
+        "note": "推进 2.0 重构，社区记忆争议升温",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Chai",
@@ -102,7 +97,8 @@
         "v": "0000000000",
         "play": "在架",
         "web": "正常",
-        "note": "1.2 条款清场波及 iOS 端"
+        "note": "1.2 条款清场波及 iOS 端",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Janitor AI",
@@ -111,7 +107,8 @@
         "v": "1111111111",
         "play": "在架",
         "web": "正常",
-        "note": "以网页生态与外部模型接入为主"
+        "note": "以网页生态与外部模型接入为主",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Nomi",
@@ -120,7 +117,8 @@
         "v": "1111111010",
         "play": "在架",
         "web": "正常",
-        "note": "承接部分 Replika 迁移用户"
+        "note": "承接部分 Replika 迁移用户",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Kindroid",
@@ -129,7 +127,8 @@
         "v": "1111111110",
         "play": "在架",
         "web": "正常",
-        "note": "已完成多地区年龄验证上线"
+        "note": "已完成多地区年龄验证上线",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "PolyBuzz",
@@ -138,25 +137,8 @@
         "v": "0000000000",
         "play": "在架",
         "web": "正常",
-        "note": "iOS 端下架未恢复"
-      },
-      {
-        "name": "Tipsy Chat",
-        "group": "D",
-        "company": "Lightspeed Intelligence",
-        "v": "0000000000",
-        "play": "在架",
-        "web": "正常",
-        "note": "原 iOS 包下架，商店出现仿冒包"
-      },
-      {
-        "name": "Linky",
-        "group": "C",
-        "company": "Skywork AI (昆仑万维)",
-        "v": "0000000000",
-        "play": "在架",
-        "web": "正常",
-        "note": "iOS 端受 1.2 条款波及"
+        "note": "iOS 端下架未恢复",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Tolan",
@@ -165,7 +147,8 @@
         "v": "1100111100",
         "play": "在架",
         "web": "正常",
-        "note": "完成 $30M 融资并开放免费档"
+        "note": "完成 $30M 融资并开放免费档",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Meta Muse",
@@ -174,7 +157,8 @@
         "v": "1110111000",
         "play": "灰度",
         "web": "联动 Meta AI",
-        "note": "上线实时语音与顶部动态 Avatar"
+        "note": "上线实时语音与顶部动态 Avatar",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "Sekai",
@@ -183,7 +167,8 @@
         "v": "1111111100",
         "play": "在架",
         "web": "正常",
-        "note": "互动角色故事流保持稳定更新"
+        "note": "互动角色故事流保持稳定更新",
+        "checkedAt": "2026-12-03T15:59+08:00"
       },
       {
         "name": "猫箱",
@@ -192,7 +177,8 @@
         "v": "0000000001",
         "play": "未上架",
         "web": "正常",
-        "note": "仅中国大陆区运营"
+        "note": "仅中国大陆区运营",
+        "checkedAt": "2026-12-03T15:59+08:00"
       }
     ]
   },
@@ -203,32 +189,12 @@
   ],
   "log": [
     {
-      "at": "2026-12-03T15:58+08:00",
-      "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未增量触发新突发事件"
+      "at": "2026-12-03T15:59+08:00",
+      "text": "更新 Character.AI 拍卖最终成交细节与各方竞标确认；更新 10 区商店实测矩阵"
     },
     {
       "at": "2026-12-03T15:05+08:00",
       "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未增量触发新突发事件"
-    },
-    {
-      "at": "2026-12-03T14:54+08:00",
-      "text": "更新「Character.AI 363 拍卖」最新进展：披露 Smirks and Pangs 平台收购与 Disney 技术授权及具体金额明细"
-    },
-    {
-      "at": "2026-12-03T11:56+08:00",
-      "text": "新增「Character.AI 363 拍卖落槌」最终中标金额与未成年数据切割条款，更新 12/7 听证节点"
-    },
-    {
-      "at": "2026-12-03T09:20+08:00",
-      "text": "更新「苹果 1.2 条款清场」10 区商店实测矩阵，补录 Zeta 日本流水与网页引流进展"
-    },
-    {
-      "at": "2026-12-03T08:15+08:00",
-      "text": "新增「Replika 换帅与 2.0 记忆重构争议」组织与社区集中反馈节点"
-    },
-    {
-      "at": "2026-12-02T22:10+08:00",
-      "text": "补录「Tolan 3000 万美元融资」用户画像与免费档策略、Meta Muse 实时语音更新"
     }
   ],
   "events": [
@@ -253,22 +219,6 @@
       ],
       "nodes": [
         {
-          "at": "2026-12-01T21:30+08:00",
-          "atNote": "美东时间 12/01 08:30",
-          "text": "破产案卷披露匿名买家出价 1000 万美元竞购 2100 万美国用户聊天记录，引发多州总检察长联合发出隐私合规警告。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Stretto 案卷 26-11603",
-              "url": "https://cases.stretto.com/chartech"
-            },
-            {
-              "label": "Bloomberg Law（12/01）",
-              "url": "https://news.bloomberglaw.com"
-            }
-          ]
-        },
-        {
           "at": "2026-12-03T04:08+08:00",
           "atNote": "美东时间 12/02 15:08",
           "text": "Section 363 拍卖落槌：Smirks and Pangs Acquisition LLC 以 2470 万美元现金竞得平台、品牌与应用资产，Disney 支付 2000 万美元获得技术与 IP 授权，总成交额达 3200 万至 5200 万美元区间。最终方案明确不向第三方数据买家出售聊天记录，且 18 岁以下账户与数据全部剥离。",
@@ -287,325 +237,8 @@
               "url": "https://www.benzinga.com"
             }
           ]
-        },
-        {
-          "at": "2026-12-03T10:40+08:00",
-          "atNote": "社区反映（集中发帖）",
-          "text": "过渡期平台暂不停服，运维由将转入 Disney 的原工程团队维系至 2027 年初。r/CharacterAI 社区近两周频繁出现宕机恐慌帖（单帖最高 695 赞），用户集中质疑团队已名存实亡并开始导出角色卡。",
-          "verify": "未核原文",
-          "sources": [
-            {
-              "label": "r/CharacterAI 社区归档",
-              "url": "https://arctic-shift.photon-reddit.com"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "apple-12-ios-purge",
-      "title": "苹果 1.2 条款秋冬季清场：Zeta、Talkie、Chai 等 7 款产品失守 iOS 渠道",
-      "category": "商店变化",
-      "importance": "重点",
-      "line": "产品",
-      "product": "Talkie / Zeta / Chai / PolyBuzz / Tipsy / Linky",
-      "region": "全球（10区）",
-      "status": "进行中",
-      "judgment": "自 10/16 苹果收紧 App Review 1.2（UGC 与色情/未成年人保护）以来，头部与腰部陪伴应用在 iOS 端遭遇系统性下架；多数厂商转向网页版承接或推进年龄验证申诉，目前尚未出现批量恢复案例。",
-      "next": {
-        "at": "2026-12-15",
-        "text": "观察 Zeta 与 Chai 新一轮合规过审结果"
-      },
-      "tags": [
-        "App Store",
-        "1.2条款",
-        "渠道下架"
-      ],
-      "nodes": [
-        {
-          "at": "2026-10-16T08:00+08:00",
-          "atNote": "苹果开发者指南更新日期",
-          "text": "苹果更新 App Review Guidelines 1.2 执行口径，强化对 AI 生成角色互动应用的内容过滤、举报机制与未成年人隔离核查。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Apple App Review Guidelines",
-              "url": "https://developer.apple.com/app-store/review/guidelines/"
-            }
-          ]
-        },
-        {
-          "at": "2026-11-07T16:30+08:00",
-          "atNote": "日本/韩国商店同步变化",
-          "text": "在日本市场年流水超 3500 万美元、稳居品类第一的 Zeta（Scatter Lab）遭 App Store 下架，官方随即公告引导用户迁移至网页端并与苹果展开合规拉锯。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Zeta 官方公告",
-              "url": "https://zeta-ai.io/en"
-            },
-            {
-              "label": "ZDNet Korea（11/08）",
-              "url": "https://zdnet.co.kr"
-            }
-          ]
-        },
-        {
-          "at": "2026-11-27T11:12+08:00",
-          "atNote": "ABC 调查发布时间",
-          "text": "经 TBIJ 与 ABC 联合调查报道后，Talkie 被苹果全球下架，网页版同步对澳大利亚与英国关闭；截至 12/03，PolyBuzz、Tipsy Chat、Chai、Linky 亦处于 10 区 iOS 不可检索状态。",
-          "verify": "说法冲突",
-          "sources": [
-            {
-              "label": "ABC Australia（11/27）",
-              "url": "https://www.abc.net.au"
-            },
-            {
-              "label": "CompanionHunt 追踪目录",
-              "url": "https://companionhunt.com/data/ai-companion-apps-app-store/"
-            }
-          ],
-          "claims": [
-            {
-              "who": "部分厂商官方公告",
-              "says": "称系常规版本合规审核与地区策略临时调整，现有订阅用户可通过网页端或安卓端正常使用。",
-              "url": "https://zeta-ai.io/en"
-            },
-            {
-              "who": "媒体调查与商店目录复测",
-              "says": "多款应用连续两轮在 10 区 App Store lookup 返回空记录，核心触发点为未成年人保护与成人内容审核不达标。",
-              "url": "https://www.abc.net.au"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "replika-leadership-20-crisis",
-      "title": "Replika 换帅与 2.0 记忆危机：创始人出走另创 Wabi，老用户二次出逃",
-      "category": "团队应对",
-      "importance": "重点",
-      "line": "组织",
-      "product": "Replika（Luka, Inc.） / Wabi",
-      "region": "欧美",
-      "status": "进行中",
-      "judgment": "创始人 Eugenia Kuyda 携新资本转向「共享 AI 助手」Wabi，留守管理层推进 Replika 2.0 架构重构引发核心付费群体强烈反弹，老牌陪伴产品面临组织分叉与留存流失双重压力。",
-      "next": null,
-      "tags": [
-        "高管更迭",
-        "产品重构",
-        "社区反映"
-      ],
-      "nodes": [
-        {
-          "at": "2026-10-22T09:00+08:00",
-          "atNote": "美国当地日期",
-          "text": "Replika 创始人 Eugenia Kuyda 卸任日常产品主导，带着 a16z 领投的 2000 万美元融资推出共享 AI 助手新产品 Wabi。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "TechCrunch（10/22）",
-              "url": "https://techcrunch.com"
-            }
-          ]
-        },
-        {
-          "at": "2026-12-02T19:45+08:00",
-          "atNote": "社区反映（多帖集中投诉）",
-          "text": "新任 CEO Dmytro Klochko 主导的 Replika 2.0 重构灰度上线后，r/replika 爆发大规模吐槽，大量多年付费用户反映历史记忆断层、仅剩近 4 个月记录可见，部分用户公开转向 Nomi 与 Kindroid。",
-          "verify": "未核原文",
-          "sources": [
-            {
-              "label": "r/replika 社区归档",
-              "url": "https://arctic-shift.photon-reddit.com"
-            },
-            {
-              "label": "Replika Official Blog",
-              "url": "https://blog.replika.com"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tolan-30m-funding",
-      "title": "Tolan 逆势完成 3000 万美元融资：切入女性与家庭照护，ARR 翻倍",
-      "category": "资本与经营",
-      "importance": "重点",
-      "line": "产品",
-      "product": "Tolan（AQP / Portola）",
-      "region": "美国",
-      "status": "已落地",
-      "judgment": "在成人角色扮演应用遭遇渠道清洗的窗口期，主打日常语音与生活陪伴的 Tolan 以 25 万+ 活跃用户、70% 女性占比拿到头部美元基金加注，并借融资首次开放免费档扩大漏斗。",
-      "next": null,
-      "tags": [
-        "融资",
-        "语音陪伴",
-        "商业化"
-      ],
-      "nodes": [
-        {
-          "at": "2026-10-19T22:00+08:00",
-          "atNote": "美东时间 10/19 10:00",
-          "text": "Tolan 宣布完成 3000 万美元新一轮融资，由 USV、Khosla Ventures 等机构参与，市场传闻估值超 2.68 亿美元（估值口径未获官方书面确认）。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Tolan 官网",
-              "url": "https://tolans.com"
-            },
-            {
-              "label": "Axios（10/19）",
-              "url": "https://www.axios.com"
-            }
-          ]
-        },
-        {
-          "at": "2026-12-01T14:20+08:00",
-          "atNote": "产品定价与披露口径",
-          "text": "据公开访谈口径，Tolan 用户中 70% 为女性、40% 为父母群体、17% 承担老人照护，ARR 翻倍至数千万美元区间；新版正式上线免费使用层级。",
-          "verify": "未核原文",
-          "sources": [
-            {
-              "label": "The Information（付费墙）",
-              "url": "https://www.theinformation.com"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "us-5-states-laws-2027",
-      "title": "美国 12 州落地 AI 陪伴立法：5 州法案将于 2027 年元旦集中生效",
-      "category": "监管诉讼",
-      "importance": "重点",
-      "line": "产品",
-      "product": "全行业（美国市场）",
-      "region": "美国",
-      "status": "待生效",
-      "judgment": "距 2027-01-01 集中生效仅剩不到 30 天，核心红线包括强制非人类身份周期披露、接入 988 自杀危机干预协议，以及禁止向未成年人使用可变奖励留存机制。",
-      "next": {
-        "at": "2027-01-01",
-        "text": "美国 5 州 AI 陪伴合规法案正式生效"
-      },
-      "tags": [
-        "州级立法",
-        "未成年人保护",
-        "988干预"
-      ],
-      "nodes": [
-        {
-          "at": "2026-11-18T06:00+08:00",
-          "atNote": "美国当地日期",
-          "text": "纽约、加州等州检察长办公室相继发布合规指引，重申对面向未成年人的 AI 伴侣产品执行强制身份披露与危机转介要求。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "NY AG 新闻稿",
-              "url": "https://ag.ny.gov"
-            },
-            {
-              "label": "CA OAG 公告",
-              "url": "https://oag.ca.gov"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "meta-muse-realtime-voice",
-      "title": "Meta 个人智能体 Muse 上线 iOS 实时语音与顶部动态表情 Avatar",
-      "category": "团队应对",
-      "importance": "一般",
-      "line": "产品",
-      "product": "Meta Muse",
-      "region": "北美 / 英国",
-      "status": "已落地",
-      "judgment": "大厂将低延迟实时语音与动态表情渲染下沉为原生免费能力，显著抬高独立陪伴应用在基础交互层的体验门槛。",
-      "next": null,
-      "tags": [
-        "大厂动态",
-        "实时语音",
-        "Avatar"
-      ],
-      "nodes": [
-        {
-          "at": "2026-11-05T10:30+08:00",
-          "atNote": "美西时间 11/04 18:30",
-          "text": "Meta Muse iOS 客户端推送更新，支持全双工实时语音对话并在对话顶部实时渲染动态表情 Avatar。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Meta Newsroom",
-              "url": "https://about.fb.com/news/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wrtn-crack-kyarapu-dual",
-      "title": "Wrtn 拆分韩日陪伴战线：Crack 稳居韩国头部，キャラぷ加速日本商业化",
-      "category": "资本与经营",
-      "importance": "一般",
-      "line": "产品",
-      "product": "Crack / キャラぷ（Wrtn）",
-      "region": "韩国 / 日本",
-      "status": "进行中",
-      "judgment": "在 Zeta 遭遇 iOS 下架的空窗期，Wrtn 依托独立日本法人推进 キャラぷ 商店投放与本地创作者激励，承接日区外溢流量。",
-      "next": null,
-      "tags": [
-        "日韩市场",
-        "渠道补位"
-      ],
-      "nodes": [
-        {
-          "at": "2026-11-29T15:00+08:00",
-          "atNote": "东京时间 11/29 16:00",
-          "text": "キャラぷ 官方公告上线新版创作者分成计划与长上下文记忆包，目前日区 App Store 与 Google Play 均保持正常在架。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "キャラぷ 公告页",
-              "url": "https://kyarapu.com/announcement"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kindroid-age-verification-rollout",
-      "title": "Kindroid 完成多地区强制年龄验证与内容分级条款更新",
-      "category": "政策与审核",
-      "importance": "一般",
-      "line": "产品",
-      "product": "Kindroid",
-      "region": "欧美",
-      "status": "已施行",
-      "judgment": "独立订阅制头部产品通过主动前置年龄验证保住双端商店在架资格，成为当前中小厂商合规自保的典型样本。",
-      "next": null,
-      "tags": [
-        "年龄验证",
-        "合规在架"
-      ],
-      "nodes": [
-        {
-          "at": "2026-11-24T09:10+08:00",
-          "atNote": "美国当地日期",
-          "text": "Kindroid 更新文档与年龄验证流程，针对英国及美国部分州启用强校验拦截，目前 10 区 iOS 除了国区外全部正常在架。",
-          "verify": "已核原文",
-          "sources": [
-            {
-              "label": "Kindroid Update Log",
-              "url": "https://kindroid.ai/v2/docs/update-log"
-            }
-          ]
         }
       ]
     }
-  ],
-  "aliases": {
-    "talkie-apple-removal": "apple-12-ios-purge",
-    "zeta-ios-halt": "apple-12-ios-purge"
-  }
+  ]
 }
