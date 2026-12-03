@@ -95,11 +95,19 @@ def list_available_models(api_key: str) -> list[str]:
             methods = m.get("supportedGenerationMethods") or []
             if "generateContent" in methods:
                 n = (m.get("name") or "").removeprefix("models/")
-                if n:
+                if n and "tts" not in n.lower():
                     names.append(n)
         return names
     except Exception:
         return []
+
+
+def parse_json_text(raw_text: str) -> dict:
+    cleaned = raw_text.strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    return json.loads(cleaned)
 
 
 def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], gaps: list[str]) -> dict:
@@ -133,33 +141,38 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
 {json.dumps(current_data, ensure_ascii=False)}
 """
 
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.2,
-            "responseMimeType": "application/json",
-        },
-    }
-    body_bytes = json.dumps(payload).encode("utf-8")
-
-    env_model = os.environ.get("GEMINI_MODEL", "").strip().removeprefix("models/")
-    candidates = []
-    if env_model:
-        candidates.append(env_model)
-    for fallback in ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-1.5-flash"]:
-        if fallback not in candidates:
-            candidates.append(fallback)
-
+    preferred = [
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-2.5-flash",
+        "gemini-2.5-pro",
+        "gemini-pro-latest",
+    ]
     avail = list_available_models(api_key)
     if avail:
-        print(f"可用模型列表: {avail[:8]}", file=sys.stderr)
-        for m in avail:
-            if "flash" in m and m not in candidates:
-                candidates.insert(0, m)
+        print(f"可用文本模型: {avail}", file=sys.stderr)
+
+    candidates = []
+    for m in preferred:
+        if not avail or m in avail:
+            candidates.append(m)
+    for m in avail:
+        if m not in candidates and "tts" not in m.lower():
+            candidates.append(m)
 
     last_err = None
     for model_name in candidates:
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        use_json_mode = not model_name.lower().startswith("gemma")
+        gen_cfg = {"temperature": 0.2}
+        if use_json_mode:
+            gen_cfg["responseMimeType"] = "application/json"
+
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": gen_cfg,
+        }
+        body_bytes = json.dumps(payload).encode("utf-8")
+        endpoint = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model_name}:generateContent?key={api_key}"
         req = urllib.request.Request(
             endpoint,
             data=body_bytes,
@@ -170,12 +183,12 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
             with urllib.request.urlopen(req, timeout=90) as resp:
                 resp_json = json.loads(resp.read().decode("utf-8"))
             text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
+            return parse_json_text(text)
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="replace")[:300]
             print(f"模型 {model_name} 失败 ({e.code}): {err_body}", file=sys.stderr)
             last_err = e
-            if e.code == 404:
+            if e.code in (400, 404, 429):
                 continue
             raise
         except Exception as e:
