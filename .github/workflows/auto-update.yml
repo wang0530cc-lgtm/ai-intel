@@ -1,10 +1,9 @@
 name: Auto Update AI Companion Intel
 
 on:
-  schedule:
-    # 北京时间 8:00 - 23:00 窗口内，每 10 分钟自动运行一次
-    - cron: "*/10 0-15 * * *"
   workflow_dispatch:
+  schedule:
+    - cron: '*/10 0-15 * * *'
 
 permissions:
   contents: write
@@ -13,26 +12,24 @@ jobs:
   update-intel:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Run Intel Updater
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-2.5-flash"
-        run: |
-          unset HTTP_PROXY HTTPS_PROXY http_proxy https_proxy ALL_PROXY all_proxy
-          python3 scripts/update_intel.py
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
-      - name: Commit and Push if changed
+      - name: Run slot-aligned intel fetcher
+        run: node scripts/fetch_intel.mjs
+
+      - name: Validate data.json before commit
+        run: node -e "const d=JSON.parse(require('fs').readFileSync('data.json','utf8')); if(!Array.isArray(d.events)) throw new Error('invalid events');"
+
+      - name: Commit and push updated data.json
         run: |
-          git config user.name "ai-intel-bot"
-          git config user.email "bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data.json
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore(intel): auto update data.json"
-            git push
-          fi
-
+          git diff --staged --quiet || git commit -m "chore: update AI companion intel data.json"
+          git push
