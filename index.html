@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 陪伴情报局 · 行业事实监测</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FAF8F4;
+    --paper-alt: #F2EFE9;
+    --ink: #141413;
+    --ink-2: #3A3835;
+    --ink-muted: #6E6A63;
+    --rule: #DCD6CC;
+    --rule-strong: #141413;
+    --accent: #8C1D18;
+    --accent-soft: #F6E9E8;
+    --ok: #1E6B45;
+    --warn: #A15C07;
+    --err: #8C1D18;
+    --font-serif: "Noto Serif SC", "Songti SC", Georgia, serif;
+    --font-sans: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+  [data-theme="dark"] {
+    --paper: #121211;
+    --paper-alt: #1A1917;
+    --ink: #EDEAE3;
+    --ink-2: #C7C2B8;
+    --ink-muted: #8E887E;
+    --rule: #2C2A26;
+    --rule-strong: #EDEAE3;
+    --accent: #D6453D;
+    --accent-soft: #2A1615;
+    --ok: #3EA66E;
+    --warn: #D99B38;
+    --err: #E0524B;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; background: none; border: none; color: inherit; cursor: pointer; }
+
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px 64px; }
+
+  .top-strip {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    padding: 10px 0; border-bottom: 1px solid var(--rule);
+    font-family: var(--font-mono); font-size: 12px; color: var(--ink-muted);
+  }
+  .top-strip .left { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .top-strip .right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .live-dot { display: inline-block; width: 7px; height: 7px; background: var(--accent); margin-right: 6px; vertical-align: middle; }
+  .tool-btn {
+    padding: 3px 8px; border: 1px solid var(--rule); font-family: var(--font-mono); font-size: 11px;
+    color: var(--ink-2); transition: border-color .15s, color .15s;
+  }
+  .tool-btn:hover { border-color: var(--rule-strong); color: var(--ink); }
+
+  .masthead {
+    text-align: center; padding: 26px 0 18px;
+    border-bottom: 3px double var(--rule-strong);
+  }
+  .masthead h1 {
+    font-family: var(--font-serif); font-weight: 900; font-size: 40px; letter-spacing: 0.08em; line-height: 1.15;
+  }
+  .masthead .sub {
+    margin-top: 8px; font-size: 13px; color: var(--ink-muted); letter-spacing: 0.04em;
+  }
+
+  .nav-bar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    border-bottom: 1px solid var(--rule-strong); padding: 10px 0;
+  }
+  .nav-tabs { display: flex; gap: 22px; flex-wrap: wrap; }
+  .nav-tab {
+    font-family: var(--font-serif); font-size: 15px; font-weight: 700; color: var(--ink-muted);
+    padding-bottom: 4px; border-bottom: 2px solid transparent;
+  }
+  .nav-tab.active { color: var(--ink); border-bottom-color: var(--accent); }
+  .nav-tab:hover { color: var(--ink); }
+  .search-box {
+    display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--rule); padding-bottom: 2px;
+  }
+  .search-box input {
+    background: transparent; border: none; outline: none; color: var(--ink);
+    font-size: 13px; width: 200px; font-family: var(--font-sans);
+  }
+  .search-box kbd {
+    font-family: var(--font-mono); font-size: 10px; color: var(--ink-muted);
+    border: 1px solid var(--rule); padding: 0 4px;
+  }
+
+  .radar-strip {
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 12.5px;
+  }
+  .radar-label {
+    font-family: var(--font-mono); font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .radar-item { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .radar-item:hover { text-decoration: underline; }
+  .radar-date { font-family: var(--font-mono); font-weight: 600; color: var(--ink); }
+
+  .front-grid {
+    display: grid; grid-template-columns: 1.55fr 1.05fr 0.85fr; gap: 0;
+    margin-top: 22px;
+  }
+  .col-lead { padding-right: 26px; border-right: 1px solid var(--rule); }
+  .col-mid { padding: 0 24px; border-right: 1px solid var(--rule); }
+  .col-side { padding-left: 24px; }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600; color: var(--accent);
+    letter-spacing: 0.06em; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;
+  }
+  .kicker .meta-right { color: var(--ink-muted); font-weight: 400; }
+
+  .lead-story { padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
+  .lead-story h2 {
+    font-family: var(--font-serif); font-size: 30px; font-weight: 900; line-height: 1.28;
+    margin-bottom: 12px; cursor: pointer;
+  }
+  .lead-story h2:hover { color: var(--accent); }
+  .lead-judgment {
+    font-size: 15px; color: var(--ink-2); line-height: 1.75; margin-bottom: 16px;
+    border-left: 2px solid var(--accent); padding-left: 12px;
+  }
+  .lead-timeline { list-style: none; border-top: 1px solid var(--rule); padding-top: 12px; }
+  .lead-timeline li {
+    display: grid; grid-template-columns: 98px 1fr; gap: 10px;
+    padding: 7px 0; border-bottom: 1px dotted var(--rule); font-size: 13px;
+  }
+  .lead-timeline li:last-child { border-bottom: none; }
+  .tl-time { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted); }
+
+  .sub-leads {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding-top: 20px;
+  }
+  .sub-lead:first-child { padding-right: 20px; border-right: 1px solid var(--rule); }
+  .sub-lead h3 {
+    font-family: var(--font-serif); font-size: 19px; font-weight: 700; line-height: 1.35;
+    margin-bottom: 8px; cursor: pointer;
+  }
+  .sub-lead h3:hover { color: var(--accent); }
+  .sub-lead p { font-size: 13.5px; color: var(--ink-2); }
+
+  .section-head {
+    font-family: var(--font-serif); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+    padding-bottom: 8px; border-bottom: 2px solid var(--rule-strong); margin-bottom: 14px;
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .section-head span.en { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); font-weight: 400; }
+  .brief-item { padding: 12px 0; border-bottom: 1px solid var(--rule); cursor: pointer; }
+  .brief-item:first-of-type { padding-top: 0; }
+  .brief-item:last-child { border-bottom: none; }
+  .brief-item h4 {
+    font-family: var(--font-serif); font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 5px;
+  }
+  .brief-item:hover h4 { color: var(--accent); }
+  .brief-item p { font-size: 13px; color: var(--ink-2); }
+  .meta-line {
+    margin-top: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted);
+    display: flex; gap: 10px; flex-wrap: wrap;
+  }
+
+  .mini-matrix { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 24px; }
+  .mini-matrix th, .mini-matrix td {
+    padding: 5px 3px; border-bottom: 1px solid var(--rule); text-align: center;
+  }
+  .mini-matrix th { font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-muted); font-weight: 500; }
+  .mini-matrix td:first-child, .mini-matrix th:first-child { text-align: left; font-weight: 600; padding-right: 8px; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; }
+  .dot-1 { background: var(--ok); }
+  .dot-0 { background: transparent; border: 1.5px solid var(--err); }
+  .dot-E { background: var(--warn); }
+
+  .log-list { list-style: none; font-size: 12.5px; }
+  .log-list li { padding: 8px 0; border-bottom: 1px dotted var(--rule); }
+  .log-list .t { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); display: block; margin-bottom: 2px; }
+
+  .filter-bar {
+    display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+    padding: 14px 0; border-bottom: 1px solid var(--rule); margin-bottom: 16px;
+  }
+  .chip {
+    font-size: 12.5px; padding: 4px 10px; border: 1px solid var(--rule); color: var(--ink-2);
+  }
+  .chip.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .archive-row {
+    display: grid; grid-template-columns: 110px 1fr 130px; gap: 18px;
+    padding: 16px 0; border-bottom: 1px solid var(--rule); cursor: pointer;
+  }
+  .archive-row:hover { background: var(--paper-alt); }
+  .archive-row h3 { font-family: var(--font-serif); font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+  .badge-verify {
+    font-family: var(--font-mono); font-size: 11px; padding: 1px 6px; border: 1px solid var(--rule);
+  }
+  .badge-verify.ok { border-color: var(--ok); color: var(--ok); }
+  .badge-verify.warn { border-color: var(--warn); color: var(--warn); }
+  .badge-verify.conflict { border-color: var(--err); color: var(--err); background: var(--accent-soft); }
+
+  .full-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 13px; }
+  .full-table th, .full-table td {
+    padding: 9px 8px; border-bottom: 1px solid var(--rule); text-align: center;
+  }
+  .full-table th {
+    font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted);
+    border-bottom: 2px solid var(--rule-strong); background: var(--paper-alt);
+  }
+  .full-table td.left, .full-table th.left { text-align: left; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 18px; }
+  .dossier-box { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .dossier-box h3 { font-family: var(--font-serif); font-size: 18px; margin-bottom: 6px; }
+
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(15,14,13,0.45);
+    display: none; justify-content: flex-end; z-index: 100;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(680px, 96vw); height: 100%; background: var(--paper);
+    border-left: 2px solid var(--rule-strong); overflow-y: auto; padding: 26px 28px 48px;
+  }
+  .drawer-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 12px; border-bottom: 1px solid var(--rule-strong); margin-bottom: 18px;
+  }
+  .claims-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px;
+    border: 1px solid var(--err); padding: 12px; background: var(--accent-soft);
+  }
+  .claim-col h5 { font-size: 12px; color: var(--accent); margin-bottom: 4px; font-family: var(--font-mono); }
+  .source-link {
+    display: inline-block; margin-right: 10px; margin-top: 4px; font-family: var(--font-mono);
+    font-size: 11.5px; color: var(--accent); text-decoration: underline;
+  }
+  textarea.code-area {
+    width: 100%; min-height: 280px; background: var(--paper-alt); color: var(--ink);
+    border: 1px solid var(--rule-strong); padding: 12px; font-family: var(--font-mono); font-size: 12px;
+    line-height: 1.55; resize: vertical;
+  }
+  .view-panel { display: none; }
+  .view-panel.active { display: block; }
+
+  @media (max-width: 980px) {
+    .front-grid { grid-template-columns: 1fr; }
+    .col-lead, .col-mid, .col-side { padding: 0; border-right: none; margin-bottom: 26px; }
+    .sub-leads, .two-col, .claims-grid { grid-template-columns: 1fr; }
+    .sub-lead:first-child { padding-right: 0; border-right: none; border-bottom: 1px solid var(--rule); padding-bottom: 16px; }
+    .archive-row { grid-template-columns: 1fr; gap: 6px; }
+    .masthead h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-strip">
+    <div class="left">
+      <span><span class="live-dot"></span>UTC+8 <strong id="clockNow">--:--:--</strong></span>
+      <span id="scanSlotInfo">扫描节律计算中…</span>
+      <span id="lastUpdatedInfo">最后更新：--</span>
+    </div>
+    <div class="right">
+      <button class="tool-btn" onclick="openWireDrawer()">[ 转发短讯 ]</button>
+      <button class="tool-btn" onclick="openJsonDrawer()">[ data.json 校验/导出 ]</button>
+      <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">[ 夜读 ]</button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <h1 id="siteTitle">AI 陪伴情报局</h1>
+    <div class="sub" id="siteSubtitle">全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区</div>
+  </header>
+
+  <nav class="nav-bar">
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-view="front" onclick="switchView('front', this)">头版研判</button>
+      <button class="nav-tab" data-view="archive" onclick="switchView('archive', this)">情报全库</button>
+      <button class="nav-tab" data-view="org" onclick="switchView('org', this)">组织与社区</button>
+      <button class="nav-tab" data-view="store" onclick="switchView('store', this)">10区商店矩阵</button>
+      <button class="nav-tab" data-view="rules" onclick="switchView('rules', this)">监测规则与名单</button>
+    </div>
+    <div class="search-box">
+      <input id="globalSearch" type="text" placeholder="检索产品、事件、地区…" oninput="onSearchInput(this.value)" />
+      <kbd>/</kbd>
+    </div>
+  </nav>
+
+  <div class="radar-strip" id="radarStrip"></div>
+
+  <main id="view-front" class="view-panel active">
+    <div class="front-grid">
+      <section class="col-lead" id="frontLead"></section>
+      <section class="col-mid" id="frontMid"></section>
+      <aside class="col-side" id="frontSide"></aside>
+    </div>
+  </main>
+
+  <section id="view-archive" class="view-panel">
+    <div class="filter-bar" id="archiveFilters"></div>
+    <div id="archiveList"></div>
+  </section>
+
+  <section id="view-org" class="view-panel">
+    <div class="two-col" id="orgContent"></div>
+  </section>
+
+  <section id="view-store" class="view-panel">
+    <div class="filter-bar" id="storeFilters"></div>
+    <div style="overflow-x:auto" id="storeTableWrap"></div>
+  </section>
+
+  <section id="view-rules" class="view-panel">
+    <div class="two-col" id="rulesContent"></div>
+  </section>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="if(event.target===this) closeDrawer()">
+  <div class="drawer" id="drawerBody"></div>
+</div>
+
+<script>
+const FALLBACK_DATA = {
+  "meta": {
+    "title": "AI 陪伴情报局",
+    "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
+    "lastUpdated": "2026-12-03T11:56+08:00",
+    "lastChecked": "2026-12-03T12:10+08:00",
+    "trackingSince": "2026-11-01",
+    "scope": "Apple Lookup (10区×83 App) · Google Play (35包) · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
+    "gaps": [
+      "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
+      "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」"
+    ]
+  },
+  "categories": [
+    "商店变化",
+    "政策与审核",
+    "监管诉讼",
+    "团队应对",
+    "资本与经营"
+  ],
+  "verifyLegend": {
+    "已核原文": "本轮实际打开并读到一手文件或署名报道原文，且与表述一致",
+    "未核原文": "仅读到转述、社区信号、原文打不开或存在付费墙限制",
+    "说法冲突": "各方披露或实测口径不一致，已并列呈现各方说法与出处"
+  },
+  "store": {
+    "regions": [
+      "us",
+      "gb",
+      "jp",
+      "kr",
+      "ca",
+      "au",
+      "sg",
+      "de",
+      "hk",
+      "cn"
+    ],
+    "regionLabels": {
+      "us": "美",
+      "gb": "英",
+      "jp": "日",
+      "kr": "韩",
+      "ca": "加",
+      "au": "澳",
+      "sg": "新",
+      "de": "德",
+      "hk": "港",
+      "cn": "中"
+    },
+    "checkedAt": "2026-12-03T12:00+08:00",
+    "apps": [
+      {
+        "name": "Character.AI",
+        "group": "A",
+        "company": "Character Technologies",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常（过渡期运维）",
+        "note": "363 拍卖落槌，待 12/7 听证"
+      },
+      {
+        "name": "Talkie",
+        "group": "A",
+        "company": "MiniMax",
+        "v": "0000000000",
+        "play": "部分在架",
+        "web": "澳英关闭",
+        "note": "苹果全球下架；星野国区正常"
+      },
+      {
+        "name": "Zeta",
+        "group": "A",
+        "company": "Scatter Lab",
+        "v": "0000000000",
+        "play": "在架",
+        "web": "导流网页版",
+        "note": "11/7 起 iOS 多区失守，与苹果沟通中"
+      },
+      {
+        "name": "Crack / キャラぷ",
+        "group": "A",
+        "company": "Wrtn Technologies",
+        "v": "0011000000",
+        "play": "韩日在架",
+        "web": "正常",
+        "note": "日韩双端独立发行"
+      },
+      {
+        "name": "Replika",
+        "group": "A",
+        "company": "Luka, Inc.",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "推进 2.0 重构，社区记忆争议升温"
+      },
+      {
+        "name": "Chai",
+        "group": "A",
+        "company": "Chai Research",
+        "v": "0000000000",
+        "play": "在架",
+        "web": "正常",
+        "note": "1.2 条款清场波及 iOS 端"
+      },
+      {
+        "name": "Janitor AI",
+        "group": "A",
+        "company": "JanitorAI, Inc.",
+        "v": "1110111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "以网页生态与外部模型接入为主"
+      },
+      {
+        "name": "Nomi",
+        "group": "B",
+        "company": "AI GLIMPSE",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "承接部分 Replika 迁移用户"
+      },
+      {
+        "name": "Kindroid",
+        "group": "B",
+        "company": "Beautifully Inc.",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "已完成多地区年龄验证上线"
+      },
+      {
+        "name": "PolyBuzz",
+        "group": "B",
+        "company": "Cloud Whale",
+        "v": "0000000000",
+        "play": "在架",
+        "web": "正常",
+        "note": "iOS 端下架未恢复"
+      },
+      {
+        "name": "Tipsy Chat",
+        "group": "D",
+        "company": "Lightspeed Intelligence",
+        "v": "0000000000",
+        "play": "在架",
+        "web": "正常",
+        "note": "原 iOS 包下架，商店出现仿冒包"
+      },
+      {
+        "name": "Linky",
+        "group": "C",
+        "company": "Skywork AI (昆仑万维)",
+        "v": "0000000000",
+        "play": "在架",
+        "web": "正常",
+        "note": "iOS 端受 1.2 条款波及"
+      },
+      {
+        "name": "Tolan",
+        "group": "C",
+        "company": "AQP, Inc. (Portola)",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "完成 $30M 融资并开放免费档"
+      },
+      {
+        "name": "Meta Muse",
+        "group": "C",
+        "company": "Meta Platforms",
+        "v": "1100110000",
+        "play": "灰度",
+        "web": "联动 Meta AI",
+        "note": "上线实时语音与顶部动态 Avatar"
+      },
+      {
+        "name": "Sekai",
+        "group": "C",
+        "company": "Versa AI",
+        "v": "1111111110",
+        "play": "在架",
+        "web": "正常",
+        "note": "互动角色故事流保持稳定更新"
+      },
+      {
+        "name": "猫箱",
+        "group": "B",
+        "company": "字节跳动",
+        "v": "0000000001",
+        "play": "未上架",
+        "web": "正常",
+        "note": "仅中国大陆区运营"
+      }
+    ]
+  },
+  "sourcesNote": [
+    "信任层级：官方文件/监管公告 > 署名主流媒体原文 > 第三方追踪目录（仅作线索，需复测） > 社区集中反馈（标注未核原文）。",
+    "时间口径：全站统一北京时间（UTC+8），境外来源附注原始当地时间或发布口径，绝不编造未确认日期。",
+    "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
+  ],
+  "log": [
+    {
+      "at": "2026-12-03T11:56+08:00",
+      "text": "新增「Character.AI 363 拍卖落槌」最终中标金额与未成年数据切割条款，更新 12/7 听证节点"
+    },
+    {
+      "at": "2026-12-03T09:20+08:00",
+      "text": "更新「苹果 1.2 条款清场」10 区商店实测矩阵，补录 Zeta 日本流水与网页引流进展"
+    },
+    {
+      "at": "2026-12-03T08:15+08:00",
+      "text": "新增「Replika 换帅与 2.0 记忆重构争议」组织与社区集中反馈节点"
+    },
+    {
+      "at": "2026-12-02T22:10+08:00",
+      "text": "补录「Tolan 3000 万美元融资」用户画像与免费档策略、Meta Muse 实时语音更新"
+    }
+  ],
+  "events": [
+    {
+      "id": "characterai-363-auction",
+      "title": "五千二百万美元落槌：Character.AI 破产拍卖尘埃落定，未成年数据被强行切割",
+      "category": "资本与经营",
+      "importance": "重点",
+      "line": "组织",
+      "product": "Character.AI",
+      "region": "美国 / 全球",
+      "status": "待法院批准",
+      "judgment": "总价超 5200 万美元的拆卖方案已锁定中标方，远低于峰值估值；关键博弈集中在 12/7–8 特拉华破产法院听证会能否批准数据剥离与资产交割条款，预计 12/31 完成交割。",
+      "next": {
+        "at": "2026-12-07",
+        "text": "特拉华破产法院出售批准听证会（案号 26-11603）"
+      },
+      "tags": [
+        "破产拍卖",
+        "数据合规",
+        "组织过渡"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-01T21:30+08:00",
+          "atNote": "美东时间 12/01 08:30",
+          "text": "破产案卷披露匿名买家出价 1000 万美元竞购 2100 万美国用户聊天记录，引发多州总检察长联合发出隐私合规警告。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Stretto 案卷 26-11603",
+              "url": "https://cases.stretto.com/chartech"
+            },
+            {
+              "label": "Bloomberg Law（12/01）",
+              "url": "https://news.bloomberglaw.com"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T04:08+08:00",
+          "atNote": "美东时间 12/02 15:08",
+          "text": "Section 363 拍卖落槌：Smirks and Pangs Acquisition LLC 以超 3200 万美元竞得消费端平台、品牌与模型资产；Disney 以 2000 万美元买断特定 IP 授权及索赔权。最终方案明确不向第三方数据买家出售聊天记录，且 18 岁以下账户与数据全部剥离。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Stretto 拍卖结果公告",
+              "url": "https://cases.stretto.com/chartech"
+            },
+            {
+              "label": "TechCrunch（12/03）",
+              "url": "https://techcrunch.com/tag/ai-companions/"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-03T10:40+08:00",
+          "atNote": "社区反映（集中发帖）",
+          "text": "过渡期平台暂不停服，运维由将转入 Disney 的原工程团队维系至 2027 年初。r/CharacterAI 社区近两周频繁出现宕机恐慌帖（单帖最高 695 赞），用户集中质疑团队已名存实亡并开始导出角色卡。",
+          "verify": "未核原文",
+          "sources": [
+            {
+              "label": "r/CharacterAI 社区归档",
+              "url": "https://arctic-shift.photon-reddit.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apple-12-ios-purge",
+      "title": "苹果 1.2 条款秋冬季清场：Zeta、Talkie、Chai 等 7 款产品失守 iOS 渠道",
+      "category": "商店变化",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Talkie / Zeta / Chai / PolyBuzz / Tipsy / Linky",
+      "region": "全球（10区）",
+      "status": "进行中",
+      "judgment": "自 10/16 苹果收紧 App Review 1.2（UGC 与色情/未成年人保护）以来，头部与腰部陪伴应用在 iOS 端遭遇系统性下架；多数厂商转向网页版承接或推进年龄验证申诉，目前尚未出现批量恢复案例。",
+      "next": {
+        "at": "2026-12-15",
+        "text": "观察 Zeta 与 Chai 新一轮合规过审结果"
+      },
+      "tags": [
+        "App Store",
+        "1.2条款",
+        "渠道下架"
+      ],
+      "nodes": [
+        {
+          "at": "2026-10-16T08:00+08:00",
+          "atNote": "苹果开发者指南更新日期",
+          "text": "苹果更新 App Review Guidelines 1.2 执行口径，强化对 AI 生成角色互动应用的内容过滤、举报机制与未成年人隔离核查。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Apple App Review Guidelines",
+              "url": "https://developer.apple.com/app-store/review/guidelines/"
+            }
+          ]
+        },
+        {
+          "at": "2026-11-07T16:30+08:00",
+          "atNote": "日本/韩国商店同步变化",
+          "text": "在日本市场年流水超 3500 万美元、稳居品类第一的 Zeta（Scatter Lab）遭 App Store 下架，官方随即公告引导用户迁移至网页端并与苹果展开合规拉锯。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Zeta 官方公告",
+              "url": "https://zeta-ai.io/en"
+            },
+            {
+              "label": "ZDNet Korea（11/08）",
+              "url": "https://zdnet.co.kr"
+            }
+          ]
+        },
+        {
+          "at": "2026-11-27T11:12+08:00",
+          "atNote": "ABC 调查发布时间",
+          "text": "经 TBIJ 与 ABC 联合调查报道后，Talkie 被苹果全球下架，网页版同步对澳大利亚与英国关闭；截至 12/03，PolyBuzz、Tipsy Chat、Chai、Linky 亦处于 10 区 iOS 不可检索状态。",
+          "verify": "说法冲突",
+          "sources": [
+            {
+              "label": "ABC Australia（11/27）",
+              "url": "https://www.abc.net.au"
+            },
+            {
+              "label": "CompanionHunt 追踪目录",
+              "url": "https://companionhunt.com/data/ai-companion-apps-app-store/"
+            }
+          ],
+          "claims": [
+            {
+              "who": "部分厂商官方公告",
+              "says": "称系常规版本合规审核与地区策略临时调整，现有订阅用户可通过网页端或安卓端正常使用。",
+              "url": "https://zeta-ai.io/en"
+            },
+            {
+              "who": "媒体调查与商店目录复测",
+              "says": "多款应用连续两轮在 10 区 App Store lookup 返回空记录，核心触发点为未成年人保护与成人内容审核不达标。",
+              "url": "https://www.abc.net.au"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replika-leadership-20-crisis",
+      "title": "Replika 换帅与 2.0 记忆危机：创始人出走另创 Wabi，老用户二次出逃",
+      "category": "团队应对",
+      "importance": "重点",
+      "line": "组织",
+      "product": "Replika（Luka, Inc.） / Wabi",
+      "region": "欧美",
+      "status": "进行中",
+      "judgment": "创始人 Eugenia Kuyda 携新资本转向「共享 AI 助手」Wabi，留守管理层推进 Replika 2.0 架构重构引发核心付费群体强烈反弹，老牌陪伴产品面临组织分叉与留存流失双重压力。",
+      "next": null,
+      "tags": [
+        "高管更迭",
+        "产品重构",
+        "社区反映"
+      ],
+      "nodes": [
+        {
+          "at": "2026-10-22T09:00+08:00",
+          "atNote": "美国当地日期",
+          "text": "Replika 创始人 Eugenia Kuyda 卸任日常产品主导，带着 a16z 领投的 2000 万美元融资推出共享 AI 助手新产品 Wabi。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TechCrunch（10/22）",
+              "url": "https://techcrunch.com"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-02T19:45+08:00",
+          "atNote": "社区反映（多帖集中投诉）",
+          "text": "新任 CEO Dmytro Klochko 主导的 Replika 2.0 重构灰度上线后，r/replika 爆发大规模吐槽，大量多年付费用户反映历史记忆断层、仅剩近 4 个月记录可见，部分用户公开转向 Nomi 与 Kindroid。",
+          "verify": "未核原文",
+          "sources": [
+            {
+              "label": "r/replika 社区归档",
+              "url": "https://arctic-shift.photon-reddit.com"
+            },
+            {
+              "label": "Replika Official Blog",
+              "url": "https://blog.replika.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tolan-30m-funding",
+      "title": "Tolan 逆势完成 3000 万美元融资：切入女性与家庭照护，ARR 翻倍",
+      "category": "资本与经营",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Tolan（AQP / Portola）",
+      "region": "美国",
+      "status": "已落地",
+      "judgment": "在成人角色扮演应用遭遇渠道清洗的窗口期，主打日常语音与生活陪伴的 Tolan 以 25 万+ 活跃用户、70% 女性占比拿到头部美元基金加注，并借融资首次开放免费档扩大漏斗。",
+      "next": null,
+      "tags": [
+        "融资",
+        "语音陪伴",
+        "商业化"
+      ],
+      "nodes": [
+        {
+          "at": "2026-10-19T22:00+08:00",
+          "atNote": "美东时间 10/19 10:00",
+          "text": "Tolan 宣布完成 3000 万美元新一轮融资，由 USV、Khosla Ventures 等机构参与，市场传闻估值超 2.68 亿美元（估值口径未获官方书面确认）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Tolan 官网",
+              "url": "https://tolans.com"
+            },
+            {
+              "label": "Axios（10/19）",
+              "url": "https://www.axios.com"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-01T14:20+08:00",
+          "atNote": "产品定价与披露口径",
+          "text": "据公开访谈口径，Tolan 用户中 70% 为女性、40% 为父母群体、17% 承担老人照护，ARR 翻倍至数千万美元区间；新版正式上线免费使用层级。",
+          "verify": "未核原文",
+          "sources": [
+            {
+              "label": "The Information（付费墙）",
+              "url": "https://www.theinformation.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-5-states-laws-2027",
+      "title": "美国 12 州落地 AI 陪伴立法：5 州法案将于 2027 年元旦集中生效",
+      "category": "监管诉讼",
+      "importance": "重点",
+      "line": "产品",
+      "product": "全行业（美国市场）",
+      "region": "美国",
+      "status": "待生效",
+      "judgment": "距 2027-01-01 集中生效仅剩不到 30 天，核心红线包括强制非人类身份周期披露、接入 988 自杀危机干预协议，以及禁止向未成年人使用可变奖励留存机制。",
+      "next": {
+        "at": "2027-01-01",
+        "text": "美国 5 州 AI 陪伴合规法案正式生效"
+      },
+      "tags": [
+        "州级立法",
+        "未成年人保护",
+        "988干预"
+      ],
+      "nodes": [
+        {
+          "at": "2026-11-18T06:00+08:00",
+          "atNote": "美国当地日期",
+          "text": "纽约、加州等州检察长办公室相继发布合规指引，重申对面向未成年人的 AI 伴侣产品执行强制身份披露与危机转介要求。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "NY AG 新闻稿",
+              "url": "https://ag.ny.gov"
+            },
+            {
+              "label": "CA OAG 公告",
+              "url": "https://oag.ca.gov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-realtime-voice",
+      "title": "Meta 个人智能体 Muse 上线 iOS 实时语音与顶部动态表情 Avatar",
+      "category": "团队应对",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Meta Muse",
+      "region": "北美 / 英国",
+      "status": "已落地",
+      "judgment": "大厂将低延迟实时语音与动态表情渲染下沉为原生免费能力，显著抬高独立陪伴应用在基础交互层的体验门槛。",
+      "next": null,
+      "tags": [
+        "大厂动态",
+        "实时语音",
+        "Avatar"
+      ],
+      "nodes": [
+        {
+          "at": "2026-11-05T10:30+08:00",
+          "atNote": "美西时间 11/04 18:30",
+          "text": "Meta Muse iOS 客户端推送更新，支持全双工实时语音对话并在对话顶部实时渲染动态表情 Avatar。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Meta Newsroom",
+              "url": "https://about.fb.com/news/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrtn-crack-kyarapu-dual",
+      "title": "Wrtn 拆分韩日陪伴战线：Crack 稳居韩国头部，キャラぷ加速日本商业化",
+      "category": "资本与经营",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Crack / キャラぷ（Wrtn）",
+      "region": "韩国 / 日本",
+      "status": "进行中",
+      "judgment": "在 Zeta 遭遇 iOS 下架的空窗期，Wrtn 依托独立日本法人推进 キャラぷ 商店投放与本地创作者激励，承接日区外溢流量。",
+      "next": null,
+      "tags": [
+        "日韩市场",
+        "渠道补位"
+      ],
+      "nodes": [
+        {
+          "at": "2026-11-29T15:00+08:00",
+          "atNote": "东京时间 11/29 16:00",
+          "text": "キャラぷ 官方公告上线新版创作者分成计划与长上下文记忆包，目前日区 App Store 与 Google Play 均保持正常在架。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "キャラぷ 公告页",
+              "url": "https://kyarapu.com/announcement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kindroid-age-verification-rollout",
+      "title": "Kindroid 完成多地区强制年龄验证与内容分级条款更新",
+      "category": "政策与审核",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Kindroid",
+      "region": "欧美",
+      "status": "已施行",
+      "judgment": "独立订阅制头部产品通过主动前置年龄验证保住双端商店在架资格，成为当前中小厂商合规自保的典型样本。",
+      "next": null,
+      "tags": [
+        "年龄验证",
+        "合规在架"
+      ],
+      "nodes": [
+        {
+          "at": "2026-11-24T09:10+08:00",
+          "atNote": "美国当地日期",
+          "text": "Kindroid 更新文档与年龄验证流程，针对英国及美国部分州启用强校验拦截，目前 10 区 iOS 除国区外全部正常在架。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Kindroid Update Log",
+              "url": "https://kindroid.ai/v2/docs/update-log"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "aliases": {
+    "talkie-apple-removal": "apple-12-ios-purge",
+    "zeta-ios-halt": "apple-12-ios-purge"
+  }
+};
+
+let APP_DATA = FALLBACK_DATA;
+let activeCategory = '全部';
+let activeImportance = '全部';
+let activeStoreGroup = '全部';
+let searchQuery = '';
+
+const SIX_SLOTS = [
+  { idx: 0, name: 'X 热点新闻', desc: 'AI companion / chatbot / AI avatar / character AI' },
+  { idx: 1, name: '主流媒体 RSS', desc: 'NYT / Guardian / Wired / Verge / 404 Media / ITmedia' },
+  { idx: 2, name: '社区外圈', desc: 'HN · r/technology · r/aipartners · r/CharacterAIrunaways' },
+  { idx: 3, name: '韩日媒体', desc: '캐릭터챗 · 스캐터랩 · 뤼튼 · AIキャラクター · キャラぷ' },
+  { idx: 4, name: '已跟踪产品点名', desc: '全名单产品 + Muse / Grok / Sesame / Tolan / Sekai' },
+  { idx: 5, name: '追踪站与新品', desc: 'CompanionHunt · Eliza Report · Product Hunt · PR TIMES' }
+];
+
+async function fetchLiveData() {
+  try {
+    const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const json = await res.json();
+    if (json && Array.isArray(json.events)) {
+      APP_DATA = json;
+      renderAll();
+    }
+  } catch (e) {}
+}
+
+function getLatestNodeTime(ev) {
+  const realNodes = (ev.nodes || []).filter(n => !n.routine);
+  const pool = realNodes.length ? realNodes : (ev.nodes || []);
+  if (!pool.length) return '';
+  return pool.map(n => n.at || '').sort().reverse()[0];
+}
+
+function getSortedEvents() {
+  return [...(APP_DATA.events || [])].sort((a, b) => getLatestNodeTime(b).localeCompare(getLatestNodeTime(a)));
+}
+
+function fmtShortTime(t) {
+  if (!t) return '--';
+  return t.replace('T', ' ').replace('+08:00', '');
+}
+
+function getVerifyBadge(ev) {
+  const nodes = ev.nodes || [];
+  if (nodes.some(n => n.verify === '说法冲突')) return { text: '说法冲突', cls: 'conflict' };
+  if (nodes.every(n => n.verify === '已核原文') && nodes.length) return { text: '已核原文', cls: 'ok' };
+  return { text: '未核原文', cls: 'warn' };
+}
+
+function renderHeaderMeta() {
+  document.getElementById('siteTitle').textContent = APP_DATA.meta.title || 'AI 陪伴情报局';
+  document.getElementById('siteSubtitle').textContent = APP_DATA.meta.subtitle || '';
+  document.getElementById('lastUpdatedInfo').textContent = '更新 ' + fmtShortTime(APP_DATA.meta.lastUpdated);
+}
+
+function renderRadar() {
+  const upcoming = getSortedEvents().filter(e => e.next && e.next.at).sort((a, b) => a.next.at.localeCompare(b.next.at));
+  const el = document.getElementById('radarStrip');
+  const items = upcoming.map(ev => `
+    <span class="radar-item" onclick="openEventDrawer('${ev.id}')">
+      <span class="radar-date">${ev.next.at}</span>
+      <span>${ev.next.text}</span>
+    </span>
+  `).join('<span style="color:var(--rule)">|</span>');
+  el.innerHTML = `<span class="radar-label">关键节点雷达</span>${items || '<span style="color:var(--ink-muted)">暂无待落地预定节点</span>'}`;
+}
+
+function renderFrontPage() {
+  const events = getSortedEvents();
+  const lead = events[0];
+  const subLeads = events.slice(1, 3);
+  const midEvents = events.slice(3);
+
+  if (lead) {
+    const tl = [...(lead.nodes || [])].sort((a, b) => (a.at || '').localeCompare(b.at || '')).map(n => `
+      <li>
+        <span class="tl-time">${fmtShortTime(n.at)}</span>
+        <span>${n.text} <span class="badge-verify ${n.verify === '已核原文' ? 'ok' : n.verify === '说法冲突' ? 'conflict' : 'warn'}">${n.verify}</span></span>
+      </li>
+    `).join('');
+    document.getElementById('frontLead').innerHTML = `
+      <article class="lead-story">
+        <div class="kicker">
+          <span>头版 · ${lead.category} · ${lead.status}</span>
+          <span class="meta-right">${lead.product} · ${lead.region}</span>
+        </div>
+        <h2 onclick="openEventDrawer('${lead.id}')">${lead.title}</h2>
+        <div class="lead-judgment">${lead.judgment}</div>
+        <ul class="lead-timeline">${tl}</ul>
+      </article>
+      <div class="sub-leads">
+        ${subLeads.map(ev => `
+          <article class="sub-lead">
+            <div class="kicker"><span>${ev.category} · ${ev.status}</span><span class="meta-right">${ev.region}</span></div>
+            <h3 onclick="openEventDrawer('${ev.id}')">${ev.title}</h3>
+            <p>${ev.judgment}</p>
+            <div class="meta-line">
+              <span>${ev.product}</span>
+              <span>${fmtShortTime(getLatestNodeTime(ev))}</span>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  document.getElementById('frontMid').innerHTML = `
+    <div class="section-head"><span>行业快评与动态</span><span class="en">DISPATCHES</span></div>
+    ${midEvents.map(ev => {
+      const b = getVerifyBadge(ev);
+      return `
+        <article class="brief-item" onclick="openEventDrawer('${ev.id}')">
+          <div class="kicker"><span>${ev.category} · ${ev.product}</span><span class="badge-verify ${b.cls}">${b.text}</span></div>
+          <h4>${ev.title}</h4>
+          <p>${ev.judgment}</p>
+          <div class="meta-line">
+            <span>状态：${ev.status}</span>
+            <span>更新：${fmtShortTime(getLatestNodeTime(ev))}</span>
+          </div>
+        </article>
+      `;
+    }).join('')}
+  `;
+
+  const regs = APP_DATA.store.regions;
+  const miniApps = (APP_DATA.store.apps || []).slice(0, 8);
+  const miniRows = miniApps.map(app => {
+    const dots = app.v.split('').map((c, i) => `<td title="${regs[i].toUpperCase()}: ${c==='1'?'在架':c==='0'?'无记录':'异常'}"><span class="dot dot-${c}"></span></td>`).join('');
+    return `<tr><td>${app.name}</td>${dots}</tr>`;
+  }).join('');
+
+  const logs = (APP_DATA.log || []).slice(0, 5).map(l => `
+    <li><span class="t">${fmtShortTime(l.at)}</span>${l.text}</li>
+  `).join('');
+
+  document.getElementById('frontSide').innerHTML = `
+    <div class="section-head"><span>10区 App Store 存活速览</span><span class="en">实心绿=在架 空心红=下架</span></div>
+    <table class="mini-matrix">
+      <thead><tr><th>产品</th>${regs.map(r => `<th>${APP_DATA.store.regionLabels[r] || r}</th>`).join('')}</tr></thead>
+      <tbody>${miniRows}</tbody>
+    </table>
+    <div class="section-head"><span>编辑部修订日志</span><span class="en">CHANGELOG</span></div>
+    <ul class="log-list">${logs}</ul>
+  `;
+}
+
+function renderArchive() {
+  const cats = ['全部', ...(APP_DATA.categories || [])];
+  document.getElementById('archiveFilters').innerHTML = `
+    ${cats.map(c => `<button class="chip ${activeCategory===c?'active':''}" onclick="activeCategory='${c}';renderArchive()">${c}</button>`).join('')}
+    <span style="margin-left:auto;display:flex;gap:6px;">
+      ${['全部','重点','一般'].map(imp => `<button class="chip ${activeImportance===imp?'active':''}" onclick="activeImportance='${imp}';renderArchive()">${imp}</button>`).join('')}
+    </span>
+  `;
+
+  const q = searchQuery.trim().toLowerCase();
+  const list = getSortedEvents().filter(ev => {
+    if (activeCategory !== '全部' && ev.category !== activeCategory) return false;
+    if (activeImportance !== '全部' && ev.importance !== activeImportance) return false;
+    if (q) {
+      const hay = (ev.title + ev.product + ev.judgment + (ev.tags||[]).join(' ') + ev.region).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById('archiveList').innerHTML = list.map(ev => {
+    const b = getVerifyBadge(ev);
+    return `
+      <div class="archive-row" onclick="openEventDrawer('${ev.id}')">
+        <div class="tl-time">
+          <div>${fmtShortTime(getLatestNodeTime(ev))}</div>
+          <div style="margin-top:4px;color:var(--accent)">${ev.category}</div>
+        </div>
+        <div>
+          <h3>${ev.importance==='重点'?'[重点] ':''}${ev.title}</h3>
+          <p style="font-size:13.5px;color:var(--ink-2)">${ev.judgment}</p>
+          <div class="meta-line"><span>${ev.product}</span><span>${ev.region}</span><span>${(ev.tags||[]).join(' · ')}</span></div>
+        </div>
+        <div style="text-align:right">
+          <span class="badge-verify ${b.cls}">${b.text}</span>
+          <div style="margin-top:6px;font-family:var(--font-mono);font-size:11.5px;color:var(--ink-muted)">${ev.status}</div>
+        </div>
+      </div>
+    `;
+  }).join('') || '<p style="padding:24px 0;color:var(--ink-muted)">没有匹配筛选条件的事件。</p>';
+}
+
+function renderOrg() {
+  const orgEvents = getSortedEvents().filter(e => e.line === '组织' || e.category === '团队应对' || e.category === '资本与经营');
+  const commNodes = [];
+  getSortedEvents().forEach(ev => {
+    (ev.nodes || []).forEach(n => {
+      if ((n.atNote && n.atNote.includes('社区')) || n.verify === '未核原文') {
+        commNodes.push({ ev, node: n });
+      }
+    });
+  });
+
+  document.getElementById('orgContent').innerHTML = `
+    <div>
+      <div class="section-head"><span>组织、换帅与资本动向</span><span class="en">ORG & CAPITAL</span></div>
+      ${orgEvents.map(ev => `
+        <div class="dossier-box">
+          <div class="kicker"><span>${ev.product} · ${ev.status}</span><span class="meta-right">${fmtShortTime(getLatestNodeTime(ev))}</span></div>
+          <h3 style="cursor:pointer" onclick="openEventDrawer('${ev.id}')">${ev.title}</h3>
+          <p style="font-size:13.5px;color:var(--ink-2)">${ev.judgment}</p>
+        </div>
+      `).join('')}
+    </div>
+    <div>
+      <div class="section-head"><span>社区暗流与集中反馈</span><span class="en">COMMUNITY SIGNALS</span></div>
+      ${commNodes.map(({ev, node}) => `
+        <div class="dossier-box">
+          <div class="kicker"><span>${ev.product}</span><span class="badge-verify warn">${node.verify}</span></div>
+          <p style="font-size:13.5px;margin-bottom:6px">${node.text}</p>
+          <div class="meta-line">
+            <span>${fmtShortTime(node.at)}</span>
+            <button style="color:var(--accent);text-decoration:underline" onclick="openEventDrawer('${ev.id}')">查看完整卷宗 →</button>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+
+function renderStore() {
+  const groups = ['全部', 'A', 'B', 'C', 'D'];
+  document.getElementById('storeFilters').innerHTML = groups.map(g =>
+    `<button class="chip ${activeStoreGroup===g?'active':''}" onclick="activeStoreGroup='${g}';renderStore()">${g==='全部'?'全部产品':g+' 组'}</button>`
+  ).join('') + `<span style="margin-left:auto;font-family:var(--font-mono);font-size:12px;color:var(--ink-muted)">实测时间：${fmtShortTime(APP_DATA.store.checkedAt)}</span>`;
+
+  const regs = APP_DATA.store.regions;
+  const rows = (APP_DATA.store.apps || []).filter(a => activeStoreGroup === '全部' || a.group === activeStoreGroup);
+  document.getElementById('storeTableWrap').innerHTML = `
+    <table class="full-table">
+      <thead>
+        <tr>
+          <th class="left">产品 / 运营方</th>
+          <th>组别</th>
+          ${regs.map(r => `<th>${r.toUpperCase()}</th>`).join('')}
+          <th>Google Play</th>
+          <th>网页端</th>
+          <th class="left">状态备注</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows.map(a => `
+          <tr>
+            <td class="left"><strong>${a.name}</strong><div style="font-size:11.5px;color:var(--ink-muted)">${a.company}</div></td>
+            <td style="font-family:var(--font-mono)">${a.group}</td>
+            ${a.v.split('').map(c => `<td><span class="dot dot-${c}" title="${c==='1'?'在架':c==='0'?'无记录':'请求失败'}"></span></td>`).join('')}
+            <td>${a.play}</td>
+            <td>${a.web}</td>
+            <td class="left" style="font-size:12.5px;color:var(--ink-2)">${a.note}</td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+}
+
+function renderRules() {
+  const nowMin = new Date().getMinutes();
+  const curSlot = Math.floor(nowMin / 10) % 6;
+  const nextSlot = (curSlot + 1) % 6;
+  document.getElementById('rulesContent').innerHTML = `
+    <div>
+      <div class="section-head"><span>六格扫描节律（轻量轮跑双格）</span><span class="en">SCAN CADENCE</span></div>
+      ${SIX_SLOTS.map(s => {
+        const active = s.idx === curSlot || s.idx === nextSlot;
+        return `
+          <div class="dossier-box" style="${active ? 'border-left:3px solid var(--accent);padding-left:12px;background:var(--paper-alt);' : ''}">
+            <div class="kicker"><span>格 ${s.idx} · ${s.name}</span><span>${active ? '本轮执行' : '待轮换'}</span></div>
+            <p style="font-size:13px;color:var(--ink-2)">${s.desc}</p>
+          </div>
+        `;
+      }).join('')}
+    </div>
+    <div>
+      <div class="section-head"><span>信源说明与当前覆盖缺口</span><span class="en">TRUST & GAPS</span></div>
+      <div class="dossier-box">
+        <h3 style="font-size:15px">信源信任与口径</h3>
+        <ul style="padding-left:18px;font-size:13px;color:var(--ink-2);margin-top:6px">
+          ${(APP_DATA.sourcesNote || []).map(s => `<li style="margin-bottom:6px">${s}</li>`).join('')}
+        </ul>
+      </div>
+      <div class="dossier-box">
+        <h3 style="font-size:15px">本轮监测范围</h3>
+        <p style="font-size:13px;color:var(--ink-2);margin-top:6px">${APP_DATA.meta.scope || ''}</p>
+      </div>
+      <div class="dossier-box">
+        <h3 style="font-size:15px">已知缺口（meta.gaps）</h3>
+        <ul style="padding-left:18px;font-size:13px;color:var(--ink-2);margin-top:6px">
+          ${(APP_DATA.meta.gaps || []).map(g => `<li style="margin-bottom:6px">${g}</li>`).join('')}
+        </ul>
+      </div>
+    </div>
+  `;
+}
+
+function openEventDrawer(id) {
+  const resolvedId = (APP_DATA.aliases && APP_DATA.aliases[id]) || id;
+  const ev = (APP_DATA.events || []).find(e => e.id === resolvedId);
+  if (!ev) return;
+  history.replaceState(null, '', '#' + ev.id);
+
+  const nodes = [...(ev.nodes || [])].sort((a, b) => (a.at || '').localeCompare(b.at || ''));
+  const html = `
+    <div class="drawer-head">
+      <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent)">事件卷宗 // ${ev.id}</span>
+      <div style="display:flex;gap:8px">
+        <button class="tool-btn" onclick="copyText(location.href)">复制锚点</button>
+        <button class="tool-btn" onclick="copySingleWire('${ev.id}')">复制短讯</button>
+        <button class="tool-btn" onclick="closeDrawer()">关闭 ✕</button>
+      </div>
+    </div>
+    <div class="kicker"><span>${ev.category} · ${ev.importance} · ${ev.status}</span><span>${ev.product} · ${ev.region}</span></div>
+    <h2 style="font-family:var(--font-serif);font-size:24px;line-height:1.35;margin-bottom:12px">${ev.title}</h2>
+    <div class="lead-judgment">${ev.judgment}</div>
+    ${ev.next ? `<div style="padding:10px 12px;background:var(--paper-alt);border:1px solid var(--rule);margin-bottom:18px;font-size:13px"><strong>下一关键节点：</strong><span style="font-family:var(--font-mono)">${ev.next.at}</span> — ${ev.next.text}</div>` : ''}
+    <div class="section-head"><span>事件时间线（正序）</span><span class="en">${nodes.length} 个节点</span></div>
+    ${nodes.map(n => `
+      <div style="padding:12px 0;border-bottom:1px solid var(--rule)">
+        <div class="kicker">
+          <span>${fmtShortTime(n.at)} ${n.atNote ? '（' + n.atNote + '）' : ''}</span>
+          <span class="badge-verify ${n.verify==='已核原文'?'ok':n.verify==='说法冲突'?'conflict':'warn'}">${n.verify}</span>
+        </div>
+        <p style="font-size:13.5px;margin:6px 0">${n.text}</p>
+        ${n.claims && n.claims.length ? `
+          <div class="claims-grid">
+            ${n.claims.map(c => `<div class="claim-col"><h5>${c.who}</h5><p style="font-size:12.5px">${c.says}</p></div>`).join('')}
+          </div>
+        ` : ''}
+        <div>${(n.sources || []).map(s => `<a class="source-link" href="${s.url}" target="_blank" rel="noopener">${s.label} ↗</a>`).join('')}</div>
+      </div>
+    `).join('')}
+  `;
+  document.getElementById('drawerBody').innerHTML = html;
+  document.getElementById('drawerBackdrop').classList.add('open');
+}
+
+function buildWireText() {
+  const events = getSortedEvents();
+  const nonReg = events.filter(e => e.category !== '监管诉讼' && e.category !== '政策与审核');
+  const reg = events.filter(e => e.category === '监管诉讼' || e.category === '政策与审核');
+  const maxReg = Math.max(1, Math.floor(nonReg.length / 2));
+  const selected = [...nonReg.slice(0, 4), ...reg.slice(0, maxReg)];
+  const baseUrl = location.origin + location.pathname;
+  const lines = [
+    `本轮上站/更新 ${selected.length} 条（产品与商业优先，监管占比已控 ≤ 1/3）：`,
+    '',
+    '【上站/更新】'
+  ];
+  selected.forEach((ev, i) => {
+    const srcUrl = (ev.nodes && ev.nodes[ev.nodes.length - 1] && ev.nodes[ev.nodes.length - 1].sources && ev.nodes[ev.nodes.length - 1].sources[0]?.url) || '';
+    lines.push(`${i + 1}. ${ev.product}：${ev.title}。${ev.judgment} 来源：${srcUrl} 快报：${baseUrl}#${ev.id}`);
+  });
+  return lines.join('\n');
+}
+
+function openWireDrawer() {
+  const wire = buildWireText();
+  document.getElementById('drawerBody').innerHTML = `
+    <div class="drawer-head">
+      <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent)">转发短讯生成器（符合聊天口径）</span>
+      <button class="tool-btn" onclick="closeDrawer()">关闭 ✕</button>
+    </div>
+    <p style="font-size:12.5px;color:var(--ink-muted);margin-bottom:10px">纯文本 URL 直出，产品与商业优先，自动控制监管条目占比 ≤ 1/3，不含针对具体公司的影响推测。</p>
+    <textarea class="code-area" id="wireOut">${wire}</textarea>
+    <div style="margin-top:12px;display:flex;gap:10px">
+      <button class="chip active" onclick="copyText(document.getElementById('wireOut').value)">一键复制短讯</button>
+    </div>
+  `;
+  document.getElementById('drawerBackdrop').classList.add('open');
+}
+
+function validateDataJson(obj) {
+  const errs = [];
+  const allowedCats = ['商店变化', '政策与审核', '监管诉讼', '团队应对', '资本与经营'];
+  const allowedVerify = ['已核原文', '未核原文', '说法冲突'];
+  const timeRe = /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+08:00|\d{4}-\d{2}-\d{2}|\d{4}-\d{2})$/;
+  if (!obj.meta || !obj.meta.lastChecked) errs.push('缺少 meta.lastChecked');
+  if (!Array.isArray(obj.events)) errs.push('events 必须是数组');
+  const raw = JSON.stringify(obj);
+  ['对心辰', '对Mira', '对Delulu', '本站实测', '本站扩大范围'].forEach(w => {
+    if (raw.includes(w)) errs.push('包含禁用表述：' + w);
+  });
+  (obj.events || []).forEach(ev => {
+    if (!allowedCats.includes(ev.category)) errs.push(`事件 ${ev.id} 分类非法：${ev.category}`);
+    if (!['重点', '一般'].includes(ev.importance)) errs.push(`事件 ${ev.id} importance 只能是 重点/一般`);
+    (ev.nodes || []).forEach((n, idx) => {
+      if (!timeRe.test(n.at || '')) errs.push(`事件 ${ev.id} 节点 ${idx} 时间格式不符 UTC+8 规范：${n.at}`);
+      if (!allowedVerify.includes(n.verify)) errs.push(`事件 ${ev.id} 节点 ${idx} verify 非法：${n.verify}`);
+      if (n.verify === '说法冲突' && (!Array.isArray(n.claims) || n.claims.length < 2)) errs.push(`事件 ${ev.id} 节点 ${idx} 为说法冲突但缺少 claims`);
+    });
+  });
+  return errs;
+}
+
+function openJsonDrawer() {
+  const errs = validateDataJson(APP_DATA);
+  document.getElementById('drawerBody').innerHTML = `
+    <div class="drawer-head">
+      <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent)">data.json 协议校验与导出</span>
+      <button class="tool-btn" onclick="closeDrawer()">关闭 ✕</button>
+    </div>
+    <div style="padding:10px 12px;border:1px solid ${errs.length?'var(--err)':'var(--ok)'};margin-bottom:12px;font-size:12.5px">
+      ${errs.length ? '发现 ' + errs.length + ' 项规范问题：' + errs.join('；') : '✓ 校验通过：严格符合 data.json 协议（UTC+8、5分类、核实状态、无禁用推论）。'}
+    </div>
+    <textarea class="code-area" id="jsonEditor">${JSON.stringify(APP_DATA, null, 2)}</textarea>
+    <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+      <button class="chip active" onclick="applyEditedJson()">校验并热加载预览</button>
+      <button class="chip" onclick="downloadJson()">导出 data.json</button>
+    </div>
+  `;
+  document.getElementById('drawerBackdrop').classList.add('open');
+}
+
+function applyEditedJson() {
+  try {
+    const parsed = JSON.parse(document.getElementById('jsonEditor').value);
+    const errs = validateDataJson(parsed);
+    if (errs.length) return alert('校验未通过：\n' + errs.join('\n'));
+    APP_DATA = parsed;
+    renderAll();
+    alert('已热加载新数据！');
+  } catch (e) {
+    alert('JSON 语法错误：' + e.message);
+  }
+}
+
+function downloadJson() {
+  const blob = new Blob([JSON.stringify(APP_DATA, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'data.json';
+  a.click();
+}
+
+function copySingleWire(id) {
+  const ev = (APP_DATA.events || []).find(e => e.id === id);
+  if (!ev) return;
+  const srcUrl = (ev.nodes && ev.nodes[ev.nodes.length - 1]?.sources?.[0]?.url) || '';
+  copyText(`${ev.product}：${ev.title}。${ev.judgment} 来源：${srcUrl} 快报：${location.origin}${location.pathname}#${ev.id}`);
+}
+
+function copyText(txt) {
+  navigator.clipboard.writeText(txt).then(() => alert('已复制到剪贴板')).catch(() => {});
+}
+
+function closeDrawer() {
+  document.getElementById('drawerBackdrop').classList.remove('open');
+}
+
+function switchView(name, btn) {
+  document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+}
+
+function onSearchInput(val) {
+  searchQuery = val;
+  if (val.trim()) {
+    switchView('archive', document.querySelector('[data-view="archive"]'));
+  }
+  renderArchive();
+}
+
+function toggleTheme() {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('themeBtn').textContent = isDark ? '[ 夜读 ]' : '[ 日读 ]';
+  localStorage.setItem('intel_theme', isDark ? 'light' : 'dark');
+}
+
+function tickClock() {
+  const now = new Date();
+  const bj = new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
+  const pad = n => String(n).padStart(2, '0');
+  document.getElementById('clockNow').textContent =
+    `${bj.getFullYear()}-${pad(bj.getMonth()+1)}-${pad(bj.getDate())} ${pad(bj.getHours())}:${pad(bj.getMinutes())}:${pad(bj.getSeconds())}`;
+  const slot = Math.floor(bj.getMinutes() / 10) % 6;
+  document.getElementById('scanSlotInfo').textContent = `当前扫描格：#${slot} ${SIX_SLOTS[slot].name} + #${(slot+1)%6}`;
+}
+
+function renderAll() {
+  renderHeaderMeta();
+  renderRadar();
+  renderFrontPage();
+  renderArchive();
+  renderOrg();
+  renderStore();
+  renderRules();
+}
+
+if (localStorage.getItem('intel_theme') === 'dark') {
+  document.documentElement.setAttribute('data-theme', 'dark');
+  document.getElementById('themeBtn').textContent = '[ 日读 ]';
+}
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+    e.preventDefault();
+    document.getElementById('globalSearch').focus();
+  } else if (e.key === 'Escape') {
+    closeDrawer();
+  }
+});
+
+renderAll();
+tickClock();
+setInterval(tickClock, 1000);
+fetchLiveData();
+setInterval(fetchLiveData, 120000);
+
+if (location.hash && location.hash.length > 1) {
+  openEventDrawer(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
