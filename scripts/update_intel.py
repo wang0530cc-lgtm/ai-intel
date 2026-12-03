@@ -92,8 +92,9 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
     if not api_key:
         raise RuntimeError("未配置 GEMINI_API_KEY")
 
-        model = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").removeprefix("models/")
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+model_name = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip().removeprefix("models/")
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+
 
 
     prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
