@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -84,13 +85,27 @@ def scan_rss() -> tuple[list[dict], list[str]]:
     return items, gaps
 
 
+def list_available_models(api_key: str) -> list[str]:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    try:
+        raw = fetch_url(url, timeout=15)
+        data = json.loads(raw)
+        names = []
+        for m in data.get("models", []):
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" in methods:
+                n = (m.get("name") or "").removeprefix("models/")
+                if n:
+                    names.append(n)
+        return names
+    except Exception:
+        return []
+
+
 def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], gaps: list[str]) -> dict:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("未配置 GEMINI_API_KEY")
-
-    model_name = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip().removeprefix("models/")
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
 
     prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
 请根据最新抓取的【10区商店实测数据】和【近48小时新闻线索】，增量更新现有的 `data.json`。
@@ -125,16 +140,52 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
             "responseMimeType": "application/json",
         },
     }
-    req = urllib.request.Request(
-        endpoint,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=90) as resp:
-        body = json.loads(resp.read().decode("utf-8"))
-    text = body["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(text)
+    body_bytes = json.dumps(payload).encode("utf-8")
+
+    env_model = os.environ.get("GEMINI_MODEL", "").strip().removeprefix("models/")
+    candidates = []
+    if env_model:
+        candidates.append(env_model)
+    for fallback in ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-1.5-flash"]:
+        if fallback not in candidates:
+            candidates.append(fallback)
+
+    avail = list_available_models(api_key)
+    if avail:
+        print(f"可用模型列表: {avail[:8]}", file=sys.stderr)
+        for m in avail:
+            if "flash" in m and m not in candidates:
+                candidates.insert(0, m)
+
+    last_err = None
+    for model_name in candidates:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        req = urllib.request.Request(
+            endpoint,
+            data=body_bytes,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                resp_json = json.loads(resp.read().decode("utf-8"))
+            text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(text)
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="replace")[:300]
+            print(f"模型 {model_name} 失败 ({e.code}): {err_body}", file=sys.stderr)
+            last_err = e
+            if e.code == 404:
+                continue
+            raise
+        except Exception as e:
+            print(f"模型 {model_name} 异常: {type(e).__name__}: {e}", file=sys.stderr)
+            last_err = e
+            continue
+
+    if last_err:
+        raise last_err
+    raise RuntimeError("无可用 Gemini 模型")
 
 
 def validate_data(obj: dict) -> list[str]:
