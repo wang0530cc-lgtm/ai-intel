@@ -19,7 +19,7 @@ jobs:
       - name: Run Intel Updater
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-2.0-flash"
+          GEMINI_MODEL: "gemini-2.5-flash"
         run: python3 scripts/update_intel.py
 
       - name: Commit and Push if changed
