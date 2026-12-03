@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 import datetime
+import http.client
 import json
 import os
 import re
+import ssl
 import sys
-import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -38,13 +40,42 @@ RSS_FEEDS = [
 ]
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AICompanionIntelBot/1.0)"}
-DIRECT_OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
 
-def fetch_url(url: str, timeout: int = 15) -> str:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with DIRECT_OPENER.open(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+def direct_get_text(url: str, timeout: int = 15) -> str:
+    parsed = urllib.parse.urlparse(url)
+    host = parsed.hostname
+    port = parsed.port or (443 if parsed.scheme == "https" else 80)
+    path = parsed.path or "/"
+    if parsed.query:
+        path = f"{path}?{parsed.query}"
+
+    ctx = ssl.create_default_context()
+    if parsed.scheme == "https":
+        conn = http.client.HTTPSConnection(host, port, timeout=timeout, context=ctx)
+    else:
+        conn = http.client.HTTPConnection(host, port, timeout=timeout)
+    try:
+        conn.request("GET", path, headers=HEADERS)
+        resp = conn.getresponse()
+        raw = resp.read().decode("utf-8", errors="replace")
+        if resp.status >= 400:
+            raise RuntimeError(f"HTTP {resp.status} for {host}{path}")
+        return raw
+    finally:
+        conn.close()
+
+
+def gemini_post_json(path: str, payload_bytes: bytes, timeout: int = 90) -> tuple[int, str]:
+    ctx = ssl.create_default_context()
+    conn = http.client.HTTPSConnection("generativelanguage.googleapis.com", 443, timeout=timeout, context=ctx)
+    try:
+        conn.request("POST", path, body=payload_bytes, headers={"Content-Type": "application/json"})
+        resp = conn.getresponse()
+        raw = resp.read().decode("utf-8", errors="replace")
+        return resp.status, raw
+    finally:
+        conn.close()
 
 
 def scan_app_store() -> tuple[dict, list[str]]:
@@ -56,7 +87,7 @@ def scan_app_store() -> tuple[dict, list[str]]:
     for cc in REGIONS:
         url = f"https://itunes.apple.com/lookup?id={ids}&country={cc}"
         try:
-            raw = fetch_url(url, timeout=15)
+            raw = direct_get_text(url, timeout=15)
             found_ids = {str(item.get("trackId")) for item in json.loads(raw).get("results", [])}
             for app_id, name in id_to_name.items():
                 matrix[name].append("1" if app_id in found_ids else "0")
@@ -73,7 +104,7 @@ def scan_rss() -> tuple[list[dict], list[str]]:
     gaps = []
     for label, url in RSS_FEEDS:
         try:
-            xml_text = fetch_url(url, timeout=15)
+            xml_text = direct_get_text(url, timeout=15)
             root = ET.fromstring(xml_text)
             for item in root.findall(".//item")[:10]:
                 title = (item.findtext("title") or "").strip()
@@ -87,16 +118,15 @@ def scan_rss() -> tuple[list[dict], list[str]]:
 
 
 def list_available_models(api_key: str) -> list[str]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
     try:
-        raw = fetch_url(url, timeout=15)
+        raw = direct_get_text(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}", timeout=15)
         data = json.loads(raw)
         names = []
         for m in data.get("models", []):
             methods = m.get("supportedGenerationMethods") or []
             if "generateContent" in methods:
                 n = (m.get("name") or "").removeprefix("models/")
-                if n and "tts" not in n.lower():
+                if n and "tts" not in n.lower() and "deep-research" not in n.lower():
                     names.append(n)
         return names
     except Exception:
@@ -158,7 +188,7 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
         if not avail or m in avail:
             candidates.append(m)
     for m in avail:
-        if m not in candidates and "tts" not in m.lower():
+        if m not in candidates:
             candidates.append(m)
 
     last_err = None
@@ -173,25 +203,20 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
             "generationConfig": gen_cfg,
         }
         body_bytes = json.dumps(payload).encode("utf-8")
-        endpoint = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model_name}:generateContent?key={api_key}"
-        req = urllib.request.Request(
-            endpoint,
-            data=body_bytes,
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
+        path = f"/v1beta/models/{model_name}:generateContent?key={api_key}"
+
         try:
-            with DIRECT_OPENER.open(req, timeout=90) as resp:
-                resp_json = json.loads(resp.read().decode("utf-8"))
+            status, raw_body = gemini_post_json(path, body_bytes, timeout=90)
+            if status >= 400:
+                print(f"模型 {model_name} 失败 ({status}): {raw_body[:300]}", file=sys.stderr)
+                last_err = RuntimeError(f"HTTP {status} on {model_name}")
+                if status in (400, 404, 429):
+                    continue
+                raise last_err
+
+            resp_json = json.loads(raw_body)
             text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
             return parse_json_text(text)
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="replace")[:300]
-            print(f"模型 {model_name} 失败 ({e.code}): {err_body}", file=sys.stderr)
-            last_err = e
-            if e.code in (400, 404, 429):
-                continue
-            raise
         except Exception as e:
             print(f"模型 {model_name} 异常: {type(e).__name__}: {e}", file=sys.stderr)
             last_err = e
@@ -233,9 +258,6 @@ def validate_data(obj: dict) -> list[str]:
 
 
 def main():
-    for k in ["HTTP_PROXY", "HTTPS_PROXY", "http_proxy", "https_proxy", "ALL_PROXY", "all_proxy"]:
-        os.environ.pop(k, None)
-
     data_path = Path("data.json")
     current_data = json.loads(data_path.read_text(encoding="utf-8"))
 
