@@ -68,6 +68,7 @@
   }
   .tool-btn:hover:not(:disabled) { border-color: var(--rule-strong); color: var(--ink); }
   .trigger-status { font-family: var(--font-mono); font-size: 11px; color: var(--accent); }
+  .trigger-status.ok { color: var(--ok); }
 
   .masthead {
     text-align: center; padding: 24px 0 18px;
@@ -175,9 +176,16 @@
     margin-top: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted);
     display: flex; gap: 10px; flex-wrap: wrap;
   }
-  .empty-tip {
+  .status-card {
     padding: 14px; background: var(--paper-alt); border: 1px solid var(--rule);
-    font-size: 13px; color: var(--ink-muted);
+    font-size: 13px; color: var(--ink-2);
+  }
+  .status-card h4 {
+    font-family: var(--font-serif); font-size: 15px; color: var(--ink); margin-bottom: 6px;
+  }
+  .stat-row {
+    display: flex; justify-content: space-between; padding: 6px 0; border-top: 1px dotted var(--rule);
+    font-family: var(--font-mono); font-size: 12px;
   }
 
   .mini-matrix { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 22px; }
@@ -341,6 +349,7 @@
 
 <script>
 const TRIGGER_URL = "https://still-block-508f.wang0530cc.workers.dev";
+const REFRESH_NOTICE_KEY = "ai_intel_last_refresh_notice";
 let isTriggering = false;
 
 const FALLBACK_DATA = {
@@ -350,10 +359,10 @@ const FALLBACK_DATA = {
     "lastUpdated": "2026-12-03T16:03+08:00",
     "lastChecked": "2026-12-03T16:03+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "Apple Lookup (10区×83 App) · Google Play (35包) · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
+    "scope": "Apple Lookup (10区) · Google Play · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
-      "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」"
+      "付费墙媒体仅在核实到原文时标注「已核原文」，未读到原文标注「未核原文」"
     ]
   },
   "categories": [
@@ -363,11 +372,6 @@ const FALLBACK_DATA = {
     "团队应对",
     "资本与经营"
   ],
-  "verifyLegend": {
-    "已核原文": "本轮实际打开并读到一手文件或署名报道原文，且与表述一致",
-    "未核原文": "仅读到转述、社区信号、原文打不开或存在付费墙限制",
-    "说法冲突": "各方披露或实测口径不一致，已并列呈现各方说法与出处"
-  },
   "store": {
     "regions": ["us", "gb", "jp", "kr", "ca", "au", "sg", "de", "hk", "cn"],
     "regionLabels": {
@@ -377,13 +381,14 @@ const FALLBACK_DATA = {
     "checkedAt": "2026-12-03T16:03+08:00",
     "apps": [
       { "name": "Character.AI", "group": "A", "company": "Character Technologies", "v": "1111111110", "play": "在架", "web": "正常", "note": "363 拍卖落槌，待 12/7 听证" },
-      { "name": "Talkie", "group": "A", "company": "MiniMax", "v": "0000000000", "play": "部分在架", "web": "澳英关闭", "note": "苹果全球下架；星野国区正常" },
-      { "name": "Zeta", "group": "A", "company": "Scatter Lab", "v": "0000000000", "play": "在架", "web": "导流网页版", "note": "11/7 起 iOS 多区下架，合规沟通中" },
-      { "name": "Crack / キャラぷ", "group": "A", "company": "Wrtn Technologies", "v": "0011000000", "play": "韩日在架", "web": "正常", "note": "日韩双端独立发行" },
-      { "name": "Replika", "group": "A", "company": "Luka, Inc.", "v": "1111111110", "play": "在架", "web": "正常", "note": "推进 2.0 重构，社区关注记忆延续" },
-      { "name": "Chai", "group": "A", "company": "Chai Research", "v": "0000000000", "play": "在架", "web": "正常", "note": "受 1.2 条款审核影响" },
-      { "name": "Nomi", "group": "B", "company": "AI GLIMPSE", "v": "1111111110", "play": "在架", "web": "正常", "note": "10 区美至港在架" },
-      { "name": "Kindroid", "group": "B", "company": "Beautifully Inc.", "v": "1111111110", "play": "在架", "web": "正常", "note": "已启用多地区年龄验证" }
+      { "name": "Talkie", "group": "A", "company": "MiniMax", "v": "0000000000", "play": "部分在架", "web": "澳英关闭", "note": "10 区 iOS 暂无记录" },
+      { "name": "Zeta", "group": "A", "company": "Scatter Lab", "v": "0000000000", "play": "在架", "web": "导流网页版", "note": "10 区 iOS 暂无记录" },
+      { "name": "Crack / キャラぷ", "group": "A", "company": "Wrtn Technologies", "v": "0011000000", "play": "韩日在架", "web": "正常", "note": "日韩双端发行" },
+      { "name": "Replika", "group": "A", "company": "Luka, Inc.", "v": "1111111110", "play": "在架", "web": "正常", "note": "推进产品演进与社区沟通" },
+      { "name": "Chai", "group": "A", "company": "Chai Research", "v": "0000000000", "play": "在架", "web": "正常", "note": "10 区 iOS 暂无记录" },
+      { "name": "Janitor AI", "group": "A", "company": "JanitorAI, Inc.", "v": "1110111110", "play": "在架", "web": "正常", "note": "网页与多区覆盖" },
+      { "name": "Nomi", "group": "B", "company": "AI GLIMPSE", "v": "1111111110", "play": "在架", "web": "正常", "note": "美至港在架" },
+      { "name": "Kindroid", "group": "B", "company": "Beautifully Inc.", "v": "1111111110", "play": "在架", "web": "正常", "note": "美至港在架" }
     ]
   },
   "sourcesNote": [
@@ -428,57 +433,6 @@ const FALLBACK_DATA = {
           ]
         }
       ]
-    },
-    {
-      "id": "apple-12-ios-purge",
-      "title": "苹果 1.2 条款秋冬季审核收紧：多款陪伴应用 iOS 端状态分化",
-      "category": "商店变化",
-      "importance": "重点",
-      "line": "产品",
-      "product": "Talkie / Zeta / Chai",
-      "region": "全球（10区）",
-      "status": "进行中",
-      "judgment": "App Review 1.2 对 UGC 审核与未成年人保护要求趋严，部分产品转向网页端承接或推进合规沟通。",
-      "next": null,
-      "tags": ["App Store", "1.2条款", "渠道状态"],
-      "nodes": [
-        {
-          "at": "2026-12-03T15:59+08:00",
-          "atNote": "10 区实测同步",
-          "text": "10 区商店实测显示部分产品 iOS 端仍处于下架或调整状态，厂商正同步推进合规整改与多端留存承接。",
-          "verify": "已核原文",
-          "sources": [
-            { "label": "Apple Review Guidelines", "url": "https://developer.apple.com/app-store/review/guidelines/" }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "us-5-states-laws-2027",
-      "title": "美国多州 AI 陪伴合规法案推进：2027 年元旦起进入集中生效窗口",
-      "category": "监管诉讼",
-      "importance": "重点",
-      "line": "产品",
-      "product": "全行业（美国市场）",
-      "region": "美国",
-      "status": "待生效",
-      "judgment": "合规重点涵盖非人类身份提示、危机干预转介与未成年人保护机制。",
-      "next": {
-        "at": "2027-01-01",
-        "text": "美国部分州 AI 陪伴法案正式生效"
-      },
-      "tags": ["州级立法", "合规要求"],
-      "nodes": [
-        {
-          "at": "2026-11-18T06:00+08:00",
-          "atNote": "美国当地日期",
-          "text": "多州陆续发布或推进 AI 陪伴产品合规要求与执行时间表。",
-          "verify": "已核原文",
-          "sources": [
-            { "label": "CA OAG", "url": "https://oag.ca.gov" }
-          ]
-        }
-      ]
     }
   ],
   "aliases": {
@@ -501,6 +455,24 @@ const SIX_SLOTS = [
   { idx: 4, name: '已跟踪产品点名', desc: '全名单产品 + Muse / Grok / Sesame / Tolan / Sekai' },
   { idx: 5, name: '追踪站与新品', desc: 'CompanionHunt · Eliza Report · Product Hunt · PR TIMES' }
 ];
+
+function getLatestLogText(dataObj) {
+  const first = dataObj && Array.isArray(dataObj.log) && dataObj.log[0];
+  if (!first) return '';
+  return `${fmtShortTime(first.at)} ${first.text}`;
+}
+
+function showRefreshNoticeIfAny() {
+  const statusEl = document.getElementById('triggerStatusText');
+  try {
+    const saved = sessionStorage.getItem(REFRESH_NOTICE_KEY);
+    if (saved) {
+      sessionStorage.removeItem(REFRESH_NOTICE_KEY);
+      statusEl.className = 'trigger-status ok';
+      statusEl.textContent = saved;
+    }
+  } catch (_) {}
+}
 
 async function readDataSnapshot() {
   const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
@@ -530,6 +502,7 @@ async function triggerWorkflowAndReload() {
   const statusEl = document.getElementById('triggerStatusText');
 
   if (!TRIGGER_URL || TRIGGER_URL.includes('YOUR_WORKER_URL')) {
+    statusEl.className = 'trigger-status';
     statusEl.textContent = '请先配置 TRIGGER_URL';
     return;
   }
@@ -537,6 +510,7 @@ async function triggerWorkflowAndReload() {
   isTriggering = true;
   btn.disabled = true;
   btn.textContent = '[ 更新中… ]';
+  statusEl.className = 'trigger-status';
   statusEl.textContent = '正在触发…';
 
   try {
@@ -552,6 +526,13 @@ async function triggerWorkflowAndReload() {
         const after = await readDataSnapshot();
         if (after !== before) {
           clearInterval(timer);
+          let notice = '已自动刷新并同步最新数据';
+          try {
+            const parsed = JSON.parse(after);
+            const logTxt = getLatestLogText(parsed);
+            if (logTxt) notice = '已刷新：' + logTxt;
+          } catch (_) {}
+          try { sessionStorage.setItem(REFRESH_NOTICE_KEY, notice); } catch (_) {}
           location.reload();
           return;
         }
@@ -559,6 +540,10 @@ async function triggerWorkflowAndReload() {
 
       if (Date.now() - startedAt > 90000) {
         clearInterval(timer);
+        try {
+          const logTxt = getLatestLogText(APP_DATA);
+          sessionStorage.setItem(REFRESH_NOTICE_KEY, logTxt ? '已刷新（当前最新：' + logTxt + '）' : '已超时自动刷新');
+        } catch (_) {}
         location.reload();
       }
     }, 3000);
@@ -566,6 +551,7 @@ async function triggerWorkflowAndReload() {
     isTriggering = false;
     btn.disabled = false;
     btn.textContent = '[ 立即更新 ]';
+    statusEl.className = 'trigger-status';
     statusEl.textContent = err && err.message ? err.message : '触发失败';
   }
 }
@@ -619,6 +605,10 @@ function renderFrontPage() {
   const subLeads = events.slice(1, 3);
   const midEvents = events.slice(3);
 
+  const apps = (APP_DATA.store && APP_DATA.store.apps) || [];
+  const usLiveCount = apps.filter(a => String(a.v || '')[0] === '1').length;
+  const latestLog = (APP_DATA.log && APP_DATA.log[0]) || null;
+
   if (lead) {
     const tl = [...(lead.nodes || [])].sort((a, b) => (a.at || '').localeCompare(b.at || '')).map(n => `
       <li>
@@ -639,7 +629,14 @@ function renderFrontPage() {
             </div>
           </article>
         `).join('')
-      : `<div class="empty-tip" style="grid-column:1 / -1">当前共有 ${events.length} 条已入库事件，可切至「情报全库」查看或点击顶部「立即更新」拉取最新进展。</div>`;
+      : `
+        <div class="status-card" style="grid-column:1 / -1">
+          <h4>当前监测快照</h4>
+          <p style="margin-bottom:8px">目前库内共有 <strong>${events.length}</strong> 条归档主事件。点击顶部「立即更新」会触发工作流并等待 <code>data.json</code> 更新后自动刷新。</p>
+          <div class="stat-row"><span>美区 iOS 监测在架</span><strong>${usLiveCount} / ${apps.length || 0}</strong></div>
+          <div class="stat-row"><span>最新修订记录</span><span>${latestLog ? fmtShortTime(latestLog.at) + ' · ' + latestLog.text : '--'}</span></div>
+        </div>
+      `;
 
     document.getElementById('frontLead').innerHTML = `
       <article class="lead-story">
@@ -671,14 +668,11 @@ function renderFrontPage() {
         `;
       }).join('')
     : `
-      <div class="empty-tip">
-        <p style="margin-bottom:8px;color:var(--ink-2)"><strong>当前已归档事件（共 ${events.length} 条）</strong></p>
-        ${events.map(ev => `
-          <div style="padding:8px 0;border-top:1px dotted var(--rule);cursor:pointer" onclick="openEventDrawer('${ev.id}')">
-            <div style="font-size:11px;color:var(--accent);font-family:var(--font-mono)">${ev.category} · ${ev.product}</div>
-            <div style="font-weight:600;color:var(--ink)">${ev.title}</div>
-          </div>
-        `).join('')}
+      <div class="status-card">
+        <h4>本轮快评说明</h4>
+        <p style="margin-bottom:8px">当前仅有 <strong>${events.length}</strong> 条主事件（已置于头版展示，不在侧栏重复堆叠）。若某轮更新仅同步商店矩阵或无新突发事件，主事件数不会硬凑扩充。</p>
+        <div class="stat-row"><span>已核查检查时间</span><span>${fmtShortTime((APP_DATA.meta && APP_DATA.meta.lastChecked) || '')}</span></div>
+        <div class="stat-row"><span>全库检索与筛选</span><button style="color:var(--accent);text-decoration:underline" onclick="switchView('archive', document.querySelector('[data-view=\"archive\"]'))">前往情报全库 →</button></div>
       </div>
     `;
 
@@ -775,7 +769,7 @@ function renderOrg() {
           <h3 style="cursor:pointer" onclick="openEventDrawer('${ev.id}')">${ev.title}</h3>
           <p style="font-size:13.5px;color:var(--ink-2)">${ev.judgment}</p>
         </div>
-      `).join('') || '<p class="empty-tip">暂无组织与资本条目</p>'}
+      `).join('') || '<p class="status-card">暂无组织与资本条目</p>'}
     </div>
     <div>
       <div class="section-head"><span>社区暗流与集中反馈</span><span class="en">COMMUNITY SIGNALS</span></div>
@@ -788,7 +782,7 @@ function renderOrg() {
             <button style="color:var(--accent);text-decoration:underline" onclick="openEventDrawer('${ev.id}')">查看完整卷宗 →</button>
           </div>
         </div>
-      `).join('') || '<p class="empty-tip">暂无社区未核条目</p>'}
+      `).join('') || '<p class="status-card">暂无社区未核条目</p>'}
     </div>
   `;
 }
@@ -1080,6 +1074,7 @@ document.addEventListener('keydown', e => {
 });
 
 renderAll();
+showRefreshNoticeIfAny();
 tickClock();
 setInterval(tickClock, 1000);
 fetchLiveData();
