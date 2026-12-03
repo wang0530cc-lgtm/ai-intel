@@ -97,7 +97,7 @@ endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name
 
 
 
-    prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
+prompt = f"""你是「AI 陪伴情报局」的主编。当前北京时间：{NOW_STR}。
 请根据最新抓取的【10区商店实测数据】和【近48小时新闻线索】，增量更新现有的 `data.json`。
 
 严格遵守以下红线：
