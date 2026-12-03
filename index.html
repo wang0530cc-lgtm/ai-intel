@@ -50,6 +50,7 @@
   }
   a { color: inherit; text-decoration: none; }
   button { font-family: inherit; background: none; border: none; color: inherit; cursor: pointer; }
+  button:disabled { opacity: 0.55; cursor: not-allowed; }
 
   .wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px 64px; }
 
@@ -65,7 +66,8 @@
     padding: 3px 8px; border: 1px solid var(--rule); font-family: var(--font-mono); font-size: 11px;
     color: var(--ink-2); transition: border-color .15s, color .15s;
   }
-  .tool-btn:hover { border-color: var(--rule-strong); color: var(--ink); }
+  .tool-btn:hover:not(:disabled) { border-color: var(--rule-strong); color: var(--ink); }
+  .trigger-status { font-family: var(--font-mono); font-size: 11px; color: var(--accent); }
 
   .masthead {
     text-align: center; padding: 26px 0 18px;
@@ -273,6 +275,8 @@
       <span id="lastUpdatedInfo">最后更新：--</span>
     </div>
     <div class="right">
+      <button class="tool-btn" id="triggerUpdateBtn" onclick="triggerWorkflowAndReload()">[ 立即更新 ]</button>
+      <span class="trigger-status" id="triggerStatusText"></span>
       <button class="tool-btn" onclick="openWireDrawer()">[ 转发短讯 ]</button>
       <button class="tool-btn" onclick="openJsonDrawer()">[ data.json 校验/导出 ]</button>
       <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">[ 夜读 ]</button>
@@ -332,6 +336,9 @@
 </div>
 
 <script>
+const TRIGGER_URL = "https://still-block-508f.wang0530cc.workers.dev";
+let isTriggering = false;
+
 const FALLBACK_DATA = {
   "meta": {
     "title": "AI 陪伴情报局",
@@ -943,16 +950,67 @@ const SIX_SLOTS = [
   { idx: 5, name: '追踪站与新品', desc: 'CompanionHunt · Eliza Report · Product Hunt · PR TIMES' }
 ];
 
+async function readDataSnapshot() {
+  const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  return await res.text();
+}
+
 async function fetchLiveData() {
   try {
-    const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const json = await res.json();
+    const raw = await readDataSnapshot();
+    const json = JSON.parse(raw);
     if (json && Array.isArray(json.events)) {
       APP_DATA = json;
       renderAll();
     }
   } catch (e) {}
+}
+
+async function triggerWorkflowAndReload() {
+  if (isTriggering) return;
+  const btn = document.getElementById('triggerUpdateBtn');
+  const statusEl = document.getElementById('triggerStatusText');
+
+  if (!TRIGGER_URL || TRIGGER_URL.includes('YOUR_WORKER_URL')) {
+    statusEl.textContent = '请先配置 TRIGGER_URL';
+    return;
+  }
+
+  isTriggering = true;
+  btn.disabled = true;
+  btn.textContent = '[ 更新中… ]';
+  statusEl.textContent = '正在触发…';
+
+  try {
+    const before = await readDataSnapshot();
+    const resp = await fetch(TRIGGER_URL, { method: 'POST' });
+    if (!resp.ok) throw new Error('触发失败 (' + resp.status + ')');
+
+    statusEl.textContent = '已触发，等待更新后自动刷新…';
+    const startedAt = Date.now();
+
+    const timer = setInterval(async () => {
+      try {
+        const after = await readDataSnapshot();
+        if (after !== before) {
+          clearInterval(timer);
+          location.reload();
+          return;
+        }
+      } catch (_) {}
+
+      if (Date.now() - startedAt > 90000) {
+        clearInterval(timer);
+        location.reload();
+      }
+    }, 3000);
+  } catch (err) {
+    isTriggering = false;
+    btn.disabled = false;
+    btn.textContent = '[ 立即更新 ]';
+    statusEl.textContent = err && err.message ? err.message : '触发失败';
+  }
 }
 
 function getLatestNodeTime(ev) {
