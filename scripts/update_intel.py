@@ -93,7 +93,7 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
         raise RuntimeError("未配置 GEMINI_API_KEY")
 
 model_name = (os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash").strip().removeprefix("models/")
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
 
 
 
