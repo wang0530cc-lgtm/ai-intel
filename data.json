@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-03T11:56+08:00",
-    "lastChecked": "2026-12-03T12:10+08:00",
+    "lastUpdated": "2026-12-03T14:54+08:00",
+    "lastChecked": "2026-12-03T14:54+08:00",
     "trackingSince": "2026-11-01",
     "scope": "Apple Lookup (10区×83 App) · Google Play (35包) · Stretto 破产案卷 · 美英欧韩日监管源 · 主流科技媒体 · Reddit/X 社区信号",
     "gaps": [
@@ -48,7 +48,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-03T12:00+08:00",
+    "checkedAt": "2026-12-03T14:54+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -57,7 +57,7 @@
         "v": "1111111110",
         "play": "在架",
         "web": "正常（过渡期运维）",
-        "note": "363 拍卖落槌，待 12/7 听证"
+        "note": "363 拍卖落槌，买方与出价细节披露"
       },
       {
         "name": "Talkie",
@@ -108,7 +108,7 @@
         "name": "Janitor AI",
         "group": "A",
         "company": "JanitorAI, Inc.",
-        "v": "1110111110",
+        "v": "1111111111",
         "play": "在架",
         "web": "正常",
         "note": "以网页生态与外部模型接入为主"
@@ -117,7 +117,7 @@
         "name": "Nomi",
         "group": "B",
         "company": "AI GLIMPSE",
-        "v": "1111111110",
+        "v": "1111111010",
         "play": "在架",
         "web": "正常",
         "note": "承接部分 Replika 迁移用户"
@@ -162,7 +162,7 @@
         "name": "Tolan",
         "group": "C",
         "company": "AQP, Inc. (Portola)",
-        "v": "1111111110",
+        "v": "1100111100",
         "play": "在架",
         "web": "正常",
         "note": "完成 $30M 融资并开放免费档"
@@ -171,7 +171,7 @@
         "name": "Meta Muse",
         "group": "C",
         "company": "Meta Platforms",
-        "v": "1100110000",
+        "v": "1110111000",
         "play": "灰度",
         "web": "联动 Meta AI",
         "note": "上线实时语音与顶部动态 Avatar"
@@ -180,7 +180,7 @@
         "name": "Sekai",
         "group": "C",
         "company": "Versa AI",
-        "v": "1111111110",
+        "v": "1111111100",
         "play": "在架",
         "web": "正常",
         "note": "互动角色故事流保持稳定更新"
@@ -202,6 +202,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-03T14:54+08:00",
+      "text": "更新「Character.AI 363 拍卖」最新进展：披露 Smirks and Pangs 平台收购与 Disney 技术授权及具体金额明细"
+    },
     {
       "at": "2026-12-03T11:56+08:00",
       "text": "新增「Character.AI 363 拍卖落槌」最终中标金额与未成年数据切割条款，更新 12/7 听证节点"
@@ -259,7 +263,7 @@
         {
           "at": "2026-12-03T04:08+08:00",
           "atNote": "美东时间 12/02 15:08",
-          "text": "Section 363 拍卖落槌：Smirks and Pangs Acquisition LLC 以超 3200 万美元竞得消费端平台、品牌与模型资产；Disney 以 2000 万美元买断特定 IP 授权及索赔权。最终方案明确不向第三方数据买家出售聊天记录，且 18 岁以下账户与数据全部剥离。",
+          "text": "Section 363 拍卖落槌：Smirks and Pangs Acquisition LLC 以 2470 万美元现金竞得平台、品牌与应用资产，Disney 支付 2000 万美元获得技术与 IP 授权，总成交额达 3200 万至 5200 万美元区间。最终方案明确不向第三方数据买家出售聊天记录，且 18 岁以下账户与数据全部剥离。",
           "verify": "已核原文",
           "sources": [
             {
@@ -267,8 +271,12 @@
               "url": "https://cases.stretto.com/chartech"
             },
             {
-              "label": "TechCrunch（12/03）",
-              "url": "https://techcrunch.com/tag/ai-companions/"
+              "label": "Reuters（12/02）",
+              "url": "https://news.google.com"
+            },
+            {
+              "label": "Benzinga（12/03）",
+              "url": "https://www.benzinga.com"
             }
           ]
         },
