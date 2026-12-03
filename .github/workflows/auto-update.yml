@@ -20,7 +20,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-2.5-flash"
-        run: python3 scripts/update_intel.py
+        run: |
+          unset HTTP_PROXY HTTPS_PROXY http_proxy https_proxy ALL_PROXY all_proxy
+          python3 scripts/update_intel.py
 
       - name: Commit and Push if changed
         run: |
