@@ -38,11 +38,12 @@ RSS_FEEDS = [
 ]
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AICompanionIntelBot/1.0)"}
+DIRECT_OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
 
 def fetch_url(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with DIRECT_OPENER.open(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
 
@@ -180,7 +181,7 @@ def call_gemini(current_data: dict, store_matrix: dict, rss_items: list[dict], g
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with DIRECT_OPENER.open(req, timeout=90) as resp:
                 resp_json = json.loads(resp.read().decode("utf-8"))
             text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
             return parse_json_text(text)
@@ -232,6 +233,9 @@ def validate_data(obj: dict) -> list[str]:
 
 
 def main():
+    for k in ["HTTP_PROXY", "HTTPS_PROXY", "http_proxy", "https_proxy", "ALL_PROXY", "all_proxy"]:
+        os.environ.pop(k, None)
+
     data_path = Path("data.json")
     current_data = json.loads(data_path.read_text(encoding="utf-8"))
 
