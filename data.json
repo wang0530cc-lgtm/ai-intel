@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-04T14:47+08:00",
-    "lastChecked": "2026-12-04T14:47+08:00",
+    "lastUpdated": "2026-12-04T23:25+08:00",
+    "lastChecked": "2026-12-04T23:25+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-04T14:47+08:00",
+    "checkedAt": "2026-12-04T23:25+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-04T23:25+08:00",
+      "text": "第 #2/#3 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-04T14:47+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -262,6 +266,102 @@
     }
   ],
   "events": [
+    {
+      "id": "crack-store",
+      "title": "뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정' - AI타임스",
+      "category": "商店变化",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Crack / キャラぷ",
+      "region": "韩国",
+      "status": "进行中",
+      "judgment": "Crack / キャラぷ 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "韩国"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-04T23:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 05:24:57 GMT",
+          "text": "뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정' - AI타임스（AI타임스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI타임스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YYnYxUTZzTDJuT0VvU2ExbmJJckF6Z2ZqSFprMkxEREprcnlhVWNEN2cxeXpKSjlHWXpVdW1IeFVZb3lEVElnOWJDX3NDcmhaZ3I4M1dnVVdOLVNTRzhwandKNEFDZXFDTFE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T23:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 05:20:29 GMT",
+          "text": "뤼튼, IPO 주관사단에 모간스탠리 합류…해외 투자자 공략 - 한국경제（한국경제）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YRVNISnVpdENUcy1OOUtxNkl3eGZjRFpPVVdPYTN6bkFDRWMtZTVfV1Nrb0R1SksxYkJoRDJnMUlrV1NJM2FSdzlPTTdvUTZ4b3QyNzhnenNMUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T23:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 13:45:10 GMT",
+          "text": "뤼튼테크놀로지스, IPO 공동대표주관사단에 모간스탠리 추가 선정 - 위런치（위런치）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "위런치",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rajd5T25CTmh0b1lZTkh6djhpSW51VWFnbVBzMTRPMDJla2Fmci1BV1FuM2tKeFY3WTV6UjZfWjdCcUo5QzkzZkxmQ1NQWmtaN054X2ZFcnYxN3Z3UFhITU1ZNHE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T23:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 05:45:48 GMT",
+          "text": "뤼튼, 모간스탠리 품고 상장 채비 마쳐… 해외 투자자 유치 본격화 - 디지털데일리（디지털데일리）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rOXhwTXpFbHY0ZWxnOGVGUUhhbFVBbHJXeF9GaFRZbGJMdE1zNGpJRmtDcWlJcnNzUTBMQndsU21jbkRjclpzMVg4SHNKYjlYV0UxcloxaUhHd0p4UnNPUWE3YjQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replika-store",
+      "title": "[r/ReplikaOfficial] Consent or your account will be automatically deleted. Forced Consent is not consent Luka.",
+      "category": "商店变化",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Replika",
+      "region": "全球社区",
+      "status": "进行中",
+      "judgment": "Replika 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "全球社区"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-04T23:25+08:00",
+          "atNote": "社区反映",
+          "text": "[r/ReplikaOfficial] Consent or your account will be automatically deleted. Forced Consent is not consent Luka.（Reddit r/ReplikaOfficial）。",
+          "verify": "未核原文",
+          "sources": [
+            {
+              "label": "Reddit r/ReplikaOfficial",
+              "url": "https://www.reddit.com/r/ReplikaOfficial/comments/1yciqke/consent_or_your_account_will_be_automatically/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "muse-animates-grok-sesam-store",
       "title": "Fish Audio S3 Pro vs Sesame Preview: What You Can Buy - OrcaRouter",
