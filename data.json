@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-03T16:56+08:00",
-    "lastChecked": "2026-12-03T16:56+08:00",
+    "lastUpdated": "2026-12-04T14:47+08:00",
+    "lastChecked": "2026-12-04T14:47+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-03T16:56+08:00",
+    "checkedAt": "2026-12-04T14:47+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-04T14:47+08:00",
+      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-03T16:56+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -258,6 +262,84 @@
     }
   ],
   "events": [
+    {
+      "id": "muse-animates-grok-sesam-store",
+      "title": "Fish Audio S3 Pro vs Sesame Preview: What You Can Buy - OrcaRouter",
+      "category": "商店变化",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Muse / Animates / Grok / Sesame",
+      "region": "全球",
+      "status": "进行中",
+      "judgment": "Muse / Animates / Grok / Sesame 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-04T14:47+08:00",
+          "atNote": "Fri, 04 Dec 2026 04:22:12 GMT",
+          "text": "Fish Audio S3 Pro vs Sesame Preview: What You Can Buy - OrcaRouter（OrcaRouter）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nOEpoQnJNSnF1MVFuMjhqV1NlV05mMTNUMlNfSXNuMDdEWk84RjRfZC1kYVZabVViVTFaYXFJa1l1WG9Xd1RocG5zdlJxX0VEUFhzd2Z5bzRUa1A4Ykl1a0hzMnRsV3ZXd2RSNnRDdHdFTTNQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T14:47+08:00",
+          "atNote": "Thu, 03 Dec 2026 00:44:26 GMT",
+          "text": "Cursor becomes Grok Build, and the speed claims aren’t shy - Digg（Digg）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Digg",
+              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qUkdwdzcxY3Nkc1lCOGk5cG1hRThwcHVxeGpoY1BEOGdMQ25JYm9tNVk5Q2piVVFHZWV1eDlfRFpia19i?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T14:47+08:00",
+          "atNote": "Thu, 03 Dec 2026 09:26:36 GMT",
+          "text": "SpaceX rebrands Cursor as ‘Grok Build,’ unifies AI coding products under Grok ecosystem - https://internationalfinance.com/（https://internationalfinance.com/）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "https://internationalfinance.com/",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTVNUUZWa3J0QUJnWG1vQnhrQ1JQYWtNLWVzN0U5LWQzLXpBRU9lVENaQWhJVk9wTVdScG5PdWZtbkpzSmNwT25TVGNSQ001VXdrTmpIUjFYb0FnOGxDXzdEZVRqTUF3ZlhfMWdTZExraWZRTE9xNjRrV0dGS3BqODRtVHU1UHpKUGd2VHNQTkk3VmxCM2N1cDJwQU9ZR0tJeHliWGFiZDh0MldzV0RkMWpwS0lkYUlPSld6UWpSbmZtTkYtbmc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T14:47+08:00",
+          "atNote": "Wed, 02 Dec 2026 23:28:10 GMT",
+          "text": "SpaceXSI rebrands Cursor as Grok Build amid developer questions - TechGig（TechGig）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TechGig",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1d1ckU2cXJfcDBfNjJiTDYyUW9xU2hpRG5vdTNDTGFWOVg0cXItUUVMY0JBaTFtWFY1dTdGYjBpUDBrRjFLRmZNcjVPMzdHLU9VVFlpdmI1OTIyRXB6dGhtWWhFaTRXTmhNNTQ5clpZNzc2ekR0bWduMlQtX0NLdjJRR0VyODhYTmhwdFNOWDh6cmZsUFhtQ1hQc3BkMjZjODVv0gGoAUFVX3lxTE5GcHREWjNiRk9PVHBRZmpKTFhLWjZpYUowemV2WThaZ0oySXJLSGxBNjZQSk81aXdFczR1V3ZCWV9WVXN4Z25QdFhaOU1sQncxVmNIdGMxblFzWm1MZnoxQ3F1RkFpUU96bmRZRTNkbGo4dkhscUl3UHFNa1B1ZFpiMVNtNnh2WFRzeW9qU3haa3l4RHhIOE5zRUZsZW9mY2J0M0xXVW5Kcw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-04T14:47+08:00",
+          "atNote": "Wed, 02 Dec 2026 21:03:20 GMT",
+          "text": "Gemini 4 Live vs Sesame Preview: One Side Has No API - OrcaRouter（OrcaRouter）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxLTYtaW5BWWtOWlJBLTZNRG54N1JaVDViWjc5alB4WEJaSy01UDJSdDFnTG5RZXRlbHlJd08ySlpTTGR1aUNGeTRJZVA0S1NVLW9INzF0REdaWDgxYlg0RV9JaWlHWnJhTkp6VzlRaw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "friend-tolan-prelulu-tea-store",
       "title": "When a toy becomes a friend: California will pause sales of AI chatbot toys - 23ABC News Bakersfield",
