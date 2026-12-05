@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-05T06:39+08:00",
-    "lastChecked": "2026-12-05T06:39+08:00",
+    "lastUpdated": "2026-12-05T13:13+08:00",
+    "lastChecked": "2026-12-05T13:13+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-05T06:39+08:00",
+    "checkedAt": "2026-12-05T13:13+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-05T13:13+08:00",
+      "text": "第 #1/#2 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-05T06:39+08:00",
       "text": "第 #3/#4 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -270,6 +274,90 @@
     }
   ],
   "events": [
+    {
+      "id": "character-ai-legal",
+      "title": "Character.AI's $44.7M Ch. 11 Sales Hearing Delayed A Week - Law360",
+      "category": "监管诉讼",
+      "importance": "一般",
+      "line": "产品",
+      "product": "Character.AI",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Character.AI 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "监管诉讼",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-05T13:13+08:00",
+          "atNote": "Fri, 04 Dec 2026 22:54:29 GMT",
+          "text": "Character.AI's $44.7M Ch. 11 Sales Hearing Delayed A Week - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGlacWlqN0R3NnBtT3dNeThKeXJsYTRqSmU2MWhaUDE3ai1lMTJZQXBoQXZCQnE0YTVjUTBjTDVjLTJGN0VEOGVOYm01R3hHNU9fdHROeVVhbXp0cFA2Snl1M19oV2hNUzgyZUVTOTNJRFpBZXBxWTh2WTNyVTNBVnFrRFZDdXlnVVlkV28tTVBPTTJCbm1lOEJzYXVGVnlselBTR2w2dEMtRUt4NzIyQVhSaVd2UXJHcWZkUFRfR2p3d9IBckFVX3lxTE83Zy1uWkhRQXRFRVRuWVNkY1hMZkNPbHZwSTZCTUZJSkhoNmx1a2VtQ1pCSmQyYUU0TGdKRVJOemxmdTJlWmxDTEZIXzFhS0lDWU96TV9SWHpuVGprY0M0Z1lyMzI5NHhUMTlaaE02Ui1fdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-legal",
+      "title": "Missouri bill would bar minors from AI companion chatbots - KCTV",
+      "category": "监管诉讼",
+      "importance": "重点",
+      "line": "产品",
+      "product": "AI 陪伴行业",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "AI 陪伴行业 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "监管诉讼",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-05T13:13+08:00",
+          "atNote": "Fri, 04 Dec 2026 23:05:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - KCTV（KCTV）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KCTV",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRnBIYnVYa3BpSUZEdUZSbTBpXzlEMFV2TDRaeUpYb1Rsd0NsMlJWS0JMN3VJQkRXVkxSdmxXWEtxTGFrQ2p1MDROcUtxMmlSUTVRdmtLbkhuTXhhdHUxRmt1WlhaNHc3ekRrelNzZjhTdEk2Q2xJZ054X2o1d1pWUV9uajJxVnRBMHNZcEVlTdIBowFBVV95cUxQTnVzX1NnSWpwVEluTkRjaGx5OW5RX2R0cFd5UVJPTS1yM25vTFVUMWdraHhFZE1LOVFQYTBGS0hOUXhQc2NUcDgyOUVKTlFCOHI3UmJpNVVQQWtSNlVIbThHN2Nhc08xQmxXOGNHZzhHLTBEQTVSeWtGeDE4V01qUTg2dXY2RHNiYzhEcXZwTzlrYkhpZ3hpQzhMMXNoeU5SZld3?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T13:13+08:00",
+          "atNote": "Sat, 05 Dec 2026 00:42:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - WGEM（WGEM）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WGEM",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMlB0ZHJDSm8wNnQ3cHUwMHVNX2N1UVhuUkFWLUhyZzhiUzg2YnVaSzZZVE1TdGMzUjlhQklRQkNRRnFmb3BjVlVXdG90WlpKWFltWVBOLXo1UU1qVkMwTF9qcG5UUWNzTWgzdUhreHMwRkx6bmZrdHEzV3VyTDVpcWxjVUwtYVdRbVhqYk83NzhhSlBKWWc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T13:13+08:00",
+          "atNote": "Fri, 04 Dec 2026 23:35:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - KY3（KY3）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KY3",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVVFOQWRiNFFOSjRIdDhnMHNsZUlfZU9sbGRuVmtLLVdlNnkwSEY0bEoySV9aTTFvOUhaS0ctS0lDeHNFakMxV0lheURzUThrNWR5dUpXeFZ6Tm5Sa3BGRFNOUENNS28yazFHMmg2VFdaeUhCbjhMTUpQaVFidVV3NFJ6WGI4ZHpCZ0xEcVZTdmg5UWhN?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ai-store",
       "title": "Fly Media、AIキャラクターIPの拡大とマイアミオフィス開設に向け1,000万ドルを調達 - Unite.AI",
@@ -613,6 +701,18 @@
             {
               "label": "Unite.AI",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdG9wUThaUGliVC1aMWU4XzBMZjBSM190YzdTdVdmS2s5Nk16YUEzQ002R2NpcnNWZ2ozci1zNmRXaFFnRlZlYzFuVHQ2YTB4cjB6ZjNUZEQwd1pNenZ1VHVwQU5oUm9QcDNFbmtFVVBNNzI4MjJTVEdCTFZ2OGQ1UVdNTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T13:13+08:00",
+          "atNote": "Fri, 04 Dec 2026 11:03:18 GMT",
+          "text": "If Character.AI is sold, who protects the private chats of its global users? - Rest of World（Rest of World）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Rest of World",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONk5ITDU4TGtPQVlvRnBJaWE3eFdCMGxWNFNhOUI1OGpkM04yelRMc09iWG5CdEhnd2EyVi1EUlVRaW9jWjUwcmVCa3hsVUstaWhOVVlJNU16UURGc3N4VWFheDZ2bkEzS0JNOTgwSm1ZNThvS21ZZVhvRlF5eVRFNjNnSnk5UQ?oc=5"
             }
           ]
         }
