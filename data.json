@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-05T22:25+08:00",
-    "lastChecked": "2026-12-05T22:25+08:00",
+    "lastUpdated": "2026-12-06T05:57+08:00",
+    "lastChecked": "2026-12-06T05:57+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-05T22:25+08:00",
+    "checkedAt": "2026-12-06T05:57+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-06T05:57+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-05T22:25+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -369,6 +373,30 @@
             {
               "label": "AppBank",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uTnZ5RDdzdzBOTDd0VlpfTllLRUN1amNrSkJxbktQNnZMRC1kTHp3YlBOT0pHbGx1WTFXVWlYSF9xWXJRazdnVFRZOTNiZGU2emtZR3RBcmFLRXpoQTB1M1lETVhham1maUE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T05:57+08:00",
+          "atNote": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - KFVS12（KFVS12）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KFVS12",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjd0NXlnTmZ2MzNrVmtJQjJyTlpTdUQ1Qll5SG1pM1BxUEJweGpBaHpGYnhTVjdCVThyVk4wVzg4VUN1TW1HWjlidzAyV0VNOEQxWG4wc3B4aUk1LWNPREZPZ053LTZlNkkzTnRLWWdJNFEwUFB3c0RnRDdES0xMdnA0TVBpZjhIbUxFR3kwR3LSAaQBQVVfeXFMUFF6Nks4cE9JVVB0RENtV0VrX1hJMy1Ic0xUaV9EX21Pa0htR2ZPMXdKVXZmTjVpS3Z3TjUyeTRuUmpGX0lGMFQ1ai1kV01IZllMVDBIT25XUEpFeVlEMjAxLVB5UmR2S0NoR05lUnFhV2t0ZF9YTFdHdWY2SnpxaFpxZnF5Z0RHUXZQVW85TmdKam5jNHk0dEtDRTIzblV0cXUxNjE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T05:57+08:00",
+          "atNote": "Sat, 05 Dec 2026 03:27:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - K8 News | Jonesboro, Arkansas（K8 News | Jonesboro, Arkansas）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "K8 News | Jonesboro, Arkansas",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3dJdl9fQ01LS1dTUWQ5aFh0QlUzNmZ3dXlZTDFWZC01NXNpMHpwWnBMRjRYcG5UeElhSnplQTNIS2x4Rk5IVHA5eHdzMWU0Unc5VXlZUUtybWJiYzBITWlmMUh2MnVEckdMT3liUVhEWW1MR2pneVVCYXFIVEhvd1BFZ19rdUIxeE10QnhvYVV1VDR0ZW9kSmZn?oc=5"
             }
           ]
         }
