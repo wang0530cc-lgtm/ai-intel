@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-05T13:13+08:00",
-    "lastChecked": "2026-12-05T13:13+08:00",
+    "lastUpdated": "2026-12-05T22:25+08:00",
+    "lastChecked": "2026-12-05T22:25+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-05T13:13+08:00",
+    "checkedAt": "2026-12-05T22:25+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-05T22:25+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-05T13:13+08:00",
       "text": "第 #1/#2 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -355,6 +359,18 @@
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVVFOQWRiNFFOSjRIdDhnMHNsZUlfZU9sbGRuVmtLLVdlNnkwSEY0bEoySV9aTTFvOUhaS0ctS0lDeHNFakMxV0lheURzUThrNWR5dUpXeFZ6Tm5Sa3BGRFNOUENNS28yazFHMmg2VFdaeUhCbjhMTUpQaVFidVV3NFJ6WGI4ZHpCZ0xEcVZTdmg5UWhN?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-05T22:25+08:00",
+          "atNote": "Sat, 05 Dec 2026 04:37:03 GMT",
+          "text": "大人向けAIコンパニオン『Noema』が正式リリース！ 記憶と感情を持つ毎日の話し相手 - AppBank（AppBank）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AppBank",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uTnZ5RDdzdzBOTDd0VlpfTllLRUN1amNrSkJxbktQNnZMRC1kTHp3YlBOT0pHbGx1WTFXVWlYSF9xWXJRazdnVFRZOTNiZGU2emtZR3RBcmFLRXpoQTB1M1lETVhham1maUE?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -407,6 +423,18 @@
             {
               "label": "BigGo ファイナンス",
               "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XMU9BMUFPVzNKWkxnMzBXMTc1Y3lvRm5VYnV2TWRCYWJEWTNZVnJMOFRHU3VUWFVhdDk2c3VjZFFwcDVDaGdyMjV5SHV5LWdjaTZfeS1Hb0VQRFdwTkhlZGRpRy12UDRsZDlQV1FDWmxBUWNJ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T22:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 02:33:00 GMT",
+          "text": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も - au Webポータル（au Webポータル）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "au Webポータル",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16ODRiNDE3eXUtejRLRzYzaUJEdHVPcGxFMkRaWG40T2dpVTV0T2xTU25wNUdoTXBoYjMxQXdxVkxiR0JocTFNeHhyNHZOVFVqOGdSVy16N0FrMFpWczhnNF8xUUN1Nmx5R2FIUUVn?oc=5"
             }
           ]
         }
@@ -497,6 +525,42 @@
             {
               "label": "지디넷코리아",
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJN2F5REpfT3kzdUFKY2pvbVNYNXVJcFRCZ0JWOGhHX2xneHBzcHNwcWZtaVFvUWFacUtaVVlzb29Cd1NGZGtKWno5M08tRFZHNXJJWENR?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T22:25+08:00",
+          "atNote": "Thu, 03 Dec 2026 23:54:13 GMT",
+          "text": "뤼튼, IPO 공동대표주관사에 모건스탠리 추가…해외 투자자 유치 - 연합뉴스（연합뉴스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwc1BWdTk3Q0pIdnlhaEVwblhsV2EtS2dPWlkzTEx2WmtFLTdIYk03NE5EMmx5b1dPOFU1S1pBcElxbW1KYVc3TWNxVDRvdEo5OGhfang0dWZDTWfSAWBBVV95cUxOa1pDMWdGR0ZSWjVQcHdnR2xJS1BSSEhzWXNJNXRiWjFZR0RId05SWnYwX3FmMTV6MDhOcnJtRnA2dWVsYmgzUjhnaGV5cHBjTXdKbVpsc3JPRURTRFVZS0w?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T22:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 00:25:00 GMT",
+          "text": "뤼튼, 상장 주관사단 구성 완료… 모간스탠리 합류 - 매일일보（매일일보）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "매일일보",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50ZjJ2NFd4UE9iTzRPOW00RzNGdzhaeTlwZllUTjRYQkNRaE5PVjljazlzNEVuQXc1T2JUdTdSQ2F0c0pMdlJBM3RQQ2dSSDFKbm16U3M4dlNUMExfemhNYjdBME0?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-05T22:25+08:00",
+          "atNote": "Fri, 04 Dec 2026 00:38:34 GMT",
+          "text": "AI 플랫폼 뤼튼테크놀로지스, IPO 공동대표주관사에 모간스탠리 추가 - 와우테일（와우테일）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "와우테일",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdWppX3hua1NzUzMwVG5fczU1ekNDVHpkSkhMZUlNWndRNnRweHlieW9jVVo0YzhlQ196ZDlBOGZrc2I2LW83R2RudjUxN0E?oc=5"
             }
           ]
         }
