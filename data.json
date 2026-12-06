@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-06T05:57+08:00",
-    "lastChecked": "2026-12-06T05:57+08:00",
+    "lastUpdated": "2026-12-06T12:51+08:00",
+    "lastChecked": "2026-12-06T12:51+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-06T05:57+08:00",
+    "checkedAt": "2026-12-06T12:51+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-06T12:51+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-06T05:57+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
@@ -805,6 +809,18 @@
             {
               "label": "Rest of World",
               "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONk5ITDU4TGtPQVlvRnBJaWE3eFdCMGxWNFNhOUI1OGpkM04yelRMc09iWG5CdEhnd2EyVi1EUlVRaW9jWjUwcmVCa3hsVUstaWhOVVlJNU16UURGc3N4VWFheDZ2bkEzS0JNOTgwSm1ZNThvS21ZZVhvRlF5eVRFNjNnSnk5UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T12:51+08:00",
+          "atNote": "Sat, 05 Dec 2026 22:09:47 GMT",
+          "text": "Disney can walk from Character.ai deal on Dec. 23, company tells judge - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGhLRkZNaVo5aU45RHBzNkJ4N2VDTEVHSEZJa2xTQ3RJaTh0cURLQTVhclNJM05idnhaUUN4anR3WTROV3VPUUEta0xlRXBTaXl3T0VXdm9XZlZJWXZPXzdkajhsZlZ5V3lma2Z6Y0V6S1FZVFVka1FtZWxNWFpfVlRHczFsQXRDMDUwekVOQQ?oc=5"
             }
           ]
         }
