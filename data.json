@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-06T22:05+08:00",
-    "lastChecked": "2026-12-06T22:05+08:00",
+    "lastUpdated": "2026-12-07T05:47+08:00",
+    "lastChecked": "2026-12-07T05:47+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-06T22:05+08:00",
+    "checkedAt": "2026-12-07T05:47+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-07T05:47+08:00",
+      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-06T22:05+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -290,6 +294,36 @@
     }
   ],
   "events": [
+    {
+      "id": "muse-animates-grok-sesam-legal",
+      "title": "Can AI Give Medical or Legal Advice? The Grok Lawsuit - Sherafy.com",
+      "category": "监管诉讼",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Muse / Animates / Grok / Sesame",
+      "region": "全球",
+      "status": "进行中",
+      "judgment": "Muse / Animates / Grok / Sesame 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "监管诉讼",
+        "全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-07T05:47+08:00",
+          "atNote": "Fri, 04 Dec 2026 23:59:22 GMT",
+          "text": "Can AI Give Medical or Legal Advice? The Grok Lawsuit - Sherafy.com（Sherafy.com）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Sherafy.com",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZlEwVHJLRDdWWnpWY1VvUndCN1Zfb2cwUmVPNUQtS0I5dFdYOGRiZjA0LW91NkRZbDU4SHJ5bXBaS0NUOVNRSHZfT0RJQi1WZVI4TW1vWElZWF9iMWdzNXA0WEQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "character-ai-legal",
       "title": "Character.AI's $44.7M Ch. 11 Sales Hearing Delayed A Week - Law360",
@@ -483,6 +517,18 @@
             {
               "label": "au Webポータル",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16ODRiNDE3eXUtejRLRzYzaUJEdHVPcGxFMkRaWG40T2dpVTV0T2xTU25wNUdoTXBoYjMxQXdxVkxiR0JocTFNeHhyNHZOVFVqOGdSVy16N0FrMFpWczhnNF8xUUN1Nmx5R2FIUUVn?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T05:47+08:00",
+          "atNote": "Sun, 06 Dec 2026 18:21:07 GMT",
+          "text": "Which Is the Best AI Companion for Creative Writing If You Plot by Talking It Out? - BBN Times（BBN Times）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "BBN Times",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbTVsT1JyaGZ1VHlRanZybnBOcWZuUWVRaG9OMmdySzlNd0Nac2g1S2ZvMG14Y0s0S0VYeHN3aklVMmZIRWVzYnRrdXhTbFlBb1VQa0FQTWpybHBMRHpOV2VFXzU3M08yZ19wVmZXVnFCbXBESTNFQzRpb0JkNEU?oc=5"
             }
           ]
         }
