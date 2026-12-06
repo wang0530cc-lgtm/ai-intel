@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-06T12:51+08:00",
-    "lastChecked": "2026-12-06T12:51+08:00",
+    "lastUpdated": "2026-12-06T22:05+08:00",
+    "lastChecked": "2026-12-06T22:05+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-06T12:51+08:00",
+    "checkedAt": "2026-12-06T22:05+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-06T22:05+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-06T12:51+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -311,6 +315,18 @@
             {
               "label": "Law360",
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGlacWlqN0R3NnBtT3dNeThKeXJsYTRqSmU2MWhaUDE3ai1lMTJZQXBoQXZCQnE0YTVjUTBjTDVjLTJGN0VEOGVOYm01R3hHNU9fdHROeVVhbXp0cFA2Snl1M19oV2hNUzgyZUVTOTNJRFpBZXBxWTh2WTNyVTNBVnFrRFZDdXlnVVlkV28tTVBPTTJCbm1lOEJzYXVGVnlselBTR2w2dEMtRUt4NzIyQVhSaVd2UXJHcWZkUFRfR2p3d9IBckFVX3lxTE83Zy1uWkhRQXRFRVRuWVNkY1hMZkNPbHZwSTZCTUZJSkhoNmx1a2VtQ1pCSmQyYUU0TGdKRVJOemxmdTJlWmxDTEZIXzFhS0lDWU96TV9SWHpuVGprY0M0Z1lyMzI5NHhUMTlaaE02Ui1fdw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-06T22:05+08:00",
+          "atNote": "Fri, 04 Dec 2026 15:35:37 GMT",
+          "text": "Smirks and Pangs wins Character.AI platform for $32M in bankruptcy auction - Dealroom（Dealroom）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGRHWWhQc2p2X1Jic1FESGJldHA4a0p2V3hITlB1RFYweHhnSTluQXRkS1MxUUlpSjNYTHVIVjhJaU9BYkJVNlFqTkhFV0wyQ1Q5LU1abnhQZ0piUzlJYlV2UWVPLVpBdVpkTlhjNFZnZ1QyNFJvWElzdUtzMUNrOEJZRlNSR3NVWFdtQUFDb1pFSkJIZHhacmRaaXUyb2o4dnplZFk0bm0yS2M?oc=5"
             }
           ]
         }
