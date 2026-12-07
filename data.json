@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-07T13:12+08:00",
-    "lastChecked": "2026-12-07T13:12+08:00",
+    "lastUpdated": "2026-12-08T01:03+08:00",
+    "lastChecked": "2026-12-08T01:03+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-07T13:12+08:00",
+    "checkedAt": "2026-12-08T01:03+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-08T01:03+08:00",
+      "text": "第 #0/#1 格扫描：新增 1 条事件、追加 0 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-07T13:12+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -298,6 +302,36 @@
     }
   ],
   "events": [
+    {
+      "id": "ai-team",
+      "title": "A Canadian woman built an AI companion that answers her mother's repeated calls in her daughter's voice a - The Times of India",
+      "category": "团队应对",
+      "importance": "重点",
+      "line": "组织",
+      "product": "AI 陪伴行业",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "AI 陪伴行业 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "团队应对",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-08T01:03+08:00",
+          "atNote": "Mon, 07 Dec 2026 05:04:00 GMT",
+          "text": "A Canadian woman built an AI companion that answers her mother's repeated calls in her daughter's voice a - The Times of India（The Times of India）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOT1c2YnNrUFBkd3dqMzAxd2ZzenpYSEdlYVQzcWY0OVZhc0NFYVo4eFlkUmhyQlROWDIzNGdacng0S0RhcWtlcTRFQThweUVXczhQS2RBbjZrcWpoVFNQYVZOZTFBSlEwTDRhRXFmNFE4OFc4cldJYjZvX0xTR2FPb2pONUtUaHpDQXpzbEpsc3psWV9TOFM3SW1JU2lKdGg5WW5fR2YtV1RKTkVvdFlXby1VNnlQZlNVeVdHcFBSU0d5QXkzLTFfaGY5YXRmVVZuOHBzbE9tWk1ucmd5dkM1RjJoM2gzdHdvV2NyTDNqR0JtVWU0ajFZcl96OGp0cXc4YjVBSUpxMTlJaXJyVGk1aXlBMUdjNkxoNTVsMnhsSThuZkRDRnh1NWVmYWtIczVmaklsbEJ2Z1BJVlR1bzdwZ2dQQm1xMGY4S3hB0gHQAkFVX3lxTE5fYkJSZHZHVlVYbG5jaHZ1Q3NlbExpYmFJS2lHeG8zckZxNU5fVk1pa0NQWUk3SnR6N2cwazVlZEx1NUd1SDNCZDFuTWs4NGg1VEZYQjRnTEtZRzhSRXkyWHoxT0trdUdzbFNSUUZlbmtqTXZ5ekF3S0tod1Fqd3dmdi1hMnRnZkFMdUoxVXNUaEw4V1kwTGtwdjV0RHVDUC1GaUVyZ21Wa3dfLVdoMHFNQzlWX21lMERHZU44WFJvWUxxekhsZUJMVEo4bWRDeHQzcjVfbndwWnZNeUFUS2doSFhycEYtQ1JnRnRmLXFkZnBjMkV6WDVMd3ZrMWJ0VElJS1NiTlZvYUNsb0dxNTRVV0pYamV2MnNOLU0wUWdQZ0cxTnpJNFRIdUkyRTBSMzVoUlI1bE82YXk1Y0xZVy1qUmdpX0xQRFJza2d3UkZvTw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "muse-animates-grok-sesam-legal",
       "title": "Can AI Give Medical or Legal Advice? The Grok Lawsuit - Sherafy.com",
