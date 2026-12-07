@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-07T05:47+08:00",
-    "lastChecked": "2026-12-07T05:47+08:00",
+    "lastUpdated": "2026-12-07T13:12+08:00",
+    "lastChecked": "2026-12-07T13:12+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-07T05:47+08:00",
+    "checkedAt": "2026-12-07T13:12+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-07T13:12+08:00",
+      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-07T05:47+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -363,6 +367,18 @@
               "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGRHWWhQc2p2X1Jic1FESGJldHA4a0p2V3hITlB1RFYweHhnSTluQXRkS1MxUUlpSjNYTHVIVjhJaU9BYkJVNlFqTkhFV0wyQ1Q5LU1abnhQZ0piUzlJYlV2UWVPLVpBdVpkTlhjNFZnZ1QyNFJvWElzdUtzMUNrOEJZRlNSR3NVWFdtQUFDb1pFSkJIZHhacmRaaXUyb2o4dnplZFk0bm0yS2M?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-07T13:12+08:00",
+          "atNote": "Sun, 06 Dec 2026 22:30:04 GMT",
+          "text": "DW News. . What happens to your personal data when AI companies go bust? The bankrupt chatbot company Character.AI plans to sell data from 21 million US accounts, including private conversations and IP addresses. #dwdigital #CharacterAI #SpiritAirline - Facebook（Facebook）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMlpOakxUM2ExU1dGS0tqcGZ0MzcwX1E4MjN3SnJGZFhfSG9vcFMxaERlcFk3Q3o4a3FYZ1FFQnI3c3B4bjdXRXJ6aEs5NjF2N2xjZC1HMlhXNmtrQXpMSVl1YzFyYzJ0Ukc2RUpISGFPelJpbEpSX1ZRSlo2SXU2UzllaFZFQVlEWGtxX081UmdhS3ZrSF9mT05sbjdsNnFNVTNXWVJoRnZxWkxNOWhUcDNSUVFmdWtjWm5oLVZFZUFDTFZLZTc2WGZfUlQzQzVKdWoyNjBpVUUxbW5mRUcwRl9R?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -453,6 +469,18 @@
               "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3dJdl9fQ01LS1dTUWQ5aFh0QlUzNmZ3dXlZTDFWZC01NXNpMHpwWnBMRjRYcG5UeElhSnplQTNIS2x4Rk5IVHA5eHdzMWU0Unc5VXlZUUtybWJiYzBITWlmMUh2MnVEckdMT3liUVhEWW1MR2pneVVCYXFIVEhvd1BFZ19rdUIxeE10QnhvYVV1VDR0ZW9kSmZn?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-07T13:12+08:00",
+          "atNote": "Sun, 06 Dec 2026 23:00:00 GMT",
+          "text": "Missouri bill would bar minors from AI companion chatbots - WGEM（WGEM）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WGEM",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0QyTC1NWGdqTXFueTZJc2NlcFZqZ1YyNGh1SFpJUUZyd0N3NUcyS0VheG5YZ0tCTDBCcmJ5NzcwZHJjTkpfb3BvZ0RSOEl4d0JSRkdha05tbmNiN0RYS2EyVGxvMUNoZU5IbUFULTl3VC1ZYzBEYVRxRkh2SlVPRFl6WmxzWTMwY2Voekpn0gGiAUFVX3lxTFBIQzFhbUNBUFRRNm54SV9iRlFJQmxueGhvWVU0aWU3Ull0M1I3elotZ1hoRDIyMnNMS0ZwM053MTJZbUM3MVV5aXluUkl1cU1oanViemk4YnF0MUh2bnpzSVBfVFN6N0xEWkR2TnM0eDNlMlI4a0RqU04yU2hLRHlVZVA3OWxCYk1mamVwb0lSeDJlSWxDdGpJUzBPYTVjbmZlUQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -529,6 +557,42 @@
             {
               "label": "BBN Times",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbTVsT1JyaGZ1VHlRanZybnBOcWZuUWVRaG9OMmdySzlNd0Nac2g1S2ZvMG14Y0s0S0VYeHN3aklVMmZIRWVzYnRrdXhTbFlBb1VQa0FQTWpybHBMRHpOV2VFXzU3M08yZ19wVmZXVnFCbXBESTNFQzRpb0JkNEU?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T13:12+08:00",
+          "atNote": "Sun, 06 Dec 2026 22:45:47 GMT",
+          "text": "Getting into character: Disney embraces AI chatbots - Lowpass（Lowpass）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Lowpass",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDhMeDlOd19SYjFpN25fcm5zMnY5TXRhTWlNWTY0Yl9ESlhjWGhTcU9seFRsZjF4dzFXd0trRTBtZFg0ZFFWbUNIVGdaVDRZRWpkdVhZbktDdDdTZ2xDdm9wczBDS0ZFaWpwWkNNZ2NLSUdxd0pDQ2dObWRyX1EwLUlrUDN2OEZ1Q1g4SUExdnhncFdrdFdDenZxb3A?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T13:12+08:00",
+          "atNote": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "text": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests - CBC（CBC）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "CBC",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56S0t1a2JyWmxGdGxETFBpamhmWm92dHp2YXM0LU1DT2NwMG1GTnUzMjgxVTFzVTFaeGFHSEI4MGttRDRUazZWNUltVXRsYkhEQ0p1a3RqajdsM1RYS1U5emZfeXhvXzVCNFd6cW1rM0lvcG1JcllQeVZsUXo?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T13:12+08:00",
+          "atNote": "Sun, 06 Dec 2026 23:14:26 GMT",
+          "text": "Walt Disney (DIS) Locked In A Permanent AI License For $20 Million - Yahoo Finance（Yahoo Finance）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFhyTmxUNWpDRF9kWE1TSWZJRUxYZnVqSm5CQXZrcjczeG00SXFfSTBXQVY5Z3E0cFZkLVR0UmhfeGFlZGRkWmQ3TUlKbVFqeEVPekVQWlBQY3N2RWZPUVlOU3VzVHZrNWFETG90QUF3aGVwTmU0aFpnOUtlTUpGckVha0ZnSno4OWROWkUweF9mbXpzN1hNNlBDQ1Y?oc=5"
             }
           ]
         }
