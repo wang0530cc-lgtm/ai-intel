@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-08T17:00+08:00",
-    "lastChecked": "2026-12-08T17:00+08:00",
+    "lastUpdated": "2026-12-09T05:18+08:00",
+    "lastChecked": "2026-12-09T05:18+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-08T17:00+08:00",
+    "checkedAt": "2026-12-09T05:18+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-09T05:18+08:00",
+      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-08T17:00+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
@@ -543,6 +547,18 @@
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0NNSE1oTnc0RkptZTNrZmFDd1hvZHNLX0dVc3hkUVpmdUg5SWEtQXRxbzhFU3NUdzRhd3FJaG9faXRCQ0xwS1laQ3A2ZXBMemhkdnUwWko0V190Um9LaHRhSlBqMko5Wms3M0ZUNGNjYnBTVlpXaFRHT1BlVmY1MHpmZ18tbUJWQkloU3l3eVd2RzBDcGxnbV9UVlY2ZGFfbTFRWndRaUJqbDVrS0hmcXlQTmEzaWc5WUNJcG02d1B2QlpqU2EtVkdNWnV2bHlOdWZPQ3VCc9IB1wFBVV95cUxPN0NNSE1oTnc0RkptZTNrZmFDd1hvZHNLX0dVc3hkUVpmdUg5SWEtQXRxbzhFU3NUdzRhd3FJaG9faXRCQ0xwS1laQ3A2ZXBMemhkdnUwWko0V190Um9LaHRhSlBqMko5Wms3M0ZUNGNjYnBTVlpXaFRHT1BlVmY1MHpmZ18tbUJWQkloU3l3eVd2RzBDcGxnbV9UVlY2ZGFfbTFRWndRaUJqbDVrS0hmcXlQTmEzaWc5WUNJcG02d1B2QlpqU2EtVkdNWnV2bHlOdWZPQ3VCcw?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-09T05:18+08:00",
+          "atNote": "Tue, 08 Dec 2026 09:36:37 GMT",
+          "text": "Bill Gates urges Congress to set safety rules for AI companions used by children - EdTech Innovation Hub（EdTech Innovation Hub）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "EdTech Innovation Hub",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT21TMFpOTTdSZ0JvLTh3eTk2QU5jcGczNW5Lajc4c1NUQVpLTUhHTEUwVjhWT1VkT1gyeG4yd0FvWlZPREVUa3VDU2dyUkMwZWFOREtLY3lNcVpiTy01bFctZDRmN1pIZTUwMldIbFZnT09QajBUSTZSTWtOUDNGRVBydUJoWWlURVhmRTI1ZnBRMVVuSUNqclNYSWV0OFpKZEZiMUlJczVQZWRjbUZsMjY2T3lFX2tudWYteE9R?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -655,6 +671,18 @@
             {
               "label": "Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFhyTmxUNWpDRF9kWE1TSWZJRUxYZnVqSm5CQXZrcjczeG00SXFfSTBXQVY5Z3E0cFZkLVR0UmhfeGFlZGRkWmQ3TUlKbVFqeEVPekVQWlBQY3N2RWZPUVlOU3VzVHZrNWFETG90QUF3aGVwTmU0aFpnOUtlTUpGckVha0ZnSno4OWROWkUweF9mbXpzN1hNNlBDQ1Y?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-09T05:18+08:00",
+          "atNote": "Tue, 08 Dec 2026 12:00:00 GMT",
+          "text": "SFSU student’s AI companion wins top prize at industry-sponsored hackathon - San Francisco State University（San Francisco State University）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "San Francisco State University",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjBBS2ExSENPblZHWnd1ajRsN3pDX1J4Nm5GOHlYZHlya1hCVzVxc1VzT1RlWVNmWXJiT3hzdzRUUzBuUnRmd3pKbDFUOHVqUGFRWUhUNmJxX3NoUDFkSkQwZVJoWXg4UlRMOTVfUno4aXZOX2J5M3AzcG9SZG42MUpLeUxHLUNFNWF6UXZIUGVKNzBZSzRZNGxKSlZVbW1iODkxd25WbGpLVno1?oc=5"
             }
           ]
         }
