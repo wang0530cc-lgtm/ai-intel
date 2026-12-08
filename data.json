@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-08T01:03+08:00",
-    "lastChecked": "2026-12-08T01:03+08:00",
+    "lastUpdated": "2026-12-08T17:00+08:00",
+    "lastChecked": "2026-12-08T17:00+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-08T01:03+08:00",
+    "checkedAt": "2026-12-08T17:00+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-08T17:00+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-08T01:03+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 0 条进展，同步 12 款 10 区商店状态"
@@ -413,6 +417,18 @@
               "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMlpOakxUM2ExU1dGS0tqcGZ0MzcwX1E4MjN3SnJGZFhfSG9vcFMxaERlcFk3Q3o4a3FYZ1FFQnI3c3B4bjdXRXJ6aEs5NjF2N2xjZC1HMlhXNmtrQXpMSVl1YzFyYzJ0Ukc2RUpISGFPelJpbEpSX1ZRSlo2SXU2UzllaFZFQVlEWGtxX081UmdhS3ZrSF9mT05sbjdsNnFNVTNXWVJoRnZxWkxNOWhUcDNSUVFmdWtjWm5oLVZFZUFDTFZLZTc2WGZfUlQzQzVKdWoyNjBpVUUxbW5mRUcwRl9R?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-08T17:00+08:00",
+          "atNote": "Mon, 07 Dec 2026 23:25:00 GMT",
+          "text": "Sleep Number Ch. 11 Plan OK'd, Character.AI Gets $45M Bids - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObC1BUDZ4b1gyYnNfMmdHMk5RZWpNZ1Y5NlZoWGlVZjNQUHY1Und1cWlLeWc2aHY1bEwyNWhidnZEUjhXR2dRYzBROXBndmRwVV9fTFlKTmhxNlFiT3NZQm4zLUFpZnRRZ0tKOGNsR3NLZUh3ODhlX1pYd3hNaFhXdVY5S2JRWGdFVldPVF9SSW9sZUhBUHl2eG9sR2hpdlM3NG1RaTFvMlg0a2N4TldmTV9VMXYzdUdUNklCV0xVRnVSQVJN0gFyQVVfeXFMUEh3SmlYQVRmM3Y1VW9jN2FlQmVadmVLSFVkdzZVYVZCNzUtTFFnc3RodnhXYTRVZTBaZUF2djU0Nm4ycGw4UkRzNmkwUGc4dTJsejJCVUx1Q3JpN21DTW04dU5RQXRLSFpCbnNIb2FFU3hB?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -513,6 +529,18 @@
             {
               "label": "WGEM",
               "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0QyTC1NWGdqTXFueTZJc2NlcFZqZ1YyNGh1SFpJUUZyd0N3NUcyS0VheG5YZ0tCTDBCcmJ5NzcwZHJjTkpfb3BvZ0RSOEl4d0JSRkdha05tbmNiN0RYS2EyVGxvMUNoZU5IbUFULTl3VC1ZYzBEYVRxRkh2SlVPRFl6WmxzWTMwY2Voekpn0gGiAUFVX3lxTFBIQzFhbUNBUFRRNm54SV9iRlFJQmxueGhvWVU0aWU3Ull0M1I3elotZ1hoRDIyMnNMS0ZwM053MTJZbUM3MVV5aXluUkl1cU1oanViemk4YnF0MUh2bnpzSVBfVFN6N0xEWkR2TnM0eDNlMlI4a0RqU04yU2hLRHlVZVA3OWxCYk1mamVwb0lSeDJlSWxDdGpJUzBPYTVjbmZlUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-08T17:00+08:00",
+          "atNote": "Mon, 07 Dec 2026 20:26:56 GMT",
+          "text": "AI Chatbot Sexually Abused LA Girl, 9, Who Just Wanted Someone To Play With, Lawsuit Says - Patch（Patch）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Patch",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0NNSE1oTnc0RkptZTNrZmFDd1hvZHNLX0dVc3hkUVpmdUg5SWEtQXRxbzhFU3NUdzRhd3FJaG9faXRCQ0xwS1laQ3A2ZXBMemhkdnUwWko0V190Um9LaHRhSlBqMko5Wms3M0ZUNGNjYnBTVlpXaFRHT1BlVmY1MHpmZ18tbUJWQkloU3l3eVd2RzBDcGxnbV9UVlY2ZGFfbTFRWndRaUJqbDVrS0hmcXlQTmEzaWc5WUNJcG02d1B2QlpqU2EtVkdNWnV2bHlOdWZPQ3VCc9IB1wFBVV95cUxPN0NNSE1oTnc0RkptZTNrZmFDd1hvZHNLX0dVc3hkUVpmdUg5SWEtQXRxbzhFU3NUdzRhd3FJaG9faXRCQ0xwS1laQ3A2ZXBMemhkdnUwWko0V190Um9LaHRhSlBqMko5Wms3M0ZUNGNjYnBTVlpXaFRHT1BlVmY1MHpmZ18tbUJWQkloU3l3eVd2RzBDcGxnbV9UVlY2ZGFfbTFRWndRaUJqbDVrS0hmcXlQTmEzaWc5WUNJcG02d1B2QlpqU2EtVkdNWnV2bHlOdWZPQ3VCcw?oc=5"
             }
           ]
         }
