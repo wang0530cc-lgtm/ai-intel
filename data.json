@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-09T16:35+08:00",
-    "lastChecked": "2026-12-09T16:35+08:00",
+    "lastUpdated": "2026-12-10T07:41+08:00",
+    "lastChecked": "2026-12-10T07:41+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-09T16:35+08:00",
+    "checkedAt": "2026-12-10T07:41+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-10T07:41+08:00",
+      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-09T16:35+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -339,6 +343,18 @@
             {
               "label": "The Times of India",
               "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOT1c2YnNrUFBkd3dqMzAxd2ZzenpYSEdlYVQzcWY0OVZhc0NFYVo4eFlkUmhyQlROWDIzNGdacng0S0RhcWtlcTRFQThweUVXczhQS2RBbjZrcWpoVFNQYVZOZTFBSlEwTDRhRXFmNFE4OFc4cldJYjZvX0xTR2FPb2pONUtUaHpDQXpzbEpsc3psWV9TOFM3SW1JU2lKdGg5WW5fR2YtV1RKTkVvdFlXby1VNnlQZlNVeVdHcFBSU0d5QXkzLTFfaGY5YXRmVVZuOHBzbE9tWk1ucmd5dkM1RjJoM2gzdHdvV2NyTDNqR0JtVWU0ajFZcl96OGp0cXc4YjVBSUpxMTlJaXJyVGk1aXlBMUdjNkxoNTVsMnhsSThuZkRDRnh1NWVmYWtIczVmaklsbEJ2Z1BJVlR1bzdwZ2dQQm1xMGY4S3hB0gHQAkFVX3lxTE5fYkJSZHZHVlVYbG5jaHZ1Q3NlbExpYmFJS2lHeG8zckZxNU5fVk1pa0NQWUk3SnR6N2cwazVlZEx1NUd1SDNCZDFuTWs4NGg1VEZYQjRnTEtZRzhSRXkyWHoxT0trdUdzbFNSUUZlbmtqTXZ5ekF3S0tod1Fqd3dmdi1hMnRnZkFMdUoxVXNUaEw4V1kwTGtwdjV0RHVDUC1GaUVyZ21Wa3dfLVdoMHFNQzlWX21lMERHZU44WFJvWUxxekhsZUJMVEo4bWRDeHQzcjVfbndwWnZNeUFUS2doSFhycEYtQ1JnRnRmLXFkZnBjMkV6WDVMd3ZrMWJ0VElJS1NiTlZvYUNsb0dxNTRVV0pYamV2MnNOLU0wUWdQZ0cxTnpJNFRIdUkyRTBSMzVoUlI1bE82YXk1Y0xZVy1qUmdpX0xQRFJza2d3UkZvTw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T07:41+08:00",
+          "atNote": "Wed, 09 Dec 2026 11:05:23 GMT",
+          "text": "Best AI Girlfriend with Long-Term Memory in 2027: 10 Sites Worth Trying - Scioto Valley Guardian（Scioto Valley Guardian）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Scioto Valley Guardian",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNERYVE1IRHlrVHZRUE0zR0p2MFZNODhtRVZtcGhicU1jZjl1bzNOd2ZKZTlYSjY0WVNQcXFyNXp5bUZjaVR5RV9NLTV1SDMtQVdrWVkwVkxXcmNCR2ozcTNOZ2RRaC1NM2JQaEsyVk5hYlBpem9VOXdIVFRGUWEtRDgzS0Q1b0MxT05QZ3R5UkRtQQ?oc=5"
             }
           ]
         }
@@ -563,6 +579,18 @@
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT21TMFpOTTdSZ0JvLTh3eTk2QU5jcGczNW5Lajc4c1NUQVpLTUhHTEUwVjhWT1VkT1gyeG4yd0FvWlZPREVUa3VDU2dyUkMwZWFOREtLY3lNcVpiTy01bFctZDRmN1pIZTUwMldIbFZnT09QajBUSTZSTWtOUDNGRVBydUJoWWlURVhmRTI1ZnBRMVVuSUNqclNYSWV0OFpKZEZiMUlJczVQZWRjbUZsMjY2T3lFX2tudWYteE9R?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-10T07:41+08:00",
+          "atNote": "Tue, 08 Dec 2026 17:38:54 GMT",
+          "text": "New York Times Sues SpaceX’s AI Unit for Copyright Infringement - Bloomberg（Bloomberg）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVEemRodm42SU1DNnhrU01PT19zcmotano3T2h5UWNWWW9HdmowV193bktfakNvclR4X1hDUFhXV3FHVGxGVS1TNTduR3JZNUlCQmd6S05JTjJxaF9KeHhtYmFxNy1yUmZxbzBoWlowM3BzV3N3SnFGenJzNnUwbWhybjBwR3FQeEJ6SWxGbFBDWHFDMFJ1OUFORlFmS2VNUFk1U2JWbVByV0tWWm9hb1dmeVg?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -735,6 +763,18 @@
             {
               "label": "山陽新聞",
               "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12em1RUmVyUDFUQl83aTMtUHNKc0x2LWNOeTF4OG1lUHkxQW1QUGZSQkItNGlKOFZzZTdSUWtGTGhKQzdRQUVLSVNwdFVOa0NzTXc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T07:41+08:00",
+          "atNote": "Wed, 09 Dec 2026 10:15:00 GMT",
+          "text": "Federal Oil Dividend Fund (FODF) - $0.000001354 - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HNmZNQUJvOGdrQjhfaFRXSmpUb1VNZ25nOFR5a0JSVGkzdjA1M2pMYUhwdXNLUzRaN2NMTU5fazVFVlczcVdvbUJJUkYzMTJhNFBsR0F5XzN3M1pvZVFFMEt5eWxfVndDUnRDdGswcDQ?oc=5"
             }
           ]
         }
@@ -981,6 +1021,30 @@
             {
               "label": "OrcaRouter",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxLTYtaW5BWWtOWlJBLTZNRG54N1JaVDViWjc5alB4WEJaSy01UDJSdDFnTG5RZXRlbHlJd08ySlpTTGR1aUNGeTRJZVA0S1NVLW9INzF0REdaWDgxYlg0RV9JaWlHWnJhTkp6VzlRaw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T07:41+08:00",
+          "atNote": "Tue, 08 Dec 2026 16:16:34 GMT",
+          "text": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots - Bloomberg（Bloomberg）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdTB6aXVlUVJmcU1WVHhneXZUcXljVWxWcWRtV1Z6NmRNbXllLUI2Tjl3Uk1Pb3p0MFBGajFNZ0Z1RDUxRTlhSFE0Ny0wcVB4U19uUWpzc2hKOVpoWUd0ZVowcWtzWENzMDJMMUdxZjZCUHFYZ3pLT1pEWnJlUzNzQmVqTmpYTHhSX0VIdlhQU1hEaTN2djQzRFFWcFNLZG12RFdIR1k4N3A1WjNmS2lvVldhRkM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T07:41+08:00",
+          "atNote": "Wed, 09 Dec 2026 01:12:39 GMT",
+          "text": "Magenta RealTime 3 vs Sesame Preview: Frames vs Minutes - OrcaRouter（OrcaRouter）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GT0NhblVOSUVjaHRSeWMxbm9SbnZtQVh2VzFKVDc2YjEwV0lrWTVqVnFCS0kxQWtIYXlDTmpxbUp1QVQ2VE51UXlDNWpPcm83Q0VlRlA3aWYwX0IzeDdnVUgtdXkyVVFqNUJhSlkyZTV3cWxWaUE?oc=5"
             }
           ]
         }
