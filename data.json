@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-09T05:18+08:00",
-    "lastChecked": "2026-12-09T05:18+08:00",
+    "lastUpdated": "2026-12-09T16:35+08:00",
+    "lastChecked": "2026-12-09T16:35+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-09T05:18+08:00",
+    "checkedAt": "2026-12-09T16:35+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-09T16:35+08:00",
+      "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-09T05:18+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
@@ -685,6 +689,54 @@
               "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjBBS2ExSENPblZHWnd1ajRsN3pDX1J4Nm5GOHlYZHlya1hCVzVxc1VzT1RlWVNmWXJiT3hzdzRUUzBuUnRmd3pKbDFUOHVqUGFRWUhUNmJxX3NoUDFkSkQwZVJoWXg4UlRMOTVfUno4aXZOX2J5M3AzcG9SZG42MUpLeUxHLUNFNWF6UXZIUGVKNzBZSzRZNGxKSlZVbW1iODkxd25WbGpLVno1?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-09T16:35+08:00",
+          "atNote": "Tue, 08 Dec 2026 09:06:23 GMT",
+          "text": "경찰, 삼성·NH투자증권 조사 착수 - 지디넷코리아（지디넷코리아）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTkd6NXVYdTU1T3NWdDBIYkUwcWNleVBoY19seDE4a2tZdkhtR1VuRndmZ01OMlZFcFRseHBQTVJ3dGloejRhYVY2NDlJRzF4SWJ6RmpB?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-09T16:35+08:00",
+          "atNote": "Tue, 08 Dec 2026 06:00:53 GMT",
+          "text": "'체인소 맨'에 왜 열광했나…성공한 애니서 찾는 콘텐츠 법칙 - 연합뉴스（연합뉴스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83RmlSd21CcURvZjY2V1YweTlQelhYLVY3QUVfWU1aeUN5dHFqTmJjd2JPZFBJckxPcHotYUtDUVZCZGRHYVRIVVFCbXE1QkM0cG9pUVdrYldzRTTSAWBBVV95cUxPU3plODZCandXb3p4RnF5X1pUWkN6eWpxSGtvTU5uNE9VQ1FLMzNsVk9aTHpYWDgzU1dRR1ZGZWNKUzc1bjJJQkFuMGJKazVrckl5VVVYWDZjYWdTYVRpcDY?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-09T16:35+08:00",
+          "atNote": "Tue, 08 Dec 2026 12:04:20 GMT",
+          "text": "국가AI전략위, 문화·콘텐츠 AI 혁신 TF 출범 - 지디넷코리아（지디넷코리아）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WRHo4Nk5fekUyUzh4QXNNblF3am5hbkRWOFJKSjRXbWJ1WlpCanNBZEh0dUxFSVNjWC02dVA1YXJGZW1jSlp4WXRMYTN0RnlhdFBQcW5n?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-09T16:35+08:00",
+          "atNote": "Tue, 08 Dec 2026 19:40:27 GMT",
+          "text": "梶裕貴、自身の声から生まれたAIキャラクター「梵そよぎ」と共演 「親のような気持ち」 - 山陽新聞（山陽新聞）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "山陽新聞",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12em1RUmVyUDFUQl83aTMtUHNKc0x2LWNOeTF4OG1lUHkxQW1QUGZSQkItNGlKOFZzZTdSUWtGTGhKQzdRQUVLSVNwdFVOa0NzTXc?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -809,6 +861,18 @@
             {
               "label": "와우테일",
               "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EdWppX3hua1NzUzMwVG5fczU1ekNDVHpkSkhMZUlNWndRNnRweHlieW9jVVo0YzhlQ196ZDlBOGZrc2I2LW83R2RudjUxN0E?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-09T16:35+08:00",
+          "atNote": "Tue, 08 Dec 2026 23:00:00 GMT",
+          "text": "[핀포인트] [뤼튼] 간판 AI 서비스 축소…IPO 대비 수익성 전환 - DealSite경제TV（DealSite경제TV）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "DealSite경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ab1ZEam11cVR2ZF9aOE9FYm1VRVZzYnRiOHhNTm5aM05Ob2tjNk02T0trcmhDaHBXTzcxaGdPN0FwaHpkU081QVFoMXRWbnpKdG9lRnBB?oc=5"
             }
           ]
         }
