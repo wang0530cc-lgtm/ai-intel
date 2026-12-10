@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-10T07:41+08:00",
-    "lastChecked": "2026-12-10T07:41+08:00",
+    "lastUpdated": "2026-12-10T20:03+08:00",
+    "lastChecked": "2026-12-10T20:03+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-10T07:41+08:00",
+    "checkedAt": "2026-12-10T20:03+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-10T20:03+08:00",
+      "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-10T07:41+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -319,6 +323,36 @@
   ],
   "events": [
     {
+      "id": "ai-policy",
+      "title": "Apple eyes 2027 launch for robotic HomeView with larger screen and AI companion features - MacDailyNews",
+      "category": "政策与审核",
+      "importance": "重点",
+      "line": "产品",
+      "product": "AI 陪伴行业",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "AI 陪伴行业 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "政策与审核",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-10T20:03+08:00",
+          "atNote": "Tue, 08 Dec 2026 21:31:14 GMT",
+          "text": "Apple eyes 2027 launch for robotic HomeView with larger screen and AI companion features - MacDailyNews（MacDailyNews）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "MacDailyNews",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazFBTXNLdmZUMTNnQW5aMHpGZkcwXzFHYTZIeXdicWNOeGQyazVNM2hINzV1aDQ2NmV1ZWt6dHExTzdETjBaNHdYUFRqdGF5VW1qR01YcndRVnZjcUxNM1I4RGpDOTVhYWZ1NEFnMFVDZ3RBWFlhSE4wT1dvX0dkcExmWGRfWmxobEJQSVROY2lxMTU1NVFOUUFVVlpGTjkyLTc2TjM5T3Bza0ZndVRUMXM3c1diWXpDUXE2Wi14QzdsOFHSAcgBQVVfeXFMTjFWMzE2RmJyX2pLX3ItSlpzY1hFd0dOVjFfWGVGUl9MS2xZdmlIbnZ3eC1UTG5XTWllX0hSMDluWDcydFZuZnVOU1NpazFmNnZTMTN4aTdlRVFvUk95WlZrMmlUejBRbHI5UTU1QmVJRm5TWTA4YnhvWFV1RFhiWnBMby1xYlpfR0x3U28wX1BGTjNhQ3NuT0NpbXdJdElLX25nNjZ0Vmc5MzVmNGhOX2ZqS2xWa05JUWkxUEpyd0stbDJhM05Ibmo?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai-team",
       "title": "A Canadian woman built an AI companion that answers her mother's repeated calls in her daughter's voice a - The Times of India",
       "category": "团队应对",
@@ -355,6 +389,18 @@
             {
               "label": "Scioto Valley Guardian",
               "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNERYVE1IRHlrVHZRUE0zR0p2MFZNODhtRVZtcGhicU1jZjl1bzNOd2ZKZTlYSjY0WVNQcXFyNXp5bUZjaVR5RV9NLTV1SDMtQVdrWVkwVkxXcmNCR2ozcTNOZ2RRaC1NM2JQaEsyVk5hYlBpem9VOXdIVFRGUWEtRDgzS0Q1b0MxT05QZ3R5UkRtQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T20:03+08:00",
+          "atNote": "Thu, 10 Dec 2026 09:04:19 GMT",
+          "text": "Yad L'Olim launches AI companion for new immigrants - Cleveland Jewish News（Cleveland Jewish News）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Cleveland Jewish News",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTHRZcGJ2c3VEZjBIaXl2SVk1Vmc5c1phOF9CUWhVcnlGVllRaGt3WmIxc2xyMHZDUFJmRXdYNWE4ajc4ZEdBSWlFeTNVVXZHWUw1MEFfUnRvdHFhczg0OWhRbTYyeDFwbDZGbWVsWXBVTkdTd3BHU1ZvckdUQm9EeXkxVVRWcGF3YS1RODJ2YjdLMURlSWNNRkRXVUJscmFMamp1WDFSTGRNWnYwTGJMQno2d1B5bmtxZ1M5ZV9vckhrSmE4NC1nX3RBRTVjVFFia0d6cHZGVQ?oc=5"
             }
           ]
         }
@@ -451,6 +497,18 @@
             {
               "label": "Law360",
               "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObC1BUDZ4b1gyYnNfMmdHMk5RZWpNZ1Y5NlZoWGlVZjNQUHY1Und1cWlLeWc2aHY1bEwyNWhidnZEUjhXR2dRYzBROXBndmRwVV9fTFlKTmhxNlFiT3NZQm4zLUFpZnRRZ0tKOGNsR3NLZUh3ODhlX1pYd3hNaFhXdVY5S2JRWGdFVldPVF9SSW9sZUhBUHl2eG9sR2hpdlM3NG1RaTFvMlg0a2N4TldmTV9VMXYzdUdUNklCV0xVRnVSQVJN0gFyQVVfeXFMUEh3SmlYQVRmM3Y1VW9jN2FlQmVadmVLSFVkdzZVYVZCNzUtTFFnc3RodnhXYTRVZTBaZUF2djU0Nm4ycGw4UkRzNmkwUGc4dTJsejJCVUx1Q3JpN21DTW04dU5RQXRLSFpCbnNIb2FFU3hB?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T20:03+08:00",
+          "atNote": "Tue, 08 Dec 2026 22:15:21 GMT",
+          "text": "Disney Defends Its $20M Offer In Character.AI's Chapter 11 - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM05BdkQ2ZTNraUp1RjQwVk80dmNQZHhpdS12UnVza0hLNllrZDlEeFBMc09iXy00TXdaVDFlRU5pMGY3Rnl3UFdlcmdZY19OUW45RU1WS2MtTVREeXF6ZFdsMkxNVXBGaVNWYk90SFJLMVY4LVRtaUNZaVRYQWd1ckxWdE1vOTZWeGhZNnBPWWZuYXUwTV8wVWZCQlRRQdIBckFVX3lxTE5saVZpdWRCY0Q5REpBUDlPcjIxODRYcUFBSS01cE5VdDQ4bjJzT3JMd3lnOWowNDhGdkNKa0p3R0dvRU1ycWhMNEN1WDdzOVVBOG16MGRrQ0NEOVA4ZVJJTHNPZGVTaDdMbHNycHdWblMyUQ?oc=5"
             }
           ]
         }
@@ -775,6 +833,18 @@
             {
               "label": "Bleap",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HNmZNQUJvOGdrQjhfaFRXSmpUb1VNZ25nOFR5a0JSVGkzdjA1M2pMYUhwdXNLUzRaN2NMTU5fazVFVlczcVdvbUJJUkYzMTJhNFBsR0F5XzN3M1pvZVFFMEt5eWxfVndDUnRDdGswcDQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T20:03+08:00",
+          "atNote": "Wed, 09 Dec 2026 21:08:40 GMT",
+          "text": "Plushies Gone Rogue: Retailers Rush to Regulate AI-Powered Toys - U.S. News & World Report（U.S. News & World Report）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "U.S. News & World Report",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnVwUE9GcEd6MDdKWEpwRUJDNEM0MUZhc0kxU3pnakYyNlk0Z0ZKSzBkeVhFa1JhdUxiT0pvamRtdC1qY1JqR2E5UTlNTWRGbjdHU0kxRzE4WXlfTVktTDVPY1VQLWk3UWpfN0VnVlZ3bjJNVGNLQ0ZBR2pzZDk2TnlrTnp0aVlLQkZ0UEJtZkZCWFB4MzdyWFNrc1I5QzhLM3Eyay14NUFFWW9jU0NVbWJLVHJWUDg1NFFheDlJaw?oc=5"
             }
           ]
         }
@@ -1165,6 +1235,18 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGhLRkZNaVo5aU45RHBzNkJ4N2VDTEVHSEZJa2xTQ3RJaTh0cURLQTVhclNJM05idnhaUUN4anR3WTROV3VPUUEta0xlRXBTaXl3T0VXdm9XZlZJWXZPXzdkajhsZlZ5V3lma2Z6Y0V6S1FZVFVka1FtZWxNWFpfVlRHczFsQXRDMDUwekVOQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-10T20:03+08:00",
+          "atNote": "Wed, 09 Dec 2026 14:22:18 GMT",
+          "text": "Disney tells Character.ai judge: no legal shield, no $20m deal - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2tqbkNOSUxlUURteElEaFhfWGNYT05TQmExM2NYS1BkNjZHd1BtWHpxU21FOWdwcTVVcGxZRXBHck5mUzhZVElteE5hUW4zbjZwUl8xejlLUjN2MFZ0cUNJdXhFT05hVHNvSGJSUWZIUVdkNXZ5eUFUVUFKR3BwX1Y3cw?oc=5"
             }
           ]
         }
