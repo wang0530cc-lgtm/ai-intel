@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-11T13:46+08:00",
-    "lastChecked": "2026-12-11T13:46+08:00",
+    "lastUpdated": "2026-12-12T06:28+08:00",
+    "lastChecked": "2026-12-12T06:28+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-11T13:46+08:00",
+    "checkedAt": "2026-12-12T06:28+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -78,7 +78,7 @@
         "name": "Zeta",
         "group": "A",
         "company": "Scatter Lab",
-        "v": "0100111110",
+        "v": "1111111110",
         "play": "在架",
         "web": "导流网页版",
         "note": "11/7 起 iOS 多区失守，与苹果沟通中",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-12T06:28+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-11T13:46+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
@@ -863,6 +867,54 @@
               "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQnk3eE4zOXNwQlYwTlJnZ3QwSUszOFd4azIwS1ZrSnJRNUttRTdTZzhGZVM5aGh3dlVvbHpnN0Ewd2dhV0UwOGQ5SGxENVE4a2M2cGZZMjRoeUZvdGZoT0xB?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-12T06:28+08:00",
+          "atNote": "Thu, 10 Dec 2026 08:34:00 GMT",
+          "text": "[현장] K-콘텐츠 매출 174조원…내년 화두는 수익성 확보 - 스마트투데이（스마트투데이）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "스마트투데이",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBacGhXUWVkWFB6d2c1d1V6c2dlM0JQOXdJVEJPZ3Jya1paMVhsU2FISnJOYlhxTTZHbWR3SXRDaFQtWW1TWVZEcFlOSXgzR3JMMTFTbGVHbE4xeGMxc2hn?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T06:28+08:00",
+          "atNote": "Fri, 11 Dec 2026 07:00:00 GMT",
+          "text": "중기부, '올해의 K-스타트업' 대상에 트레이스위브…상금 5억원 - 연합뉴스（연합뉴스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzNHVVc1JzSXhvWW9kVnNUTVM1MnFnNkRqRy1WRTVNVjQ1VEh1aVBrRTdyTW1pOHZMUVpiT05rZmRjNm1pTEZqdGpqT2FRc2dHdjhfX2tGdGdIU0dSZVJzTdIBYEFVX3lxTFAzNHVVc1JzSXhvWW9kVnNUTVM1MnFnNkRqRy1WRTVNVjQ1VEh1aVBrRTdyTW1pOHZMUVpiT05rZmRjNm1pTEZqdGpqT2FRc2dHdjhfX2tGdGdIU0dSZVJzTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T06:28+08:00",
+          "atNote": "Thu, 10 Dec 2026 08:11:56 GMT",
+          "text": "\"잘 만들어도 돈이 안 된다\"…콘텐츠업계가 찾은 답은 '연결과 협력' - 뉴스웍스（뉴스웍스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "뉴스웍스",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xRWphT2U0em1xZlRzenBYTnJlUi1SaUdPbGVXNGw2VXNYVUJxd2czUUtCdjRVeS1xZDV6THViMndPQnZoNUdabTQ2UU5US1IwaklJTHpBTEZpN0VLQk5wQndJZWFaeGUzcjhZSVhBZ9IBc0FVX3lxTE5aaERvc2c0SWxSY0kwMW1VVnhMaHRKNXJja2dqZi1wNVBRaDlmY01yR2ZUT3pKVnptYk15dHgwRy1WX1g4eExjb2lVRVJKLTBlTXJIMXNoSzE1TkUwejZBRHpGZ0hRcU9aMHFsUEh5WDdweG8?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T06:28+08:00",
+          "atNote": "Thu, 10 Dec 2026 07:50:14 GMT",
+          "text": "\"IP 혼자서 다 할 수 없다\"…K콘텐츠 업계, 협업 생태계 강조 - 지디넷코리아（지디넷코리아）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHZ3VvQ24xTHFsRmNJQ0Myd3JnRXBDeGNETVdYX2lfQi1IQ1ZtQ2UyXzZpa1ZjNF9FY3RjeUotczRzY2RhZFdYdWVNbDh3Z3BWUHdhaFFR?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -999,6 +1051,18 @@
             {
               "label": "DealSite경제TV",
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ab1ZEam11cVR2ZF9aOE9FYm1VRVZzYnRiOHhNTm5aM05Ob2tjNk02T0trcmhDaHBXTzcxaGdPN0FwaHpkU081QVFoMXRWbnpKdG9lRnBB?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T06:28+08:00",
+          "atNote": "Fri, 11 Dec 2026 07:00:00 GMT",
+          "text": "‘제2의 뤼튼’ 키운다…228대 1 뚫은 K-스타트업 20곳 - 아시아투데이（아시아투데이）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LRWhnRUFtTVVHei1DTmdnQk5lSU9XWW1Cbll2ZjFzVzJuVWlPYWJwM1hFZ1JQMndXQU1xVWpHNkl5ZUVLTGFCUG9ud0FvTXU3VWhCcVdBMmRLd3FDLTNBTndkcWQ0bGJtVS16S0x3?oc=5"
             }
           ]
         }
