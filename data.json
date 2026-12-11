@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-10T20:03+08:00",
-    "lastChecked": "2026-12-10T20:03+08:00",
+    "lastUpdated": "2026-12-11T13:46+08:00",
+    "lastChecked": "2026-12-11T13:46+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-10T20:03+08:00",
+    "checkedAt": "2026-12-11T13:46+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -78,7 +78,7 @@
         "name": "Zeta",
         "group": "A",
         "company": "Scatter Lab",
-        "v": "0000000000",
+        "v": "0100111110",
         "play": "在架",
         "web": "导流网页版",
         "note": "11/7 起 iOS 多区失守，与苹果沟通中",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-11T13:46+08:00",
+      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-10T20:03+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
@@ -845,6 +849,18 @@
             {
               "label": "U.S. News & World Report",
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnVwUE9GcEd6MDdKWEpwRUJDNEM0MUZhc0kxU3pnakYyNlk0Z0ZKSzBkeVhFa1JhdUxiT0pvamRtdC1qY1JqR2E5UTlNTWRGbjdHU0kxRzE4WXlfTVktTDVPY1VQLWk3UWpfN0VnVlZ3bjJNVGNLQ0ZBR2pzZDk2TnlrTnp0aVlLQkZ0UEJtZkZCWFB4MzdyWFNrc1I5QzhLM3Eyay14NUFFWW9jU0NVbWJLVHJWUDg1NFFheDlJaw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-11T13:46+08:00",
+          "atNote": "Thu, 10 Dec 2026 11:13:00 GMT",
+          "text": "Purr Mattress (PURRBED) - $0.0002004 - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQnk3eE4zOXNwQlYwTlJnZ3QwSUszOFd4azIwS1ZrSnJRNUttRTdTZzhGZVM5aGh3dlVvbHpnN0Ewd2dhV0UwOGQ5SGxENVE4a2M2cGZZMjRoeUZvdGZoT0xB?oc=5"
             }
           ]
         }
