@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-12T06:28+08:00",
-    "lastChecked": "2026-12-12T06:28+08:00",
+    "lastUpdated": "2026-12-12T20:58+08:00",
+    "lastChecked": "2026-12-12T20:58+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-12T06:28+08:00",
+    "checkedAt": "2026-12-12T20:58+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-12T20:58+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-12T06:28+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
@@ -517,6 +521,42 @@
             {
               "label": "Law360",
               "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM05BdkQ2ZTNraUp1RjQwVk80dmNQZHhpdS12UnVza0hLNllrZDlEeFBMc09iXy00TXdaVDFlRU5pMGY3Rnl3UFdlcmdZY19OUW45RU1WS2MtTVREeXF6ZFdsMkxNVXBGaVNWYk90SFJLMVY4LVRtaUNZaVRYQWd1ckxWdE1vOTZWeGhZNnBPWWZuYXUwTV8wVWZCQlRRQdIBckFVX3lxTE5saVZpdWRCY0Q5REpBUDlPcjIxODRYcUFBSS01cE5VdDQ4bjJzT3JMd3lnOWowNDhGdkNKa0p3R0dvRU1ycWhMNEN1WDdzOVVBOG16MGRrQ0NEOVA4ZVJJTHNPZGVTaDdMbHNycHdWblMyUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T20:58+08:00",
+          "atNote": "Fri, 11 Dec 2026 23:47:07 GMT",
+          "text": "Ombudsman Says Character.AI Sale Needs Users' Opt-In - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaHdXZ2I5RXNUenhKYnZzQ0x4cHlUcnM4S3ZnSlNTSER5YkhhM1N1eWhrbEtpVDlYSXRVaXpmS1ZsTmtiWTlaYUdEeUo4dWxsNkY1WjNiVjNrRU1QRERsaFd6OHZPU185WVJDeFF4blRBbTB4cXluaXF4R2o5bG9XUTE2Vk9qSDdMMVRsb2VlSjZQX1BIekhNYVpfdS1pZ3FHSVdvdzF5TDdxQ1U2d3hndTV3aFkwLWM1WnktRtIBckFVX3lxTFA1SzZFZW1ZdEpRYmh5d0l2MEhYVlVvYTE5b2d3bGNNRzYxY2hoRG01TnBWTFpxdld6MHpHb182X2F5Rk9tQUVOZW9WLUhZLWdYSjk3eUpmTXU5eURIaEppN3I0N2lhanBMaUlxblZkcTRXUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T20:58+08:00",
+          "atNote": "Fri, 11 Dec 2026 19:17:00 GMT",
+          "text": "Character.ai Data Sale Needs Guardrails, Privacy Ombudsman Says - Bloomberg Law News（Bloomberg Law News）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bloomberg Law News",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVmV3dWVTM01lV1NSeURpWWZRbnM3Vlg0UHZxQnhRU1l5ZTdxallpdXZYZjJtTWljMjYtMWhYT09ZUkszV0RsaWMzREU2U1d3Q0t1RXFwTzhmT1dTQWh4WjBpT1RnbTg0MHNudjNsWEs5clpQLU1WdjFOZlNjTzAwYnJhN0RLMDM0QmM1ZnY3UTBNdE5iRU5vSl9JbzYwM0NxMlpxOFZyeWZneGM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T20:58+08:00",
+          "atNote": "Thu, 10 Dec 2026 17:39:23 GMT",
+          "text": "Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy - Regulatory Oversight（Regulatory Oversight）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Regulatory Oversight",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmVheTNqZlEyMVYwcFZ6eTlNQnlnNDdDNmZkdWJKZWcxM3dWRk9GT3VBLWlGZng1dGNWcTVobm1NRG94M3FrdmR4Ukk4MkxjR0VTejZ5UkdSdFY1OWZTM1gxTzdJdmN6NEdYaDJFclV0YWRJNXFZMlFSa2VuY1VmVFlnejgzMlFkX1AtSUhXODlMWXp3eVptenBYRmdLVDhVb3E2NDR1R2x2aXdWWTAxUEZacjc2NnUwNVJ1Unp6RHBKOC1SNVRFWVZ5SnpxZ2d1ZkE?oc=5"
             }
           ]
         }
@@ -1327,6 +1367,30 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2tqbkNOSUxlUURteElEaFhfWGNYT05TQmExM2NYS1BkNjZHd1BtWHpxU21FOWdwcTVVcGxZRXBHck5mUzhZVElteE5hUW4zbjZwUl8xejlLUjN2MFZ0cUNJdXhFT05hVHNvSGJSUWZIUVdkNXZ5eUFUVUFKR3BwX1Y3cw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T20:58+08:00",
+          "atNote": "Fri, 11 Dec 2026 22:58:22 GMT",
+          "text": "Character.AI may have chat data from over 100 million young users, watchdog says - Reuters（Reuters）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRElmSXYzQVg2WTk1Wmd4amoyVmhIdkFvNWg4V3kxczhTY3hrZkdUTThCZ0JNZ211Zi1jNHRhTlB1eE1KYXhZNjFMaU02NnlXc0tSbXVaelpkRUNocTRtRGJ1WExXMGFpbEtIeXVYcFgxcjVLRkRtR1NrX1ZPSzZpRnozY2V4ODZ0a2RVcFl0V1lIVTkzVU5fSXZFOEp5cUtadjlmWHVxYV9zRUlldVI4dkc5bzItbFo2anVrU19kdjV0UDQ0?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-12T20:58+08:00",
+          "atNote": "Fri, 11 Dec 2026 22:55:16 GMT",
+          "text": "Character.AI may have chat data from over 100 million young users, watchdog says - TradingView（TradingView）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdFhuZkMtd29QSXNXT3hRbDdOekUxNm85U3lsRjAwaEJhZmhtYTdJSkFjWFpzeEhjcnZzTkdrUWJvUE16SHVMTWsxSnhXTk1Ta1N6al9uTlRvVVlJLVQ4eHoxTFBueXZRNjRQZGpZVXctVE5UOFJvZ0JIQnREdm5aT2YxVm1hLURzWklBbi1ZTlJoR25zanZNQWxSb0U5b2FLYkxIdUQzSndlM0M0YzVBX25BaXhWVHRWS215ZVJ6Rk9NQWdBcWdEc1V1TkxkVEpaTkhkUFRSTlZVUWZaZkJlN05rOA?oc=5"
             }
           ]
         }
