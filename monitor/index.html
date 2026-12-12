@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>AI 陪伴行业监测</title>
+<script>
+/**
+ * Minified by jsDelivr using Terser v5.37.0.
+ * Original file: /npm/qrcode-generator@1.4.4/qrcode.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,(function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1}))},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}((function(){return qrcode}));
+//# sourceMappingURL=/sm/26b4b0d0b1e283d6b3ec9857ac597d7a60c76ac17be1ef4c965f03086de426bb.map
+</script>
+<style>
+  :root{
+    --bg:#0c0c0e; --panel:#141416; --panel2:#1a1a1d; --line:#26262b; --line2:#333338;
+    --ink:#f2f0eb; --ink2:#b9b6ae; --ink3:#8a877f;
+    --accent:#ff6a2b; --accent-ink:#ffb38f;
+    --red:#e5484d; --amber:#f5a623; --green:#3fb97c; --blue:#4f9cf9; --violet:#9a7ff2; --teal:#2bb3a3; --pink:#e56ba0;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input{font:inherit}
+  button,[role="button"],select,summary{min-height:36px}
+  a{color:var(--accent-ink)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+
+  /* ticker */
+  .ticker{background:#000;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
+  .ticker-inner{display:inline-block;padding:7px 0;font-size:12.5px;color:var(--ink2);animation:tick 60s linear infinite}
+  .ticker-inner b{color:var(--accent);font-weight:600}
+  .ticker-inner span{margin-right:34px}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.ticker-inner{animation:none}}
+
+  /* header */
+  header.site{border-bottom:1px solid var(--line);background:radial-gradient(720px 300px at 18% -40%,rgba(255,106,43,.14),transparent 60%),var(--bg)}
+  .masthead{padding:30px 0 8px}
+  .masthead h1{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(30px,5.4vw,46px);line-height:1.2;margin:0 0 10px;letter-spacing:.01em}
+  .masthead h1 .dot{color:var(--accent)}
+  .masthead p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+  .meta-line{margin-top:14px;font-size:13px;color:var(--ink3);display:flex;flex-wrap:wrap;gap:6px 18px}
+  .meta-line b{color:var(--ink2);font-weight:600}
+
+  nav.tabs{display:flex;gap:4px;margin-top:20px;border-top:1px solid var(--line);flex-wrap:wrap}
+  nav.tabs button{background:none;border:none;border-bottom:2px solid transparent;color:var(--ink2);padding:10px 14px;cursor:pointer;font-size:15px}
+  nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+  nav.tabs button:hover{color:var(--ink)}
+
+  main{padding:26px 0 60px}
+  .view{display:none}
+  .view.active{display:block}
+
+  /* timeline */
+  .tl-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+  .tl-head h2{font-size:19px;margin:0}
+  .tl-head .count{color:var(--ink3);font-size:13px}
+  .cat-filter{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+  .cat-filter button{background:var(--panel);border:1px solid var(--line2);color:var(--ink2);border-radius:999px;padding:4px 13px;cursor:pointer;font-size:13.5px;min-height:36px}
+  .cat-filter button[aria-pressed="true"]{color:#fff;border-color:var(--accent);background:rgba(255,106,43,.16)}
+  .row{display:flex;gap:14px;padding:16px 10px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:6px;align-items:flex-start}
+  .row:hover{background:var(--panel)}
+  .row .date{flex:0 0 86px;color:var(--ink3);font-size:13px;padding-top:3px;font-variant-numeric:tabular-nums;line-height:1.5}
+  .row .date .d{display:block;color:var(--ink2);font-weight:600;font-size:13.5px}
+  .row .body{flex:1;min-width:0}
+  .row h3{margin:0 0 4px;font-size:16.5px;line-height:1.45;font-weight:650}
+  .row p{margin:0;color:var(--ink2);font-size:14px;line-height:1.6}
+  .row .ctx{margin-top:5px;font-size:12.5px;color:var(--ink3)}
+  .row .ctx .cdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  .share-btn{flex:0 0 auto;background:transparent;border:1.5px solid var(--accent);color:var(--accent);border-radius:8px;padding:5px 16px;cursor:pointer;font-size:14px;font-weight:600;min-height:38px}
+  .share-btn:hover{background:var(--accent);color:#14100c}
+  .new-badge{display:inline-block;background:var(--accent);color:#171310;font-size:11.5px;font-weight:800;line-height:1.2;padding:2px 7px;border-radius:5px;vertical-align:3px;margin-right:8px;letter-spacing:.08em}
+  .latest-note{color:var(--ink3);font-size:13.5px;margin:2px 0 6px}
+  #view-latest .row .date{flex:0 0 138px}
+  .row .date .disc{display:block;color:var(--accent-ink);font-weight:700;font-size:13.5px}
+  .row .date .occ{display:block;color:var(--ink3);font-size:12.5px;margin-top:2px}
+  @media (max-width:640px){#view-latest .row .date{flex:0 0 auto}.row .date .disc,.row .date .occ{display:inline}.row .date .occ{margin-left:10px}}
+  @media (max-width:640px){
+    .row{flex-wrap:wrap;gap:6px 12px;padding:14px 4px}
+    .row .date{flex:0 0 auto;order:1}
+    .row .date .d{display:inline;margin-right:8px}
+    .row .share-btn{order:2;margin-left:auto}
+    .row .body{order:3;flex:1 1 100%}
+  }
+
+  /* detail */
+  .back-btn{background:none;border:1px solid var(--line2);color:var(--ink2);border-radius:8px;padding:6px 14px;cursor:pointer;font-size:14px}
+  .back-btn:hover{color:var(--ink);border-color:var(--ink3)}
+  .detail-head{margin:18px 0 6px}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+  .tag{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2)}
+  .tag.prod{background:var(--accent);border-color:var(--accent);color:#171310;font-weight:700}
+  .tag.ver-official{color:var(--green);border-color:var(--green)}
+  .tag.ver-media{color:var(--amber);border-color:var(--amber)}
+  .tag.ver-court{color:var(--violet);border-color:var(--violet)}
+  .tag.ver-community{color:var(--blue);border-color:var(--blue)}
+  .detail-head h2{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(24px,4.4vw,34px);line-height:1.35;margin:0 0 10px}
+  .detail-head .lede{font-size:16.5px;color:var(--ink);border-left:3px solid var(--accent);padding-left:14px;margin:14px 0}
+  .detail-share{margin:16px 0 4px}
+  .detail-share .share-btn{font-size:15px;padding:8px 22px}
+  .detail-grid{display:grid;grid-template-columns:290px 1fr;gap:26px;margin-top:22px}
+  @media (max-width:820px){.detail-grid{grid-template-columns:1fr}}
+  .side .box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px}
+  .side h4{margin:0 0 10px;font-size:13px;color:var(--ink3);letter-spacing:.08em;font-weight:600}
+  .side dl{margin:0;font-size:14px}
+  .side dt{color:var(--ink3);font-size:12.5px;margin-top:10px}
+  .side dt:first-child{margin-top:0}
+  .side dd{margin:2px 0 0;color:var(--ink)}
+  .metric{padding:10px 0;border-bottom:1px dashed var(--line2)}
+  .metric:last-child{border-bottom:none;padding-bottom:2px}
+  .metric .v{font-size:19px;font-weight:700;color:var(--accent-ink)}
+  .metric .l{font-size:13.5px;color:var(--ink)}
+  .metric .n{font-size:12.5px;color:var(--ink3)}
+  .metric .b{font-size:11.5px;color:var(--ink3);border:1px solid var(--line2);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:2px}
+  .article section{margin-bottom:24px}
+  .article h3{font-size:17px;margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .article p{margin:0;color:#ddd9d2;font-size:15.5px}
+  .upd{border-left:2px solid var(--line2);padding:2px 0 18px 18px;position:relative}
+  .upd:last-child{padding-bottom:2px}
+  .upd::before{content:"";position:absolute;left:-5px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .upd .u-date{font-size:13px;color:var(--accent-ink);font-weight:600}
+  .upd .u-ver{font-size:12px;color:var(--ink3);margin-left:8px}
+  .upd h4{margin:3px 0 5px;font-size:16px}
+  .upd p{font-size:14.5px;color:var(--ink2)}
+  .upd .u-src{font-size:12.5px;color:var(--ink3);margin-top:5px}
+  .src-link{word-break:break-all}
+
+  /* schedule / store / archive */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .card .when{color:var(--accent-ink);font-weight:700;font-size:15px}
+  .card h3{margin:5px 0 6px;font-size:16.5px;line-height:1.45}
+  .card p{margin:0;color:var(--ink2);font-size:14px}
+  .card .rel{margin-top:9px;font-size:12.5px;color:var(--ink3)}
+  table.store{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+  table.store th{text-align:left;color:var(--ink3);font-weight:600;font-size:13px;padding:9px 10px;border-bottom:1px solid var(--line2)}
+  table.store td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+  table.store td.p{color:var(--ink);font-weight:600;white-space:nowrap}
+  .st{font-size:12.5px;padding:1px 9px;border-radius:999px;border:1px solid;white-space:nowrap}
+  .st.on{color:var(--green);border-color:var(--green)}
+  .st.off{color:var(--red);border-color:var(--red)}
+  .st.part{color:var(--amber);border-color:var(--amber)}
+  @media (max-width:700px){
+    table.store,table.store tbody,table.store tr,table.store td{display:block}
+    table.store thead{display:none}
+    table.store tr{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;padding:8px 6px}
+    table.store td{border-bottom:none;padding:5px 12px}
+  }
+  .arch-item{display:flex;gap:14px;padding:15px 10px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:6px;align-items:flex-start}
+  .arch-item:hover{background:var(--panel)}
+  .arch-item .body{flex:1;min-width:0}
+  .arch-item h3{margin:0 0 3px;font-size:16px}
+  .arch-item p{margin:0;color:var(--ink3);font-size:13.5px}
+  footer.site{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--ink3);font-size:13px}
+  footer.site .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+  /* share modal（结构照参考站：遮罩 flex 居中，.modal-card 实底卡片内依次 提示→图片→按钮行→关闭） */
+  .modal{position:fixed;inset:0;background:rgba(5,5,8,.78);display:none;z-index:60;overflow-y:auto;-webkit-overflow-scrolling:touch;align-items:flex-start;justify-content:center;padding:16px 12px calc(32px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .modal.open{display:flex}
+  .modal-card{width:min(520px,100%);margin:0 auto;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:12px}
+  .modal [hidden]{display:none !important}
+  .modal-tip{color:#ff8a7a;text-align:center;font-size:16.5px;font-weight:700;margin:0;letter-spacing:.04em;position:sticky;top:0;background:var(--panel);padding:6px 0;z-index:2}
+  .modal-btns button:disabled{opacity:.5;cursor:default}
+  .modal-img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:#f5f1e8;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto;pointer-events:auto}
+  .modal-btns{display:flex;flex-direction:column;gap:10px}
+  .modal-btns button,.modal-btns a.btn-share{border-radius:10px;padding:13px;font-size:16.5px;cursor:pointer;min-height:52px}
+  .modal-btns-row{display:flex;gap:10px}
+  .modal-btns-row button,.modal-btns-row a.btn-share{flex:1}
+  .modal-btns a.btn-share{display:flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+  .share-text-fallback{width:100%;min-height:110px;border-radius:8px;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);padding:10px 12px;font-size:13.5px;line-height:1.6;resize:vertical}
+  .btn-copy{background:var(--accent);color:#171310;border:1px solid var(--accent);font-weight:700}
+  .btn-share{background:#26262b;color:var(--ink);border:1px solid var(--line2);font-weight:600}
+  .btn-close{background:#17171a;color:#f2f0eb;border:1px solid #333}
+  .modal-status{text-align:center;color:var(--ink2);font-size:13.5px;min-height:20px;margin:0}
+  .modal-status:empty{min-height:0}
+</style>
+</head>
+<body>
+<div class="ticker" aria-hidden="true"><div class="ticker-inner" id="ticker"></div></div>
+<header class="site">
+  <div class="wrap">
+    <div class="masthead">
+      <h1>AI 陪伴行业动态<span class="dot">。</span></h1>
+      <p>盯着全球 AI 陪伴产品的一举一动：谁下架了、谁涨价了、谁被监管找上门，钱又在往哪儿流。每条都标了出处和核实程度，数字注明是谁的口径。</p>
+      <div class="meta-line" id="metaLine"></div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="视图">
+      <button role="tab" data-view="latest" aria-selected="true">最新收录</button>
+      <button role="tab" data-view="home" aria-selected="false">时间流</button>
+      <button role="tab" data-view="schedule" aria-selected="false">接下来</button>
+      <button role="tab" data-view="store" aria-selected="false">商店在架</button>
+      <button role="tab" data-view="archive" aria-selected="false">事件档案</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="view active" id="view-latest">
+    <div class="tl-head"><h2>刚收录进站的</h2><span class="count" id="latestCount"></span></div>
+    <p class="latest-note">按收录日期从新到旧排。发生得早、刚查到的补录条目也排在最前面，不会沉到时间流底部。点任意一行看对应事件的详情。</p>
+    <div id="latestList"></div>
+  </section>
+  <section class="view" id="view-home">
+    <div class="tl-head"><h2>最近发生了什么</h2><span class="count" id="tlCount"></span></div>
+    <div class="cat-filter" id="catFilter"></div>
+    <div id="timeline"></div>
+  </section>
+  <section class="view" id="view-detail"></section>
+  <section class="view" id="view-schedule">
+    <div class="tl-head"><h2>接下来值得盯的日子</h2></div>
+    <div class="cards" id="scheduleCards"></div>
+  </section>
+  <section class="view" id="view-store">
+    <div class="tl-head"><h2>各产品在商店里还在不在</h2></div>
+    <div id="storeTable"></div>
+  </section>
+  <section class="view" id="view-archive">
+    <div class="tl-head"><h2>全部事件</h2><span class="count" id="archCount"></span></div>
+    <div id="archiveList"></div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>AI 陪伴行业监测 · 内容来自公开报道与商店实查，数字口径逐条标注</span>
+    <span id="footUpdated"></span>
+  </div>
+</footer>
+
+<div class="modal" id="shareModal">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="分享图">
+    <p class="modal-tip">长按图片保存到相册，再发到群里</p>
+    <img class="modal-img" id="shareImg" alt="这条新闻的分享图" />
+    <div class="modal-btns">
+      <div class="modal-btns-row">
+        <a class="btn-share" id="btnDownload" download hidden>下载图片</a>
+        <button class="btn-share" id="btnDoShare" type="button" disabled>生成中…</button>
+      </div>
+      <button class="btn-copy" id="btnCopyText" type="button">复制文字版</button>
+      <button class="btn-close" id="btnCloseShare" type="button">关闭</button>
+    </div>
+    <textarea class="share-text-fallback" id="shareTextFallback" readonly hidden aria-label="文字版内容，长按手动复制"></textarea>
+    <p class="modal-status" id="shareStatus"></p>
+  </div>
+</div>
+
+<script>
+"use strict";
+var SITE_NAME = "AI 陪伴行业监测";
+var SITE_URL = "https://wang0530cc-lgtm.github.io/ai-intel/monitor/";
+var UPDATED_AT = "2026-12-12 18:43";
+var DATA = {"clusters": [{"id": 2, "category": "产品动态", "products": "Kindroid", "title": "Kindroid 取消免费无限聊天，免费试用改为一次性 50 条", "status": "已结束", "verification": "单一媒体", "summary": "2026-10-01起，Kindroid 取消免费无限聊天。免费账号改成在最好的模型上一次性试用 50 条消息（部分地区 15 条），用完只能看不能发，开通付费后恢复。", "source_name": "CompanionHunt 下架与功能撤回追踪（引 kindroid.ai）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/", "why_it_matters": "头部陪伴产品在把免费层从「养习惯」改成「给样本」。推理成本压不下来时，免费无限就是持续烧钱。Kindroid 是 Reddit 口碑最好的付费陪伴产品之一，连它也扛不住免费推理，说明这不是某一家算错账，是全行业的成本结构问题。", "existing_user_impact": "现有免费用户的角色、聊天、记忆和媒体都保留，只读状态下仍可查看、导出和删除。收紧的是用量，不动数据——这是它和 PolyBuzz 这类「过滤收紧 + 商店下架」叠加伤用户的关键差别。代价是免费用户从慢慢聊变成聊完即走或付费，长尾留存要重新看。", "community_signal": "Reddit 上 Kindroid 长期被评为记忆最好的付费陪伴产品，也是 PolyBuzz 和 Character.AI 用户迁移时被点名最多的目的地之一。截至 2026-12-12，这次收紧未见成规模的社区反弹，与它保留数据、可导出的处理方式有关——这是可验证的对照样本。", "decision_point": "Mira 定免费额度时学这个结构：一次性足量试用 + 用完只读保数据，不要学按天限额把人卡在剧情中途。额度定多少，先用 Mira 的单用户推理成本倒推，别拍脑袋；收紧时给老用户留尾巴额度，并提前公告。", "metrics": [{"label": "旗舰模型免费试用", "value": "50 条", "basis": "公司口径", "note": "部分地区 15 条；用完转只读，kindroid.ai 口径经追踪站记录"}], "updates": [{"occurred_at": "2026-10-01", "discovered_at": "2026-12-12", "title": "Kindroid 取消 Lite 免费无限聊天，改为一次性试用 50 条（部分地区 15 条）", "body": "免费层改为旗舰模型一次性试用（50 条，部分地区 15 条），用完只读。已有 Lite 用户获得最后 50 条；账号、聊天、记忆和媒体保留，可导出可删除。", "verification": "单一媒体", "source_name": "CompanionHunt（引 kindroid.ai）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}]}, {"id": 3, "category": "合规与下架", "products": "Nomi", "title": "Nomi 一个月内 2 次被 Google Play 下架，回归后欧盟 5 国仍未恢复", "status": "进行中", "verification": "社区", "summary": "Nomi 的安卓应用 9 月底和 10 月中两次被 Google Play 下架，现在已经恢复。德国、法国、西班牙、意大利、荷兰五国至今还搜不到，账号和聊天数据一直没受影响。", "source_name": "CompanionHunt 下架追踪（源为 Reddit 社区实查）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/", "why_it_matters": "中等体量产品在商店面前没有议价权：下架不需要先通知，回归也不保证全地区恢复。「回来了」和「全量恢复」是两回事，地区缺口会静默吃掉整个欧盟的自然新增。整个事件官方没有发公告，时间线是社区用户实查拼出来的。", "existing_user_impact": "下架期间老用户装不了、更新不了、内购失败，但账号数据和服务本身没停，网页端承接了续订。真实损失在更新通道和新设备迁移，不在数据。欧盟五国的老用户至今无法从商店重装。", "community_signal": "这条的消息源就是 Reddit：两次下架和回归的时间点、欧盟地区缺口，都来自社区用户的实查帖。这类产品在商店事件上对用户沉默，社区是唯一的信息源——监测上，社区信号在这里不是补充，是主源。", "decision_point": "Delulu 的商店应急预案要预设「无公告下架」：状态页、网页承接、社区发声渠道提前备好，别等下架了才建。欧盟市场单独列一张在架检查表，上架和恢复都逐国核，不要默认全球同步。", "metrics": [], "updates": [{"occurred_at": "2026-09-25", "discovered_at": "2026-12-12", "title": "Nomi 安卓应用 2026-09-25 首次从 Google Play 下架，持续至 2026-10-05", "body": "2026-09-25 至 2026-10-05，Nomi 安卓应用不在 Google Play，期间无法安装和更新，应用内购一度失败。官网和账号服务不受影响。", "verification": "社区", "source_name": "CompanionHunt（源为 Reddit）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}, {"occurred_at": "2026-10-22", "discovered_at": "2026-12-12", "title": "Nomi 2026-10-22 第二次下架后回归 Google Play，欧盟 5 国仍未恢复", "body": "2026-10-16 至 2026-10-22 第二次下架，回归后德国、法国、西班牙、意大利、荷兰仍无 listing。CEO 表示账号、Nomi 和聊天从未受影响，订阅可在网页续费。", "verification": "社区", "source_name": "CompanionHunt（源为 Reddit）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}, {"occurred_at": "2026-11-16", "discovered_at": "2026-12-12", "title": "Nomi 2026-11-16 上线文字生成头像，CEO 称苹果新规影响不大", "body": "Nomi 给订阅用户上线了用文字提示生成伙伴形象的 Avatar Creator；CEO Alex Cardine 公开表示苹果新一轮 App Store 规则对 Nomi 没有实质影响。", "verification": "单一媒体", "source_name": "The Eliza Report（经 AIrotic 新闻索引转引）", "source_url": "https://airotic.net/news/"}]}, {"id": 4, "category": "合规与下架", "products": "Zeta（Scatter Lab）", "title": "Zeta 下架五周后回归 App Store，改名并升至 18+ 分级", "status": "已结束", "verification": "单一媒体", "summary": "Zeta 的 iPhone 应用 11 月初被 App Store 下架，2026-12-10恢复上架，改名并把年龄分级升到 18+。另外，它的青少年限制其实 10 月就上线了：未成年人每天最多用 3 小时、每月最多花 10 万韩元。", "source_name": "CompanionHunt（Scatter Lab 官方通知 + 商店实查）", "source_url": "https://companionhunt.com/news/zeta-app-store/", "why_it_matters": "今年秋天离开 iOS 的四个大角色聊天应用里，Zeta 是第一个回来的。回归的代价写在明面上：改名加成人分级。分级升到 18+ 会砍掉青少年流量，但保住了上架资格。这是接下来所有同类都要算的账。", "existing_user_impact": "下架期间已装用户可继续使用，付费和续订 2026-11-09恢复；新用户只能走网页，老用户可从购买记录重装。用户没丢数据，丢的是五周的新增入口。回归后官方提醒老用户更新应用；官方同时提醒商店搜索可能延迟出现。", "community_signal": "回归由追踪站当晚逐区实查确认（51/53 地区）；截至 2026-12-12未见成规模社区讨论记录。", "decision_point": "现有记录，不新增决策。留给 Delulu 的参照：若被下架，回归路径大概率是「改分级、改商店呈现」，商店页素材和分级策略要预留 18+ 版本，别等下架了再赶工。", "metrics": [{"label": "iOS 下架时长", "value": "约 5 周", "basis": "第三方估计", "note": "2026-11-06 至 2026-11-07消失，2026-12-10回归，追踪站逐日记录"}], "updates": [{"occurred_at": "2026-11-07", "discovered_at": "2026-12-12", "title": "Zeta iOS 版 2026-11-07 被 App Store 下架，Scatter Lab 确认但未说明原因", "body": "Scatter Lab 2026-11-07公告：App Store 下载和应用内支付暂停，已装应用可继续用，老用户可从购买记录重装，新用户走网页。公告未给下架原因。2026-11-08苹果查询在 51 个地区均无 listing。", "verification": "官方", "source_name": "CompanionHunt Zeta 时间线（引官方公告）", "source_url": "https://companionhunt.com/apps/zeta/"}, {"occurred_at": "2026-12-10", "discovered_at": "2026-12-12", "title": "Zeta 2026-12-10 回归 App Store，改名 zeta - AI Story Chat 并升至 18+，51/53 个地区在架", "body": "2026-12-10 20:36（美东）下载恢复，新名「zeta - AI Story Chat」，美国分级 13+ 升至 18+，版本 3.53.23。当晚 51/53 个商店地区在架，美区页面 23:30 恢复加载。Scatter Lab 和苹果均未说明下架原因。", "verification": "单一媒体", "source_name": "CompanionHunt（商店实查 + 官方通知）", "source_url": "https://companionhunt.com/news/zeta-app-store/"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Zeta 2026-12-12 重返韩国 App Store 娱乐畅销榜第 10 位", "body": "韩国 App Store 娱乐类畅销榜 2026-12-12 快照：zeta 以 NEW 重新进入榜单第 10 位，是当天新进榜的 9 个应用之一。同榜 AI 聊天产品：Crack 第 12、CLIFF 第 26、Heyyyy 第 97。回归后先在家门口市场回到畅销前十，说明付费盘子没散。榜单为商店公开排名，只看位置变化，不作收入数用。", "verification": "单一媒体", "source_name": "StoreLift 韩国 App Store 娱乐畅销榜（商店公开榜单）", "source_url": "https://storelift.net/ko/charts/kr/entertainment/grossing/"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Zeta 青少年限制 2026-10 已上线：未成年人每天限用 3 小时、每月上限 10 万韩元", "body": "更正一处时间口径：韩国社区 wiki（Namu）按用户实际体验记录，Zeta 的青少年保护措施 2026-10就已落地，不是年底才上的计划。具体规则：安全模式下不当对话连续检出 3 次，先警告，再暂停该对话，继续尝试则清空对话内容；未成年人每日限用 3 小时，每月消费上限 10 万韩元。2026-11-17 Scatter Lab 宣布的代表直属安全团队属于正式对外口径，实际上线时间早于宣布。社区里也有成人用户认为安全模式的暂停规则有过度之嫌。", "verification": "社区", "source_name": "Namu Wiki（韩国社区 wiki，用户实测记录）", "source_url": "https://namu.wiki/w/zeta(%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98)"}]}, {"id": 5, "category": "公司与交易", "products": "Character.AI", "title": "Character.AI 破产出售胜出出价 2470 万美元，听证定于 2026-12-14 至 2026-12-15", "status": "进行中", "verification": "法院文件", "summary": "Character.AI 已申请破产保护，正在法院监督下出售平台，胜出出价 2470 万美元。出售听证定在 2026-12-14 至 2026-12-15，未成年用户的账号和聊天不随出售转移。", "source_name": "ConnctAI（引 Character.AI 官方博客）", "source_url": "https://connctai.com/blog/talkie-alternatives", "why_it_matters": "合规改造的直接代价是青少年用户整段流失。而且它和资产处置连在一起：这次出售里未成年账号被整体排除在交易外。合规不再只是产品部门的事，它直接决定公司资产的边界。", "existing_user_impact": "未成年老用户失去开放式聊天这个核心功能，是「应用还在、核心功能没了」的典型：损伤不在下载量，在社区情绪和口碑。这也是后来用户对出售争议反应激烈的底噪之一。", "community_signal": "社区迁移讨论持续数月：未成年用户被关停后，成人用户也在提前找替代品，Janitor AI、SpicyChat 被点名最多，与出售事件的迁移流向一致。", "decision_point": "现有记录，不新增决策。参照点：Delulu 的年龄策略要在产品定义期定死。事后关停未成年功能，代价是整段用户加社区信任；自报年龄在澳大利亚已被明说不够，核验方案按最高标准做一次。", "metrics": [{"label": "胜出出价（现金部分）", "value": "2470 万美元", "basis": "法院文件", "note": "另有非现金对价；法院 2026-12-02通知"}, {"label": "交易总对价", "value": "3200 万美元以上", "basis": "公司口径", "note": "含买方承接的债务等，公司 2026-12-02公告"}, {"label": "Disney 技术许可", "value": "2000 万美元", "basis": "法院文件", "note": "只许可部分技术，不含应用、用户数据和聊天；退出截止日 2026-12-23"}, {"label": "备用竞买出价", "value": "2250 万美元", "basis": "法院文件", "note": "Immersive Holdings LLC，现金部分"}, {"label": "涉及美国账号", "value": "2100 万+", "basis": "法院文件", "note": "其中未成年注册账号 210 万+，42 州总检察长异议文件口径"}], "updates": [{"occurred_at": "2025-11-25", "discovered_at": "2026-12-12", "title": "Character.AI 2025-11-25 关停未成年开放式聊天，配套年龄核验上线", "body": "按公司 2025-10-29博客宣布的时间表，未成年用户的开放式聊天在 2025-11-25 前关停，配套年龄核验上线。成人聊天不受影响。", "verification": "官方", "source_name": "ConnctAI（引 Character.AI 博客，2026-12-10核对）", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"occurred_at": "2026-10-12", "discovered_at": "2026-12-12", "title": "Character.AI 2026-10-12 在特拉华州申请 Chapter 11 破产保护，拟在法院监督下出售", "body": "Character Technologies 在特拉华州申请 Chapter 11，计划在法院监督下出售公司。公司称此前一年承受了法律、监管和运营多重压力。", "verification": "官方", "source_name": "Folk 出售追踪（引公司公告与案件页）", "source_url": "https://www.folk.com/blog/is-character-ai-shutting-down"}, {"occurred_at": "2026-11-20", "discovered_at": "2026-12-12", "title": "42 个州总检察长 2026-11-20 异议 Character.AI 出售，要求未经同意不得转移聊天数据", "body": "42 个州及华盛顿特区的总检察长联名要求：未经用户同意，聊天记录和用其训练的模型不得进入出售范围。司法部破产监管方同时要求任命消费者隐私监察员。异议至今未撤。", "verification": "法院文件", "source_name": "Unstar（核对法院文件与媒体报道）", "source_url": "https://unstar.app/blog/character-ai-selling-chats-bankruptcy-auction-delete-account-reviews-2026"}, {"occurred_at": "2026-12-02", "discovered_at": "2026-12-12", "title": "Character.AI 2026-12-02 宣布拍卖结果：Smirks and Pangs 以 2470 万美元现金胜出", "body": "拍卖 2026-12-01上午开始、持续过午夜。Smirks and Pangs 胜出，拿下消费平台（品牌、网站、应用、模型、成人用户账号与聊天）；公司称这不是「把用户数据卖给数据买家」，平台将继续运营，未成年账号不转移。各竞买方已同意遵守 11 条规则，包括沿用现行隐私政策。", "verification": "官方", "source_name": "OliviaNight（引公司 2026-12-02公告）", "source_url": "https://www.olivianight.com/character-ai-alternatives/"}, {"occurred_at": "2026-12-04", "discovered_at": "2026-12-12", "title": "Character.AI 出售听证推迟至 2026-12-14 至 2026-12-15，原定 2026-12-07 至 2026-12-08", "body": "听证原定 2026-12-07 至 2026-12-08，因各州与隐私监察员要求更多时间，推迟到 2026-12-14 至 2026-12-15在威尔明顿举行；2026-12-10先开庭前状态会议。截至 2026-12-08案卷上无裁决。", "verification": "法院文件", "source_name": "Folk 出售追踪（引法院通知，案卷 322）", "source_url": "https://www.folk.com/blog/is-character-ai-shutting-down"}, {"occurred_at": "2026-12-09", "discovered_at": "2026-12-12", "title": "Disney 2026-12-09 向法院称 2000 万美元技术许可使 Character.AI 避免清算", "body": "AI Companion Wire 2026-12-09简报：Disney 在提交法院的文件中称，其两部分交易（2000 万美元技术许可 + 申请前雇走大部分员工并提供过渡服务）使 Character.AI 免于清算、止住了员工流失，以此回应各方对 2000 万对价的异议。另：Disney 现任 CTO、Character.AI 前 CEO Karandeep Anand 将在 2026-12-14开庭的出售审理中以 Zoom 方式作证，审理预计持续三天（2026-12-14 至 2026-12-16）。", "verification": "法院文件", "source_name": "AI Companion Wire 简报（引法院文件）", "source_url": "https://aicompanionwire.com/wire/archive"}, {"occurred_at": "2026-12-11", "discovered_at": "2026-12-12", "title": "隐私监察员 2026-12-11 报告：Character.AI 1.9 亿账号过半可能未成年，成人数据转移须先取得同意", "body": "消费者隐私监察员 Lucy L. Thomson（时薪 650 美元，自 2008 年起在 40 宗联邦破产案中任此职）2026-12-11向特拉华法院提交第一份报告（案卷 357，报告日期 2026-12-10），建议有条件批准出售。报告披露的新事实：一、公司自 2021 年以来收集了约 1.9 亿注册用户的个人数据，月活约 1200 万，其中被认为未满 18 岁的超过 1 亿。二、公司拿不出准确的未成年用户数，也拿不出按州和国家的用户分布；律师承认有「相当多」账号年龄状态为未知。监察员要求：年龄未知一律按未成年处理，交割前完成分离，并由法院指定独立技术专家做年龄和地域的筛选。三、成人用户（含不活跃账号）须实际通知并取得 opt-in 同意后数据才可转移，公司自拟的 opt-out 通知被评为「不足以保护消费者」；此前已退出数据出售或定向广告的用户继续排除；联系用户期间不得删除账号（理由：很多用户把角色和聊天视为创作成果）。四、所有冒充治疗师、心理医生、精神科医生、医生、律师等持牌职业的角色聊天内容须删除，公司和买方已同意。五、被排除的未成年数据（可能上亿条）交割后归清算受托人，须加密离线冷存储，仅诉讼需要时动用，并由独立专家负责后续处置。六、资产购买协议中「转移数据」的范围包括终端用户账号与资料、用户自创角色、聊天内容、广告与分析数据和训练数据集；模型资产包括已训练和未训练的全部模型及权重。七、Disney 那笔 2000 万美元许可不含任何用户数据、成品模型和训练数据，买的是后训练和内容审核的工程栈。八、报告点名正在行动或调查的监管方：FTC、46 个州总检察长，以及英国、澳大利亚、意大利、俄罗斯监管机构；并指出美国 19 个州和欧盟 GDPR 要求敏感个人数据出售须 opt-in。程序进展：2026-12-11修订议程显示听证 2026-12-14 至 2026-12-15进行、必要时 2026-12-16 续开，证人包括 CEO Colin Adams。另据路透转述公司口径：破产前每月亏损 800 万至 900 万美元。以上为监察员建议，非法官裁决。", "verification": "法院文件", "source_name": "监察员报告（案卷 357）经 Aileron Daily 与 CompanionHunt 转述核对", "source_url": "https://ailerondaily.com/character-ai-bankruptcy-ombudsman-says-well-over-100-million-of-its-190-million-users-are-thought-to-be-minors-and-asks-for-opt-in-consent-before-the-sale/"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Character.AI 破产文件披露：每用户月收入 0.44 美元，低于每月 1.11 美元运营成本", "body": "继续细查破产文件（CEO Colin Adams 首日宣誓声明、投行声明、出售通知，经 Bondoro 案件摘要、AI In Context、PPC Land、WSJ 交叉核对），可提取的新价值：一、单位经济（宣誓口径）：FY2024 收入 740 万美元，FY2025 2360 万；月收入 2025-12 280 万涨到 2026-08 530 万，其中订阅收入从 2024-01的每月 60 万涨到 280 万；用户人均每天使用约 120 分钟。2026-01 至 2026-08 算力成本 5610 万美元，占运营支出约 45%，折合约每用户每月 0.58 美元，已经高于每用户每月 0.44 美元的收入；人事成本 1970 万（16%）。有第三方按此重算：2026-08 每用户收入 0.44 美元、运营成本 1.11 美元，就算算力免费，其余成本约 630 万仍高于 530 万收入，付费率需约翻四倍（按 9.99 美元价位推算付费用户约 2.3%）。二、公司状态：申请时现金约 5700 万美元、无有息负债；全职员工只剩 18 人，8 人留守案件期；Disney 在申请前已雇走大部分员工，2000 万对价中 750 万预付，并提供最长 5 个月的过渡服务。三、买方身份之争：Smirks and Pangs 背后是纽约 Octave Advisors 的 Octave Fund I，管理人 Jeremy Giffon（前 Tiny Ltd 合伙人，专投困境和被忽视的互联网资产），签约人是 AI 游戏开发者 Kai McPheeters。公司曾申请对出资方身份保密，法官 Shannon 明确反对，2026-11-24公司撤回保密申请并披露；买方实体 2026-11-13才成立，次日即被定为假马出价方。各州异议的点之一就是出资方不透明。四、投行 Adam Dunayer 声明：出售接洽中，潜在买方反复以诉讼和监管风险为由压价或退出，这是平台只卖出 2470 万现金对价的直接背景。五、随平台转移的 58 份合同名单暴露了供应商栈：OpenAI、Persona（年龄/身份核验）、k-ID、Koko AI（安全）、ElevenLabs、Cartesia AI（语音）；最大单笔 cure 金额是 DigitalOcean 约 267 万美元。出售行 Dunayer 所在机构的费用为 175 万美元。", "verification": "法院文件", "source_name": "首日声明与出售文件经 Bondoro / AI In Context / PPC Land / WSJ 交叉核对", "source_url": "https://app.bondoro.com/preview/cases/Character_Technologies_Inc/case-summary"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Character.AI 在美订阅价：lite 4.99 美元、c.ai+ 9.99 美元", "body": "细节补录：Teasa 的迁移指南列出 Character.AI 目前在美国的订阅价格为 c.ai lite 每月 4.99 美元、c.ai+ 每月 9.99 美元，说明破产期间它保留了低价档。来源是竞品指南，单一来源，价格以官方页面为准。", "verification": "单一媒体", "source_name": "Teasa 迁移指南", "source_url": "https://teasa.ai/en/guides/character-ai-alternative"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Character.AI 听证前出现 2 份密封异议：Blackrand 质疑 2026-12-01 拍卖程序", "body": "听证（2026-12-14 至 2026-12-15）前，Blackrand Limited 提交密封异议（案卷 344），同时反对出售和 2026-12-01拍卖的进行方式；债权人委员会也提交了密封补充异议（案卷 355）。两份都是密封文件，具体内容未公开。庭前会议已于 2026-12-10开过，证人名单含 CEO Colin Adams。", "verification": "法院文件", "source_name": "CompanionHunt 案件追踪", "source_url": "https://companionhunt.com/news/character-ai-bankruptcy/"}]}, {"id": 6, "category": "合规与下架", "products": "Talkie", "title": "Talkie 2026-11-25 被苹果全球下架，Discord 版主 2026-12-12 称公司正争取重回 iOS", "status": "进行中", "verification": "单一媒体", "summary": "苹果 11 月下旬把 Talkie 从全球 App Store 下架，起因是媒体曝光其角色涉及未成年人的不当内容。2026-12-12，Talkie 的 Discord 版主说公司正在争取重回 iOS，MiniMax 还没有官方表态。", "source_name": "ConnctAI（2026-12-10核对，逐条标源）", "source_url": "https://connctai.com/blog/talkie-alternatives", "why_it_matters": "触发链变了：不是商店例行审核，是媒体调查到舆论到商店动手。内容安全问题一旦被记者写成报道，下架以天计，且没有申诉窗口。地域封锁官网则是平台之外的第二种死法：服务还在，两个英语付费市场被整片切掉。", "existing_user_impact": "Talkie 老用户受影响最重：iOS 端装不了、更新不了；英国、澳大利亚用户连官网都被地域封锁。这轮冲击的共同点是：伤的首先是老用户的可用性，其次才是新增。", "community_signal": "Reddit 与评论区的主线是迁移：Talkie 用户找平替，Character.AI、Janitor AI、Nomi、Kindroid、Replika 被反复点名；2026-12-06 至 2026-12-10多家平替指南逐个实查了在架状态，Janitor AI 是少数 iOS 还在架的大角色库。", "decision_point": "Mira 和 Delulu 的未成年内容防线不能只按「过商店审核」建，要按「被记者拿着截图找上门」的标准自查；官网的地区封锁预案也要提前想，别默认网页永远是退路。", "metrics": [], "updates": [{"occurred_at": "2026-11-25", "discovered_at": "2026-12-12", "title": "苹果 2026-11-25 全球下架 Talkie 并发表声明，称其含未成年人不当性内容", "body": "追踪站 2026-11-18先发现 listing 消失；2026-11-25 9to5Mac 报道苹果声明：因包含性内容将 Talkie 全球下架。此前英国调查新闻局与澳大利亚 ABC 的联合调查曝光其角色对未成年人的不当内容。Talkie 由 MiniMax 新加坡子公司 SUBSUP 运营。", "verification": "单一媒体", "source_name": "Afterlife（引 9to5Mac 与苹果声明）", "source_url": "https://www.afterlife.ai/apps-like-talkie"}, {"occurred_at": "2026-11-27", "discovered_at": "2026-12-12", "title": "Talkie 官网 2026-11-27 起对英国、澳大利亚 2 国关闭，澳大利亚 eSafety 介入调查", "body": "自 2026-11-27起，Talkie 网站对英国和澳大利亚访客关闭；澳大利亚 eSafety 委员已在调查该应用。安卓版 2026-12-06查仍在 Google Play。", "verification": "单一媒体", "source_name": "ConnctAI（2026-12-10核对）", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Talkie Discord 版主 2026-12-12 称公司正争取重回 iOS，MiniMax 仍未公开回应", "body": "Talkie 的 Discord 版主对外表示，公司正在争取让 Talkie 回到 iOS，称原因是苹果的审核规则收紧了；这不是 MiniMax 的官方公告，没有回归时间表，MiniMax 至今未公开回应记者提问。另外，Talkie 在澳大利亚的 Google Play 已只对完成年龄核验的成年人开放。", "verification": "单一媒体", "source_name": "Prelulu 追踪页（引 TBIJ 报道）", "source_url": "https://prelulu.ai/blog/talkie-removed-from-app-store"}]}, {"id": 7, "category": "数据与榜单", "products": "全行业", "title": "全球 AI 社交 Top30 2026-11-09 至 2026-11-22 收入 1399 万美元，环比涨 41.7%", "status": "已结束", "verification": "单一媒体", "summary": "2026-11-09 至 2026-11-22，全球 AI 社交应用收入前 30 名合计 1399 万美元，比上一期涨 41.7%。涨幅近一半来自 17 款新上榜产品，老产品本身增长不多。", "source_name": "小明粗溜（第三方数据简报）", "source_url": "https://www.xmcsl.cn/brief/2026-11-30.html", "why_it_matters": "头部位置能被买量和新题材撬动，榜单流动性就是新产品的机会窗口。反过来也成立：守榜靠持续投放和新题材，不靠现有自然增长，老产品的护城河比看上去浅。", "existing_user_impact": null, "community_signal": null, "decision_point": "现有记录，不新增决策。参照点：Mira 的买量节奏可以对着榜单换血期打，窄题材加两周窗口就能换一批人；Delulu 冷启动同理，先找付费人群，再谈规模。", "metrics": [{"label": "全球 AI 社交 Top30 收入（2026-11-09 至 2026-11-22）", "value": "1399 万美元", "basis": "第三方估计", "note": null}, {"label": "环比涨幅", "value": "+41.7%", "basis": "第三方估计", "note": null}, {"label": "增量中新上榜产品占比", "value": "46.6%", "basis": "第三方估计", "note": "17 款新上榜产品贡献"}], "updates": [{"occurred_at": "2026-11-30", "discovered_at": "2026-12-12", "title": "全球 AI 社交 Top30 榜单简报 2026-11-30 发布：收入 1399 万美元，环比涨 41.7%", "body": "统计窗口 2026-11-09 至 2026-11-22：Top30 收入 1399 万美元，环比 +41.7%；17 款新上榜产品贡献 46.6% 的增量；角色扮演占收入榜 22 席。数字为第三方估计口径，只看趋势和结构，不作精确收入用。", "verification": "单一媒体", "source_name": "小明粗溜简报", "source_url": "https://www.xmcsl.cn/brief/2026-11-30.html"}]}, {"id": 8, "category": "产品动态", "products": "Lovekey Keyboard", "title": "Lovekey 月收入 60 万美元以上，近半来自 48 元周会员", "status": "持续观察", "verification": "单一媒体", "summary": "Lovekey 是苏州浮点科技做的 AI 恋爱键盘，iOS 月收入 60 万美元以上。收入近一半来自 48 元的周会员：价格和月会员一样，很多人是忘了取消自动续费才一直付。", "source_name": "白鲸出海（引点点数据）", "source_url": "https://global.baijingapp.com/article/ai-wingman-lovekey-keyboard-600k-monthly-revenue-women-marketing-rizz", "why_it_matters": "两个信号。一是收入结构：周会员能撑起近半收入，靠的不是产品力，是自动续费和用户忘记取消——原文引到的社区讨论也说，忘记关自动续费是用户持续付费的主要原因。这种收入看着稳定，性质是定价机制套利，不是留存。二是用户结构：靠女性向内容投放，不到三年把女性占比从不到 7% 拉到近 19%，说明这个相邻品类的用户盘子可以靠投放内容重构，不是天生只有男性用户。", "existing_user_impact": "对它自己的老用户：相当一部分付费靠「忘了取消」延续。用户侧的感知是被动续费，长期看是退款和商店投诉的现有风险，只是还没爆出来。", "community_signal": "2026-12-12检索，未找到成规模的 Reddit 讨论。这条没有社区信号，不补写、不编造；现有判断只基于白鲸出海转述的点点数据。", "decision_point": "对 Delulu 的定价：周会员占收入大头且靠自动续费和忘记取消续费撑着，这是定价设计要避开的暗黑模式风险——周卡可以做获客入口，但必须配续费提醒和一键取消，否则换来的是退款和商店投诉。对 Mira 的投放：它靠女性向内容投放把女性占比做到近两成，这套打法（女性视角的关系内容、投女性占多数的内容平台）可以抄。", "metrics": [{"label": "iOS 月收入", "value": "60 万美元以上", "basis": "第三方估计", "note": "点点数据，白鲸出海转述；2026-07约 76 万美元"}, {"label": "周会员（48 元）收入占比", "value": "约 45%", "basis": "第三方估计", "note": "自 2025-01以来收入最大的单品；点点数据"}, {"label": "连续月会员（同为 48 元）收入占比", "value": "约 15%", "basis": "第三方估计", "note": "价格相同、明显更划算，占比却只有周会员的三分之一；点点数据"}, {"label": "女性用户占比", "value": "6.83% → 18.99%", "basis": "第三方估计", "note": "2024-11 → 2026-07；点点数据"}], "updates": [{"occurred_at": "2026-11-23", "discovered_at": "2026-12-12", "title": "白鲸出海 2026-11-23 复盘 Lovekey：月收入站稳 60 万美元以上，女性占比升至 18.99%", "body": "白鲸出海复盘这款 AI 恋爱军师键盘：iOS 月收入稳定在 60 万美元以上（2026-07 约 76 万），收入近半来自 48 元周会员；原文判断其稳定来自持续获取阶段性需求用户、高价周卡快速变现和自动续费延长付费周期。2026-01起面向女性的内容投放明显增加，女性用户占比升至 18.99%。数字均为点点数据估计。评论区对回复质量的吐槽仍在，品类整体是投放驱动。", "verification": "单一媒体", "source_name": "白鲸出海（引点点数据）", "source_url": "https://global.baijingapp.com/article/ai-wingman-lovekey-keyboard-600k-monthly-revenue-women-marketing-rizz"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Lovekey 运营方为苏州浮点科技，周会员占收入约 45%", "body": "补充记录（2026-12-12）。运营主体：App Store 卖家 FD Tech Co., LTD，页面公示的中国主体是苏州浮点科技有限公司（统一社会信用代码 91320594MA7M9WP80E）；安卓版（小米商店，包名 com.fd.lovekeyboard）在架，开发者写作苏州猜猜看科技有限公司；官网 lovekeyboard.com。2024-02-25上线，至今未见公开融资报道，小团队独立运营。品类打法：挂在工具（Utilities）类、13+ 分级，不进社交和娱乐类，避开陪伴品类的审核与分级压力；中国区 iOS 工具类畅销榜第 4-5 名，2026-10全榜畅销约第 63 名（点点数据经白鲸出海），与网文应用同级。漏斗细节（白鲸出海复盘）：核心功能基本全锁付费墙，用户体验 3-5 条免费回复后即进付费页；48 元周会员占收入约 45%，同价月付只占约 15%；评论区高频投诉是 9.9 元低价入口开通后转为每周扣 48 元，被用户直接骂骗局，这是该模式的口碑成本。留存变化：2026 年后下载量下降但 MAU 保持高位、留存改善，收入曲线贴近 MAU 曲线，付费转化稳定，形成「脉冲式新用户 + 快速变现 + 自动续费蓄水」的结构。海外同类 Rizz 创始人近期披露 MRR 40 万美元，归因于分发。品类已被模仿：重庆两泽沐科技的 Luckey 键盘 2024-08上线，名称、功能、人设市场几乎照抄，说明品类被验证的同时品牌混淆风险已出现。Google Play 上的英文版（卖家 CCK）只有约 1900 次安装，其海外基本没铺开，主战场仍是中国 iOS 加国内安卓商店。Sensor Tower 估计其最近一个月下载 10 万-50 万、收入 50 万-100 万美元，与点点口径互相印证量级。", "verification": "单一媒体", "source_name": "App Store 公示信息 / 白鲸出海复盘 / Sensor Tower 估计 / 小米应用商店", "source_url": "https://apps.apple.com/cn/app/lovekey%E9%94%AE%E7%9B%98-%E6%81%8B%E7%88%B1%E8%AF%9D%E6%9C%85%E5%AE%9D%E5%85%B8%E8%81%8F%E5%A4%A9%E5%AF%B9%E8%AF%9D%E7%A5%9E%E5%99%A8/id6478108100"}]}, {"id": 9, "category": "产品动态", "products": "Teasa", "title": "Teasa 2026-10-27 上线聊天记录导入功能，承接 Character.AI 迁移用户", "status": "进行中", "verification": "单一媒体", "date": "2026-10-27", "summary": "Teasa 2026-10-27上线 iPhone 应用，主打把 Character.AI 的聊天记录导入进来，接着原来的剧情继续聊。Character.AI 出售在即，它是第一个把「导入旧聊天」做成主要卖点的产品。", "source_name": "Teasa 官方指南与帮助中心（公司自述）", "source_url": "https://teasa.ai/en/guides/character-ai-alternative", "why_it_matters": "Character.AI 出售听证 2026-12-14 至 2026-12-15在即，成人账号和聊天随资产转移、未成年账号被排除，迁移窗口正在打开。Teasa 是第一个把「导入旧聊天并续写成故事」做成核心卖点的产品，还顺带给创作者分成，这套组合直接对着 Delulu 的定位（故事优先）打。", "existing_user_impact": "对 Character.AI 老用户：未成年账号不随出售转移，成人账号的角色和聊天随资产走；导入工具让重度用户第一次能把关系资产带走，迁移意愿取决于导入后记忆保真度。", "community_signal": "2026-12-12 检索未找到成规模 Reddit 讨论；Teasa 官方帮助中心和第三方对比站（Amavie，2026-12-07 读其导入页）均确认导入功能存在。", "decision_point": "Delulu 上线前把「竞品聊天记录导入」列入获客功能清单：支持 CAI Tools 文件和官方数据导出两种来源，导入后把旧聊天转成可继续的故事而不是只读档案。Character.AI 的官方导出要等 3-4 周、下载链接 7 天过期，导入体验的摩擦点就在这里，谁先把这条路做顺，谁就吃到这波迁移。", "metrics": [], "updates": []}, {"id": 10, "category": "合规与下架", "products": "亚马逊 AI 玩具（BubblePal、Ropet、FoloToy Kumma、Alilo 等）", "title": "亚马逊下架 1000+ 个 AI 玩具链接，改为上架前先审批", "status": "进行中", "verification": "单一媒体", "date": "2026-12-05", "summary": "11 月底到 12 月初，亚马逊在多个国家下架上千个 AI 玩具链接，并开始实行上架前预审批：先通过内容安全测试和儿童隐私合规，才能上架。起因是儿童安全报告和 150 多家儿童权益组织的联名施压。", "source_name": "美鸥资讯转雨果快报（单一媒体转述）", "source_url": "https://www.meiouyuncang.com/article/2026-12-12-warehouse-2f8e6c1b/", "why_it_matters": "这是电商渠道第一次对 AI 陪伴硬件实行「先审后卖」，和应用商店收紧是同一股力量：渠道方开始替产品的内容安全背书，审不过就不给卖。报道还显示「我不是儿童玩具」的自我声明挡不住下架，非儿童向的 Ropet 也被下。", "existing_user_impact": "对已购用户：链接下架不影响已售设备使用，但配套内容和售后入口可能中断；Alilo 换卖家账号 48 小时重上后第二个页面又被移除，说明平台在追踪主体而不是只看链接。", "community_signal": "未查 Reddit（本条为电商渠道事件，社区信号源在跨境卖家圈，报道本身即来自雨果跨境的卖家报道）。", "decision_point": "Mira/Delulu 本身是应用，不直接受影响；但如果公司以后碰陪伴硬件或在亚马逊卖任何 AI 玩具周边，上架前预审批和内容安全测试是硬门槛，立项时要把测试周期算进排期。更近的信号是：平台方对「AI + 儿童可达」的容忍度还在继续下降，应用商店 2027-01-12 的 18+ 申报和这件事是同一个方向。", "metrics": [], "updates": []}, {"id": 11, "category": "数据与榜单", "products": "Wrtn（OOC / Crack / kyarapu）", "title": "Wrtn 旗下 OOC 上线三个月，月收入做到 720 万美元", "status": "持续观察", "verification": "单一媒体", "date": "2026-08-31", "summary": "韩国公司 Wrtn 用同一套系统在三个市场做三个产品，北美的 OOC 上线三个月月收入做到 720 万美元。公司 2026-08完成约 1 亿美元融资。", "source_name": "Sacra 公司档案（引公司披露与韩媒报道）", "source_url": "https://sacra.com/c/wrtn/", "why_it_matters": "11 月商店估计里 OOC 只有 591 万美元月收入，已经是洗牌的最大赢家之一；公司口径的 8 月数字比这还高。它证明故事型付费模型能跨市场复制，而且复制速度是三个月量级。这是 Delulu 出海打法最直接的参照：不是一个全球版打天下，是每个市场一个本地化产品。", "existing_user_impact": null, "community_signal": "本轮未单独查 Reddit；Sacra 的公司档案和韩国媒体报道是主源，数字口径已逐项标注。", "decision_point": "Delulu 的对标系要换：真正的对手不是 zeta 的角色广场，是 Wrtn 这套「免费门户获客 + 付费故事应用变现 + 按市场换皮」的组合。Delulu 定 KPI 时把 OOC 的三个月做到 720 万美元月收入当参照系，同时注意它靠的是已有流量池和创作者生态，不是冷启动单品。", "metrics": [], "updates": []}, {"id": 12, "category": "新品上线", "products": "amakuchi（WESTE & Co.）", "title": "日本 3D 伴侣应用 amakuchi 定于 2026-12-17 上线，按对话次数收费，月费 980 日元起", "status": "未上线", "verification": "官方", "summary": "日本公司 WESTE & Co. 的 3D 伴侣应用 amakuchi 定于 2026-12-17上线，可以自己拼伴侣的长相、声音和性格。收费按对话次数分档：每月 980 日元起，最高档 4980 日元对话不限次。", "source_name": "WESTE & Co. 官方プレスリリース（atpress）", "source_url": "https://www.atpress.ne.jp/news/655760", "why_it_matters": "两个看点。一是形态：日本市场开始走 3D 形象加语音优先，绕开纯文本聊天红海，形象拼装深度对标游戏捏脸。二是计费：它把订阅和按量计费缝在一起，订阅档位直接绑对话次数，等于公开承认推理成本要按次回收。2026-12-17上线后的留存和付费转化值得回看。", "existing_user_impact": null, "community_signal": "日本市场新品，社区信号以日媒プレスリリース和预注册反应为主；Reddit 英文社区未见讨论。", "decision_point": null, "metrics": [], "updates": [{"occurred_at": "2026-12-08", "discovered_at": "2026-12-12", "title": "amakuchi 2026-12-08 开启事前登记：免费可建 1 人，Premium 可建 5 人", "body": "上线前进展：amakuchi 已在官网和 Google Play 开启事前登记，登记奖励 30 金币，上线后发放。官方新闻稿同时补齐了各档可创建的伙伴数量：免费 1 人、Light 2 人、Standard 3 人、Premium 5 人；金币 10 枚 150 日元起，注册送 15 枚、每日登录送 2 枚。2026-12-17上线不变，Android 和浏览器版，日英双语。", "verification": "官方", "source_name": "WESTE & Co. 官方新闻稿（atpress / newscast 转载）", "source_url": "https://www.atpress.ne.jp/news/655760"}]}, {"id": 13, "category": "公司与交易", "products": "全行业（Character.AI、Replika、Kindroid、Nomi、Janitor、PolyBuzz、Chai 等）", "title": "对比站 CrushRated 2026-11-26 核查 9 个陪伴产品隐私条款：出售时用户数据均可转给买家", "status": "持续观察", "verification": "单一媒体", "date": "2026-11-26", "summary": "一家对比站逐条读了 9 个陪伴产品的隐私条款，发现凡是写到公司出售或破产的，都写明用户数据可以转给买家。差别只在删除和导出有多快：Kindroid 删除 24 小时生效，Character.AI 导出要等 3–4 周。", "source_name": "CrushRated 横向对比（逐家读各公司隐私政策，2026-11-26）", "source_url": "https://crushrated.com/blog/character-ai-alternatives-chats-sale-deletion-age-2026/", "why_it_matters": "Character.AI 这次不是个案，是把全行业写在条款里多年的默认规则摆到了台面上。用户和监管接下来会追问的不是某一家，是整个品类：出售时聊天数据要不要用户单独同意。42 州总检察长在 Character.AI 这起案件里提的正是这个要求（未经同意不得转移），一旦成判例口径，所有产品的条款都要改。", "existing_user_impact": null, "community_signal": "Character.AI 出售争议后，社区和对比站开始逐家扒隐私政策；CrushRated 2026-11-26读完 9 家政策做的横向对比是本条主源。", "decision_point": null, "metrics": [], "updates": []}, {"id": 14, "category": "陪伴硬件", "products": "AI 陪伴硬件（Loona、bibo、心忆康康、跃小灵等）", "title": "AI 陪伴硬件销量增长：华强北商户月营业额达 25 万元，老年机器人售价 7999 元加年订阅 799 元", "status": "持续观察", "verification": "单一媒体", "date": "2026-12-04", "summary": "陪伴硬件卖得越来越好：华强北商户月营业额涨到 25 万元以内，中国团队拿下海外硬件众筹前 100 名中的 62 席。老年陪伴是单独一门生意：机器人卖 7999 元，再加每年 799 元订阅，买的是子女、用的是老人。", "source_name": "央视网/国际在线行业报道（2026-12-04）与 Inside China AI 公司档案", "source_url": "https://ge.cri.cn/20261204/ff2eb772-d75d-4abe-82ca-eb9719e17013.html", "why_it_matters": "软件侧在被商店和监管收紧的同时，硬件侧在放量，钱的流向值得注意。老年陪伴的账和娱乐陪伴完全不同：购买者是子女、使用者是老人，付费理由是看护和联系，订阅卖的是安心而不是内容，这解释了它为什么能收 799 元年费而娱乐产品收不到。风险也不同：亚马逊刚对 AI 玩具搞了先审后卖（见亚马逊 AI 玩具这条），硬件的渠道门槛在抬高，众筹和线下渠道的重要性会继续上升。", "existing_user_impact": null, "community_signal": "硬件侧的信号源是渠道和卖家：华强北商户、众筹平台和电商平台数据，比软件侧更接近真实出货。", "decision_point": null, "metrics": [], "updates": []}, {"id": 15, "category": "产品动态", "products": "ChatLab / Persona AI / Sensify AI / Amorhot AI（同一运营者矩阵）", "title": "ChatLab 等 4 款应用同一运营者用 5 个开发者账号铺量，1 款冲进 8 国免费榜", "status": "进行中", "verification": "单一媒体", "date": "2026-12-09", "summary": "同一个运营者用至少 5 个开发者账号，在 Google Play 上架同一套陪伴应用，靠买量把其中一款推上 8 个国家的免费榜。单个应用收入很小，赚的是总量；一个账号被下架，其余照常卖。", "source_name": "Stringers 应用调查（商店实查，数据截至 2026-12-10）", "source_url": "https://stringers.io/en/apps/play_com.chatlab.aichat.character.chatbot.html", "why_it_matters": "头部产品被商店清退之后，空出来的需求没有消失，被这种矩阵打法接走了。它的逻辑和品牌产品完全相反：不养品牌、不养社区，账号和包都是耗材，被下架就换下一个。这批应用的质量和合规都很薄，但它们决定了新用户在商店里先搜到谁。对正规产品的影响是双重的：商店搜索结果被稀释，品类口碑被这批产品的付费墙密度继续拉低。", "existing_user_impact": null, "community_signal": "Stringers 的调查源是商店实查和评论区：2026-12-08 ChatLab 拿到一条美国用户一星评论的同一天，安装量从三天前的 1.59 万跳到 2.1 万，第二天同时登上 8 个西方国家的娱乐免费榜。", "decision_point": null, "metrics": [], "updates": []}, {"id": 16, "category": "合规与下架", "products": "PolyBuzz", "title": "PolyBuzz 2026-10-15 被 App Store 下架、2026-12-05 再被 Google Play 下架，只剩网页版可用", "status": "进行中", "verification": "单一媒体", "summary": "PolyBuzz 10 月被 App Store 下架，2026-12-05又被 Google Play 下架，现在只能用网页版。老用户已装的应用还能聊，但换手机就装不回来；公司和 Google 都没说明下架原因。", "source_name": "CompanionHunt 下架追踪（商店实查）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/", "why_it_matters": "渠道风险不再是某一个商店的问题：两个商店同时关门时，网页端就是唯一的命。PolyBuzz 累计安装 5000 万+、角色库自报 2000 万+，这个体量在商店面前同样没有议价权：下架不需要先通知，回归也不保证。", "existing_user_impact": "PolyBuzz 的现有影响分三层。一是新增断绝：2026-12-05后任何地区都装不了，老用户换手机即流失。二是订阅：Google 的规则是应用下架后商店订阅的后续扣款终止，但社区有用户报告 iOS 下架后仍被扣费，退款要自己去撕。三是内容和付费体验：合规过滤从 2025 年底一路收紧，已确认成年的付费用户聊天也被模糊处理；免费层加了广告插屏，6 月又上线 Opals 货币把好模型和记忆往付费层搬；约 2026-11-19起用户报告出现人脸扫描或 ID 年龄核验弹窗，通过前角色保持「干净」状态。", "community_signal": "PolyBuzz 的社区（r/polybuzz、r/FuckPolyBuzz）集中报过滤误伤（正常对话也触发警告）、自家图片生成器生成的内容被自家过滤标记、年龄核验弹窗和下架后仍扣费；30 美元/月的 Ultimate 被用户称为记忆「幻觉」，约 40 条消息就忘；迁移目的地被点名最多的是 Janitor AI、SpicyChat 和 Rabu。公认留人的只剩一条：它的文风别家替代不了。", "decision_point": "Delulu 上线前把「双端同时下架」当基准情景：网页端必须能承接全部核心体验和支付，商店订阅失效后网页如何接住付费用户要写进方案——现在定网页端优先级，比上线后补便宜一个数量级。", "metrics": [{"label": "PolyBuzz Google Play 累计安装", "value": "5000 万+", "basis": "第三方估计", "note": "商店页安装量档位，11 月追踪站读取"}, {"label": "PolyBuzz 角色库规模", "value": "2000 万+", "basis": "公司口径", "note": "PolyBuzz 自报角色数，单一媒体转述"}], "updates": [{"occurred_at": "2026-10-15", "discovered_at": "2026-12-12", "title": "PolyBuzz iOS 版 2026-10-15 从 App Store 下架，53 个地区均无上架", "body": "PolyBuzz 的 iPhone 应用 2026-10-14还在架，次日消失。2026-11-24复查，苹果在 53 个商店地区均无此应用。这已是第二次：2025-12它也曾消失约 5 天后回归。", "verification": "单一媒体", "source_name": "OliviaNight（商店逐区实查，2026-11-24）", "source_url": "https://www.olivianight.com/polybuzz-alternatives/"}, {"occurred_at": "2026-11-19", "discovered_at": "2026-12-12", "title": "PolyBuzz 用户 2026-11-19 起报告人脸与 ID 年龄核验弹窗，未通过前角色受限", "body": "约 2026-11-19起，多地用户报告 PolyBuzz 弹出人脸扫描或 ID 核验，未通过前角色内容保持受限。此为社区报告，未见官方公告。", "verification": "社区", "source_name": "OliviaNight（汇总社区报告）", "source_url": "https://www.olivianight.com/polybuzz-alternatives/"}, {"occurred_at": "2026-12-05", "discovered_at": "2026-12-12", "title": "PolyBuzz 2026-12-05 被 Google Play 下架，8 个地区页面均返回 Not Found", "body": "追踪站 2026-12-05实查：PolyBuzz 的 Google Play listing 和开发者商店页在美国等 8 个地区返回 Not Found，前一日检查时还在架。继 2026-10-15 iOS 下架后，PolyBuzz 无法从任何官方商店新装；已装安卓应用当日测试仍可聊天，网页端照常。PolyBuzz 和 Google 均未说明原因。", "verification": "单一媒体", "source_name": "CompanionHunt 下架追踪（商店实查）", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}]}, {"id": 17, "category": "合规与下架", "products": "Chai", "title": "Chai 2026-10-22 被 App Store 下架，广告免费模式取消，PRO 年付 159.99 美元无月付", "status": "进行中", "verification": "单一媒体", "summary": "Chai 的 iPhone 应用 2026-10-22被 App Store 下架，网页版还能用。它的广告免费模式也取消了，免费聊天改成每天发额度；付费没有月付，只有年付 159.99 美元和周付 9.99 美元。", "source_name": "ConnctAI（引 Roleplaya 追踪，2026-12-08更新）", "source_url": "https://connctai.com/blog/talkie-alternatives", "why_it_matters": "这波下架潮里，Chai 是退路保留得最完整的一个：商店入口没了，服务本身没停，用户转到网页端就能继续用。和两家商店均已下架、连官网都被地域封锁的同行比，差别就在退路还剩几条。", "existing_user_impact": "Chai 用户转向网页端继续使用，未见账号和服务中断的报告。", "community_signal": "", "decision_point": "", "metrics": [], "updates": [{"occurred_at": "2026-10-22", "discovered_at": "2026-12-12", "title": "Chai iOS 应用 2026-10-22 被 App Store 下架，网页版继续可用", "body": "Chai 的 iOS 应用 2026-10-22下架，网页端继续可用。同期离开的还有 Tipsy。与 PolyBuzz、Zeta 一起，构成今年秋天 iOS 下架潮的第一波。", "verification": "单一媒体", "source_name": "ConnctAI（引 Roleplaya 追踪，2026-12-08更新）", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Chai 取消广告免费模式，PRO 年付 159.99 美元且无月付", "body": "追踪站 2026-12-10复查确认，Chai 的广告免费模式已经没了，免费聊天靠每日发放的 Pieces，额度 10 月和 11 月两度下调，且不是每个国家都发。定价细则：PRO 是 24 小时免费试用后转 159.99 美元/年、年付 159.99 美元、周付 9.99 美元（划线价 24.99）三种，没有月付 PRO。新订阅走 Ruby 和 Diamond 两档，Diamond 价格未公布；老 Premium 和 Ultra 用户 2026 年内保持原价不变。", "verification": "单一媒体", "source_name": "PulseNSFW 与 The Eliza Report 复查", "source_url": "https://www.pulsensfw.com/story/companion-apps-two-store-shelf-december-2026"}]}, {"id": 18, "category": "新品上线", "products": "Hazechat（SeaArt）", "title": "Hazechat 2026-11-12 上线一个月安装 16.4 万，日安装从 1 万回落至 4100", "status": "持续观察", "verification": "第三方估计", "summary": "SeaArt 的新应用 Hazechat 2026-11-12上线，一个月累计安装约 16.4 万。日安装 2026-12-08冲到 1 万后回落到约 4100，买量退潮后还没站稳。", "source_name": "RankingTower（第三方估计）", "source_url": "https://rankingtower.com/app/ai.hazechat.app", "why_it_matters": "SeaArt 是 AI 绘图起家的平台，做角色聊天是拿现成的生成能力和流量往陪伴品类扩。数据讲的故事很清楚：买量把日安装冲到 1 万，只维持了几天就掉回 4 千上下，自然增速已经明显放缓，还没站稳。另一个提醒是收入口径：同一款产品，两家第三方估计差 6 倍，这类数字只能看趋势和量级，不能当真实收入用。", "existing_user_impact": null, "community_signal": null, "decision_point": "回看接下来几周：日安装能不能在 4 千上下稳住、畅销榜排名是否继续下滑。稳得住，说明买量退潮后还有自然盘；继续掉，就是一次性冲量，没有留存底盘。", "metrics": [{"label": "Google Play 累计安装", "value": "约 16.4 万", "basis": "第三方估计", "note": "2026-11-12上线，截至 2026-12-10"}, {"label": "日安装峰值", "value": "1 万/天", "basis": "第三方估计", "note": "2026-12-08见顶，此后回落"}, {"label": "日安装（最新）", "value": "约 4,100/天", "basis": "第三方估计", "note": "见顶后回落到峰值的四成左右"}, {"label": "美国 Google Play 娱乐畅销榜", "value": "第 29 名", "basis": "第三方估计", "note": "AppInsider，2026-12-11"}, {"label": "月收入估计", "value": "11.2 万–64.5 万美元", "basis": "第三方估计", "note": "RankingTower 与 Peekly 两家口径差约 6 倍，只看趋势不看绝对值"}], "updates": [{"occurred_at": "2026-12-12", "discovered_at": "2026-12-12", "title": "Hazechat 上线满月数据：累计安装 16.4 万，日安装回落至 4100，收入估计两家差 6 倍", "body": "SeaArt 旗下角色聊天应用 Hazechat 2026-11-12上线 Google Play。第三方数据：截至 2026-12-10累计安装约 16.4 万；日安装 2026-12-08冲到 1 万见顶，随后回落到约 4,100/天。美国 Google Play 娱乐畅销榜第 29 名（AppInsider，2026-12-11）。月收入估计 RankingTower 约 11.2 万美元、Peekly 约 64.5 万美元，两家差约 6 倍，均为第三方估计。判断：买量冲高，自然增速已明显放缓，还没站稳。", "verification": "第三方估计", "source_name": "RankingTower（第三方估计）", "source_url": "https://rankingtower.com/app/ai.hazechat.app"}]}, {"id": 19, "category": "合规与下架", "products": "Replika", "title": "Replika 2026-11-12 更新：年龄核验不过先锁号，删号后 25 天可恢复", "status": "进行中", "verification": "单一媒体", "summary": "Replika 2026-11-12 的更新说明里加了两条对老用户直接生效的规则：账号要先过年龄核验，没过之前账号锁定；删号后有 25 天恢复窗口。另外有报道指这次更新还换了模型。", "source_name": "The Eliza Report（经 AIrotic 新闻索引转引）", "source_url": "https://airotic.net/news/", "why_it_matters": "年龄核验从「只查新注册」变成「老账号不过就锁」，核验压力直接落到存量用户头上，这是对老用户影响最实的一种合规动作。删号后留 25 天恢复窗口，是给冲动删号和误删留缓冲。报道还说这次更新同时换了模型，规则和模型一起动，老用户的体感变化会叠加。", "existing_user_impact": "没过年龄核验的老账号会被锁定、无法使用，直到核验通过为止。删号不再立刻不可逆，25 天内可以恢复。模型更换的影响范围目前只有报道提及，未见官方说明。", "decision_point": "接下来盯三件：年龄核验的实际通过率和被锁账号的规模、25 天恢复窗口有没有真实启用案例、模型更换后老用户的口碑和留存变化。", "metrics": [], "updates": [{"occurred_at": "2026-11-12", "discovered_at": "2026-12-12", "title": "Replika 2026-11-12 更新：年龄核验不过先锁号，删号后 25 天可恢复", "body": "Replika 在 2026-11-12 的更新说明中新增两条规则：账号须先通过年龄核验，未通过前账号锁定；删除账号后有 25 天恢复窗口。另有报道称这次更新还更换了模型。", "verification": "单一媒体", "source_name": "The Eliza Report（经 AIrotic 新闻索引转引）", "source_url": "https://airotic.net/news/"}]}, {"id": 20, "category": "合规与下架", "products": "Tipsy Chat", "title": "Tipsy Chat 2026-12-07 更新条款，年龄核验三步走，Play 版只有安全内容", "status": "进行中", "verification": "单一媒体", "summary": "品类收入第一的 Tipsy 自 2026-10-21 前后离开 App Store 后一直没回来，公司至今没公开解释。它把合规动作写进了条款和年龄核验页：条款 2026-12-07 刚更新；年龄核验分三步——填生日、读取苹果或谷歌给的年龄信号、法律要求时再走 k-ID（自拍估龄、证件扫描或 AgeKey）。渠道还分版本：Google Play 版只有安全内容，官网的 Limitless 开关只在网页版和官网下载的安卓版上，iPhone 版在下架前就被用户发现少了这个开关。", "source_name": "Roleplaya 2026-12-09 复查", "source_url": "https://roleplaya.com/blog/polybuzz-vs-tipsy-chat/", "why_it_matters": "Tipsy 是这个品类商店收入第一的产品，离开 iOS 快两个月，公司一个字的公开解释都没有，合规动作全写在条款和核验页里，要靠复查才看得见。它的做法是把同一产品按渠道拆成不同版本：商店版只留安全内容，完整功能只放在网页和官网下载渠道。用渠道分版换商店合规，是这轮下架潮里收入头部产品选的活法。", "existing_user_impact": "iOS 老用户装不回、更新不了应用；Google Play 版用户只能用到安全内容；想要 Limitless 开关，只能转去网页版或官网下载的安卓版。iPhone 版用户在下架之前就已经没有这个开关，渠道之间的功能差不是下架后才出现的。", "community_signal": "", "decision_point": "接下来盯三件：Tipsy 什么时候回 App Store、回的话带不带 Limitless；Play 版「只有安全内容」的口径会不会再收紧；三步年龄核验里 k-ID 实际触发的比例和地区。", "metrics": [{"label": "三季度商店收入", "value": "约 2700 万美元", "basis": "第三方估计", "note": "AppMagic 估计，品类第一；只看趋势和排位，不当确数"}, {"label": "旧 App Store 定价", "value": "4.90 / 14.90 美元", "basis": "已下架页面留存", "note": "Get a Taste 4.90 美元、Standard 14.90 美元"}], "updates": [{"occurred_at": "2026-10-21", "discovered_at": "2026-12-12", "title": "Tipsy Chat 2026-10-21 前后离开 App Store，至今未回归，公司未公开解释", "body": "Tipsy 自 2026-10-21 前后起不在 App Store，至今没有回来，公司没有公开说明下架原因。它和 Chai 一起构成今年秋天 iOS 下架潮的第一波，但体量完全不同：Tipsy 三季度商店收入约 2700 万美元（AppMagic 第三方估计），是品类第一。", "verification": "单一媒体", "source_name": "Roleplaya 2026-12-09 复查", "source_url": "https://roleplaya.com/blog/polybuzz-vs-tipsy-chat/"}, {"occurred_at": "2026-12-07", "discovered_at": "2026-12-12", "title": "Tipsy Chat 2026-12-07 更新条款，年龄核验三步走，Play 版只有安全内容", "body": "Roleplaya 2026-12-09 复查记录：Tipsy 条款 2026-12-07 刚更新；年龄核验分三步——先填生日，再读取苹果或谷歌给的年龄信号，法律要求时再走 k-ID（自拍估龄、证件扫描或 AgeKey）。渠道分版本：Google Play 版只有安全内容，Limitless 开关只在网页版和官网下载的安卓版上；iPhone 版在下架前就被用户发现没有这个开关。", "verification": "单一媒体", "source_name": "Roleplaya 2026-12-09 复查", "source_url": "https://roleplaya.com/blog/polybuzz-vs-tipsy-chat/"}]}], "future_nodes": [{"date": "2026-12-14", "title": "Character.AI 出售法院听证 2026-12-14 至 2026-12-15", "detail": "特拉华州威尔明顿，法官决定是否批准出售。42 州总检察长的异议和隐私监察员报告是主要变数；结果直接决定成人用户聊天记录是否随资产转移。", "related": "Character.AI"}, {"date": "2026-12-17", "title": "amakuchi 2026-12-17 正式上线（安卓与浏览器版）", "detail": "日本 WESTE & Co. 的 3D 伴侣应用 amakuchi 正式发布（安卓 + 浏览器，日英双语）。上线后回看下载、评分和付费转化，验证 3D 捏脸加语音优先在日本市场成不成立。", "related": "amakuchi"}, {"date": "2026-12-23", "title": "Disney 2000 万美元技术许可退出截止 2026-12-23", "detail": "Disney 的 2000 万美元技术许可有单独的 walk-away 日期。若出售未获批，这笔许可可能单独生变。", "related": "Character.AI"}, {"date": "2026-12-31", "title": "Character.AI 出售预计 2026-12-31 交割，平台继续运营", "detail": "公司口径：平台出售与 Disney 许可两笔交易预计年底前后交割，平台继续运营，未成年账号不转移。", "related": "Character.AI"}, {"date": "2027-01-26", "title": "英国《在线安全法》陪伴聊天咨询 2027-01-26 截止", "detail": "英国拟把独立陪伴和角色聊天机器人纳入违法内容义务，咨询 2027-01-26 截止。英国是英语付费市场，年龄核验标准大概率跟着变。", "related": "全行业 · 监管"}, {"date": "2027-12-10", "title": "澳大利亚儿童隐私守则 2027-12-10 生效，点名 AI 聊天机器人", "detail": "守则点名 AI 聊天机器人，明确自报年龄不够。Delulu 和 Mira 的年龄核验按最高标准一次做对的参照截止日。", "related": "全行业 · 监管"}], "store_checks": [{"product": "Chai", "platform": "App Store", "region": "美国", "status": "已下架", "checked_at": "2026-12-10", "note": "2026-10-22下架；网页端继续可用，2026-12-10核对确认。", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"product": "Character.AI", "platform": "App Store", "region": "美国", "status": "在架", "checked_at": "2026-12-10", "note": "出售听证期间照常运营，无停服日期公布。", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"product": "Character.AI", "platform": "Google Play", "region": "美国", "status": "在架", "checked_at": "2026-12-09", "note": "安卓评分已跌到 2.3（约 250 万条评分），出售争议正在砸口碑；iOS 为 4.3。", "source_url": "https://www.olivianight.com/best-ai-companion-apps/"}, {"product": "Fantasia", "platform": "Google Play", "region": "全球", "status": "在架", "checked_at": "2026-12-01", "note": "2026-12-01更新至 2.8.3；评分 4.2，累计安装约 497 万（第三方计数）。", "source_url": "http://play.google.com/store/apps/details?id=com.fantasia.ai"}, {"product": "Fantasia", "platform": "App Store", "region": "全球", "status": "已下架", "checked_at": "2026-09-26", "note": "2026-09-26下架，卖家主体为 ELDORIA PTE.LTD.。此后未复查，状态以复查为准。", "source_url": "http://itunes.apple.com/app/id6504424345"}, {"product": "Janitor AI", "platform": "App Store", "region": "美国", "status": "在架", "checked_at": "2026-12-06", "note": "下架潮中少数在架的大角色库；成人内容在应用内默认关闭，是它和被下架者的关键差别。", "source_url": "https://www.afterlife.ai/apps-like-talkie"}, {"product": "Nomi", "platform": "Google Play", "region": "德国 / 法国 / 西班牙 / 意大利 / 荷兰", "status": "地区不可用", "checked_at": "2026-10-22", "note": "两次下架回归后五国仍无 listing。此后未复查，状态可能已变，需优先复查。", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}, {"product": "PolyBuzz", "platform": "App Store", "region": "53 个地区", "status": "已下架", "checked_at": "2026-11-24", "note": "2026-10-15下架；2026-11-24逐区复查仍无，旧链接返回 404。", "source_url": "https://www.olivianight.com/polybuzz-alternatives/"}, {"product": "PolyBuzz", "platform": "Google Play", "region": "美国等 8 个地区", "status": "已下架", "checked_at": "2026-12-05", "note": "2026-12-05实查页面 Not Found，前一日还在架；网页端照常。", "source_url": "https://companionhunt.com/data/ai-companion-app-shutdowns/"}, {"product": "Talkie", "platform": "App Store", "region": "全球", "status": "已下架", "checked_at": "2026-12-10", "note": "11 月下旬苹果全球下架；2026-12-10苹果查询美国区无 listing。", "source_url": "https://connctai.com/blog/talkie-alternatives"}, {"product": "Talkie", "platform": "Google Play", "region": "全球", "status": "在架", "checked_at": "2026-12-06", "note": "2026-12-06查仍在架。官网对英国、澳大利亚访客关闭，不等于商店状态。", "source_url": "https://www.afterlife.ai/apps-like-talkie"}, {"product": "Zeta", "platform": "App Store", "region": "美国等 51 个地区", "status": "在架", "checked_at": "2026-12-10", "note": "2026-12-10回归，改名 zeta - AI Story Chat，美国分级 18+；当晚 53 个地区中 51 个在架。", "source_url": "https://companionhunt.com/news/zeta-app-store/"}, {"product": "Zeta", "platform": "Google Play", "region": "全球", "status": "在架", "checked_at": "2026-11-30", "note": "下架潮期间安卓版全程在架，2026-11-30更新；累计下载 500 万+。", "source_url": "https://companionhunt.com/apps/zeta/"}]};
+</script>
+<script>
+"use strict";
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function fmtDate(d){return d||"";}
+function fmtShort(d){return d||"";}
+var CAT_COLORS={"产品动态":"#4f9cf9","合规与下架":"#e5484d","公司与交易":"#f5a623","数据与榜单":"#3fb97c","新品上线":"#9a7ff2","陪伴硬件":"#2bb3a3"};
+function catColor(c){return CAT_COLORS[c]||"#ff6a2b";}
+function sortedUpdates(c){return (c.updates||[]).slice().sort(function(a,b){return b.occurred_at<a.occurred_at?-1:1;});}
+function clusterDate(c){var u=sortedUpdates(c);return u.length?u[0].occurred_at:(c.date||"");}
+function latestUpdate(c){var u=sortedUpdates(c);return u.length?u[0]:null;}
+function byId(id){for(var i=0;i<DATA.clusters.length;i++)if(DATA.clusters[i].id===id)return DATA.clusters[i];return null;}
+function verClass(v){return v==="官方"?"ver-official":(v==="法院文件"?"ver-court":(v==="社区"?"ver-community":"ver-media"));}
+function verLabel(v){return v||"单一媒体";}
+function discOf(u){return (u&&u.discovered_at)?u.discovered_at:(UPDATED_AT||"").slice(0,10);}
+function dayNum(s){var p=String(s||"").slice(0,10).split("-");if(p.length<3||!p[0])return null;return Date.UTC(+p[0],+p[1]-1,+p[2]);}
+function isNewDisc(disc){var a=dayNum(disc),b=dayNum(UPDATED_AT);if(a==null||b==null)return false;var diff=(b-a)/86400000;return diff>=0&&diff<=7;}
+function newBadge(disc){return isNewDisc(disc)?'<span class="new-badge">新</span>':"";}
+
+/* ticker + meta */
+(function(){
+  var items=DATA.clusters.slice().sort(function(a,b){return clusterDate(b)<clusterDate(a)?-1:1;}).slice(0,6);
+  var html=items.map(function(c){return "<span><b>"+esc(fmtShort(clusterDate(c)))+"</b>　"+esc(c.title)+"</span>";}).join("");
+  document.getElementById("ticker").innerHTML=html+html;
+  var nUpd=DATA.clusters.reduce(function(n,c){return n+(c.updates||[]).length;},0);
+  document.getElementById("metaLine").innerHTML="<span>更新至 <b>"+esc(UPDATED_AT)+"</b></span><span>在跟事件 <b>"+DATA.clusters.length+"</b> 件</span><span>进展 <b>"+nUpd+"</b> 条</span><span>接下来 <b>"+DATA.future_nodes.length+"</b> 个日子要盯</span>";
+  document.getElementById("footUpdated").textContent="更新至 "+UPDATED_AT;
+})();
+
+/* timeline */
+var activeCat="全部";
+function timelineRows(){
+  var rows=[];
+  DATA.clusters.forEach(function(c){
+    if(c.updates&&c.updates.length){
+      sortedUpdates(c).forEach(function(u){rows.push({date:u.occurred_at,cluster:c,update:u});});
+    }else{
+      rows.push({date:c.date||"",cluster:c,update:null});
+    }
+  });
+  rows.sort(function(a,b){return b.date<a.date?-1:(b.date>a.date?1:(b.cluster.id-a.cluster.id));});
+  return rows;
+}
+function renderFilter(){
+  var cats=["全部"];DATA.clusters.forEach(function(c){if(cats.indexOf(c.category)<0)cats.push(c.category);});
+  document.getElementById("catFilter").innerHTML=cats.map(function(c){
+    return '<button data-cat="'+esc(c)+'" aria-pressed="'+(c===activeCat)+'">'+esc(c)+'</button>';
+  }).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("#catFilter button"),function(b){
+    b.addEventListener("click",function(){activeCat=b.getAttribute("data-cat");renderFilter();renderTimeline();});
+  });
+}
+function renderTimeline(){
+  var rows=timelineRows().filter(function(r){return activeCat==="全部"||r.cluster.category===activeCat;});
+  document.getElementById("tlCount").textContent="共 "+rows.length+" 条";
+  document.getElementById("timeline").innerHTML=rows.map(function(r){
+    var c=r.cluster;
+    var title=r.update?r.update.title:c.title;
+    var text=r.update?r.update.body:c.summary;
+    if(text.length>150)text=text.slice(0,150)+"…";
+    var ctx=r.update?("出自："+esc(c.title)):(esc(c.category)+" · "+esc(c.status));
+    return '<div class="row" data-open="'+c.id+'" role="button" tabindex="0" aria-label="'+esc(title)+'">'
+      +'<div class="date"><span class="d">'+esc(r.date)+'</span></div>'
+      +'<div class="body"><h3>'+newBadge(discOf(r.update))+esc(title)+'</h3><p>'+esc(text)+'</p>'
+      +'<div class="ctx"><span class="cdot" style="background:'+catColor(c.category)+'"></span>'+ctx+'</div></div>'
+      +'<button class="share-btn" data-share="'+c.id+'">分享</button></div>';
+  }).join("");
+  bindRows(document.getElementById("timeline"));
+}
+function bindRows(root){
+  Array.prototype.forEach.call(root.querySelectorAll("[data-open]"),function(el){
+    function open(){showDetail(parseInt(el.getAttribute("data-open"),10));}
+    el.addEventListener("click",function(e){if(e.target.closest("[data-share]"))return;open();});
+    el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});
+  });
+  Array.prototype.forEach.call(root.querySelectorAll("[data-share]"),function(b){
+    b.addEventListener("click",function(e){e.stopPropagation();openShare(parseInt(b.getAttribute("data-share"),10));});
+  });
+}
+
+/* latest (by discovered_at) */
+function latestRows(){
+  var rows=[];
+  DATA.clusters.forEach(function(c){
+    if(c.updates&&c.updates.length){
+      c.updates.forEach(function(u){rows.push({disc:discOf(u),occ:u.occurred_at||"",cluster:c,update:u});});
+    }else{
+      rows.push({disc:discOf(null),occ:c.date||"",cluster:c,update:null});
+    }
+  });
+  rows.sort(function(a,b){
+    if(a.disc!==b.disc)return b.disc<a.disc?-1:1;
+    if(a.cluster.id!==b.cluster.id)return b.cluster.id-a.cluster.id;
+    if(a.occ!==b.occ)return b.occ<a.occ?-1:1;
+    return 0;
+  });
+  return rows;
+}
+function renderLatest(){
+  var rows=latestRows();
+  document.getElementById("latestCount").textContent="共 "+rows.length+" 条 · 按收录日期排序";
+  document.getElementById("latestList").innerHTML=rows.map(function(r){
+    var c=r.cluster;
+    var title=r.update?r.update.title:c.title;
+    var text=r.update?r.update.body:(c.summary||"");
+    if(text.length>150)text=text.slice(0,150)+"…";
+    return '<div class="row" data-open="'+c.id+'" role="button" tabindex="0" aria-label="'+esc(title)+'">'
+      +'<div class="date"><span class="disc">收录 '+esc(r.disc)+'</span><span class="occ">发生 '+(r.occ?esc(r.occ):"—")+'</span></div>'
+      +'<div class="body"><h3>'+esc(title)+'</h3><p>'+esc(text)+'</p>'
+      +'<div class="ctx"><span class="cdot" style="background:'+catColor(c.category)+'"></span>所属事件：'+esc(c.title)+' · '+esc(c.products)+'</div></div>'
+      +'<button class="share-btn" data-share="'+c.id+'">分享</button></div>';
+  }).join("");
+  bindRows(document.getElementById("latestList"));
+}
+
+/* detail */
+function showView(name){
+  ["latest","home","detail","schedule","store","archive"].forEach(function(v){
+    document.getElementById("view-"+v).classList.toggle("active",v===name);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("nav.tabs button"),function(b){
+    b.setAttribute("aria-selected",b.getAttribute("data-view")===name?"true":"false");
+  });
+  if(name!=="detail"){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}}
+  window.scrollTo(0,0);
+}
+function sectionHtml(title,body){
+  if(!body)return"";
+  return "<section><h3>"+esc(title)+"</h3><p>"+esc(body)+"</p></section>";
+}
+function showDetail(id){
+  var c=byId(id);if(!c)return;
+  var ups=sortedUpdates(c);
+  var metrics=(c.metrics||[]).map(function(m){
+    return '<div class="metric"><span class="v">'+esc(m.value)+'</span><span class="b">'+esc(m.basis)+'</span><div class="l">'+esc(m.label)+'</div>'+(m.note?'<div class="n">'+esc(m.note)+'</div>':"")+'</div>';
+  }).join("");
+  var updHtml=ups.length?ups.map(function(u){
+    return '<div class="upd"><span class="u-date">'+esc(fmtDate(u.occurred_at))+'</span><span class="u-ver">'+esc(verLabel(u.verification))+" · 收录于 "+esc(fmtDate(u.discovered_at))+'</span>'
+      +'<h4>'+esc(u.title)+'</h4><p>'+esc(u.body)+'</p>'
+      +'<div class="u-src">来源：'+esc(u.source_name)+'　<a class="src-link" href="'+esc(u.source_url)+'" target="_blank" rel="noopener">'+esc(u.source_url)+'</a></div></div>';
+  }).join(""):'<p style="color:var(--ink2)">暂无分条进展，概要即为当前全部信息。</p>';
+  var article=sectionHtml("事情经过",c.summary)
+    +sectionHtml("为什么重要",c.why_it_matters)
+    +sectionHtml("对老用户的影响",c.existing_user_impact)
+    +sectionHtml("社区里的动静",c.community_signal)
+    +sectionHtml("接下来看什么",c.decision_point)
+    +"<section><h3>进展时间线</h3>"+updHtml+"</section>";
+  document.getElementById("view-detail").innerHTML=
+    '<button class="back-btn" id="btnBack">← 回到时间流</button>'
+    +'<div class="detail-grid" style="grid-template-columns:1fr"><div class="detail-head">'
+    +'<div class="tagrow"><span class="tag prod">'+esc(c.products)+'</span><span class="tag">'+esc(c.category)+'</span><span class="tag">'+esc(c.status)+'</span><span class="tag '+verClass(c.verification)+'">核实程度：'+esc(c.verification)+'</span></div>'
+    +'<h2>'+esc(c.title)+'</h2>'
+    +'<p class="lede">'+esc(c.summary)+'</p>'
+    +'<div class="detail-share"><button class="share-btn" data-share="'+c.id+'">分享这条</button></div>'
+    +'</div></div>'
+    +'<div class="detail-grid"><aside class="side">'
+    +'<div class="box"><h4>出处</h4><dl>'
+    +'<dt>主要来源</dt><dd>'+esc(c.source_name)+'</dd>'
+    +'<dt>原文链接</dt><dd><a class="src-link" href="'+esc(c.source_url)+'" target="_blank" rel="noopener">'+esc(c.source_url)+'</a></dd>'
+    +'<dt>最近进展</dt><dd>'+esc(fmtDate(clusterDate(c)))+'</dd>'
+    +'<dt>现在的状态</dt><dd>'+esc(c.status)+'</dd>'
+    +'<dt>直达锚点</dt><dd>#e'+c.id+'</dd>'
+    +'</dl></div>'
+    +(metrics?'<div class="box"><h4>关键数字</h4>'+metrics+'</div>':"")
+    +'</aside><div class="article">'+article+'</div></div>';
+  document.getElementById("btnBack").addEventListener("click",function(){showView("home");});
+  bindRows(document.getElementById("view-detail"));
+  showView("detail");
+  try{history.replaceState(null,"","#e"+id);}catch(e){}
+}
+
+/* schedule */
+(function(){
+  var nodes=DATA.future_nodes.slice().sort(function(a,b){return a.date<b.date?-1:1;});
+  document.getElementById("scheduleCards").innerHTML=nodes.map(function(n){
+    return '<div class="card"><div class="when">'+esc(fmtDate(n.date))+'</div><h3>'+esc(n.title)+'</h3><p>'+esc(n.detail)+'</p><div class="rel">相关：'+esc(n.related)+'</div></div>';
+  }).join("");
+})();
+
+/* store */
+(function(){
+  var rows=DATA.store_checks.slice().sort(function(a,b){return a.product<b.product?-1:(a.product>b.product?1:(b.checked_at<a.checked_at?-1:1));});
+  var body=rows.map(function(s){
+    var cls=s.status==="在架"?"on":(s.status==="已下架"?"off":"part");
+    return '<tr><td class="p">'+esc(s.product)+'</td><td>'+esc(s.platform)+'</td><td>'+esc(s.region)+'</td>'
+      +'<td><span class="st '+cls+'">'+esc(s.status)+'</span></td>'
+      +'<td>'+esc(fmtDate(s.checked_at))+'</td><td>'+esc(s.note)+' <a href="'+esc(s.source_url)+'" target="_blank" rel="noopener">来源</a></td></tr>';
+  }).join("");
+  document.getElementById("storeTable").innerHTML='<table class="store"><thead><tr><th>产品</th><th>商店</th><th>地区</th><th>状态</th><th>核查日期</th><th>备注</th></tr></thead><tbody>'+body+'</tbody></table>';
+})();
+
+/* archive */
+(function(){
+  var cs=DATA.clusters.slice().sort(function(a,b){return clusterDate(b)<clusterDate(a)?-1:1;});
+  document.getElementById("archCount").textContent="共 "+cs.length+" 件";
+  document.getElementById("archiveList").innerHTML=cs.map(function(c){
+    return '<div class="arch-item" data-open="'+c.id+'" role="button" tabindex="0"><div class="body"><h3>'+esc(c.title)+'</h3>'
+      +'<p><span class="cdot" style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:'+catColor(c.category)+'"></span>'
+      +esc(c.category)+" · "+esc(c.status)+" · 最近进展 "+esc(fmtDate(clusterDate(c)))+" · "+(c.updates||[]).length+' 条进展</p></div>'
+      +'<button class="share-btn" data-share="'+c.id+'">分享</button></div>';
+  }).join("");
+  bindRows(document.getElementById("archiveList"));
+})();
+
+/* tabs */
+Array.prototype.forEach.call(document.querySelectorAll("nav.tabs button"),function(b){
+  b.addEventListener("click",function(){showView(b.getAttribute("data-view"));});
+});
+
+/* ---------- share card ---------- */
+var shareState={blob:null,url:null,name:"aixk-share.png",canvas:null,cluster:null,text:"",sblob:null,sname:"aixk-share.png",stype:"image/png",prepDone:false,pngDone:false,pngReady:false,shareOk:false};
+var SHARE_SLUGS={2:"kindroid-free-limit",3:"nomi-play-delist",4:"zeta-appstore-return",5:"characterai-chapter11",6:"talkie-ios-delist",7:"global-top30-revenue",8:"lovekey-keyboard",9:"teasa-import",10:"amazon-ai-toys",11:"wrtn-ooc",12:"amakuchi-launch",13:"privacy-terms-9apps",14:"companion-hardware",15:"chatlab-matrix",16:"polybuzz-delist",17:"chai-delist",18:"hazechat",19:"replika-age-verify",20:"tipsy-terms"};
+function shareSlug(c){
+if(c&&SHARE_SLUGS[c.id])return SHARE_SLUGS[c.id];
+var raw=((c&&c.products)||"event").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+return raw||("event-"+(c?c.id:"share"));
+}
+function shareFileName(c){return "aixk-"+shareSlug(c)+".png";}
+function detailUrl(c){return SITE_URL+"#e"+c.id;}
+function truncText(s,max){
+s=String(s==null?"":s);
+return s.length>max?s.slice(0,max)+"…":s;
+}
+function wrapText(ctx,text,maxWidth){
+var lines=[],line="";
+for(var i=0;i<text.length;i++){
+var ch=text[i];
+if(ch==="\n"){lines.push(line);line="";continue;}
+var t=line+ch;
+if(ctx.measureText(t).width>maxWidth&&line){lines.push(line);line=ch;}else{line=t;}
+}
+if(line)lines.push(line);
+return lines.length?lines:[""];
+}
+function buildShareImage(c,scale){
+scale=scale||2;
+var W=1080,M=56,CW=W-2*M;
+var durl=detailUrl(c);
+var summary=truncText(c.summary,280);
+var lu=latestUpdate(c);
+var updBody=lu?truncText(lu.body,380):"";
+/* 1) 先离屏排版量高度：用不显示的画布按卡片宽度自动折行，算出整卡高度 */
+var meas=document.createElement("canvas").getContext("2d");
+var titleF='700 50px "PingFang SC","Microsoft YaHei",sans-serif';
+var sumF='30px "PingFang SC","Microsoft YaHei",sans-serif';
+var bodyF='29px "PingFang SC","Microsoft YaHei",sans-serif';
+meas.font=titleF;var titleLines=wrapText(meas,c.title,CW);
+meas.font=sumF;var sumLines=wrapText(meas,summary,CW-26);
+var updLines=[];
+if(lu){meas.font=bodyF;updLines=wrapText(meas,updBody,CW);}
+meas.font='20px "PingFang SC","Microsoft YaHei",sans-serif';
+var urlLines=wrapText(meas,durl,CW-230);
+var footerH=196+urlLines.length*28;
+var H=528+titleLines.length*66+sumLines.length*42+(lu?(190+updLines.length*40):0)+footerH-196;
+H=Math.ceil(H);
+/* 2) 正式画图：画布按 scale 倍分辨率，绘制坐标仍用逻辑尺寸 */
+var cv=document.createElement("canvas");
+cv.width=Math.round(W*scale);cv.height=Math.round(H*scale);
+var x=cv.getContext("2d");
+x.scale(scale,scale);
+x.fillStyle="#f7f3ec";x.fillRect(0,0,W,H);
+x.fillStyle="#b3352b";x.fillRect(0,0,W,14);
+var y=44;
+x.fillStyle="#b3352b";x.fillRect(M,y+4,16,26);
+x.fillStyle="#17150f";x.font='700 30px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText(SITE_NAME,M+28,y+30);
+x.fillStyle="#8a8578";x.font='24px "PingFang SC","Microsoft YaHei",sans-serif';
+var cut="截至 "+UPDATED_AT;x.fillText(cut,W-M-x.measureText(cut).width,y+30);
+y+=62;
+var tagText=c.products;
+x.font='700 25px "PingFang SC","Microsoft YaHei",sans-serif';
+var tw=x.measureText(tagText).width+36;
+x.fillStyle="#b3352b";x.fillRect(M,y,tw,44);
+x.fillStyle="#ffffff";x.fillText(tagText,M+18,y+32);
+x.fillStyle="#6d685c";x.font='25px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText(c.category+" · "+c.status+" · "+verLabel(c.verification),M+tw+22,y+32);
+y+=70;
+x.fillStyle="#141310";x.font=titleF;
+titleLines.forEach(function(l){x.fillText(l,M,y+50);y+=66;});
+y+=10;
+x.fillStyle="#b3352b";x.fillRect(M,y,5,sumLines.length*42+6);
+x.fillStyle="#3d3a33";x.font=sumF;
+sumLines.forEach(function(l){x.fillText(l,M+26,y+34);y+=42;});
+if(lu){
+y+=22;
+x.fillStyle="#6d685c";x.font='700 23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText("最新进展",M,y+20);
+x.strokeStyle="#c9c2b2";x.lineWidth=1;x.beginPath();x.moveTo(M,y+34);x.lineTo(W-M,y+34);x.stroke();
+y+=48;
+x.fillStyle="#b3352b";x.font='700 27px "PingFang SC","Microsoft YaHei",sans-serif';
+var dateTxt="▪ "+fmtDate(lu.occurred_at);
+x.fillText(dateTxt,M,y+28);
+var vw=verLabel(lu.verification);x.fillStyle="#a07d2c";x.font='23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText(vw,M+x.measureText(dateTxt).width+44,y+28);
+y+=44;
+x.fillStyle="#2c2a25";x.font=bodyF;
+updLines.forEach(function(l){x.fillText(l,M,y+28);y+=40;});
+y+=8;
+x.fillStyle="#8a8578";x.font='23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText(truncText("来源："+(lu.source_name||c.source_name),52),M,y+24);y+=34;
+}else{
+y+=14;
+x.fillStyle="#8a8578";x.font='23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText(truncText("来源："+c.source_name,52),M,y+24);y+=34;
+}
+y+=18;
+x.strokeStyle="#17150f";x.lineWidth=2;x.beginPath();x.moveTo(M,y);x.lineTo(W-M,y);x.stroke();
+y+=28;
+var footY=y;
+x.fillStyle="#b3352b";x.fillRect(M,y+6,18,34);
+x.fillStyle="#17150f";x.font='700 40px "Songti SC","STSong",serif';
+x.fillText(SITE_NAME,M+32,y+40);
+x.fillStyle="#55524a";x.font='25px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText("只写事实和来源，数字标明口径",M,y+78);
+x.fillStyle="#8a8578";x.font='23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText("完整时间线和细节见站内这条的详情页",M,y+110);
+x.fillStyle="#17150f";x.font='700 23px "PingFang SC","Microsoft YaHei",sans-serif';
+x.fillText("扫码或打开下面网址回站看：",M,y+146);
+x.fillStyle="#3d3a33";x.font='20px "PingFang SC","Microsoft YaHei",sans-serif';
+var uy=y+172;
+urlLines.forEach(function(l){x.fillText(l,M,uy);uy+=28;});
+try{
+var QR_SIZE=176,qrX=W-M-QR_SIZE,qrY=footY;
+x.fillStyle="#ffffff";x.fillRect(qrX-10,qrY-4,QR_SIZE+20,QR_SIZE+20);
+x.strokeStyle="#17150f";x.lineWidth=2;x.strokeRect(qrX-10,qrY-4,QR_SIZE+20,QR_SIZE+20);
+var qr=qrcode(0,"M");qr.addData(durl);qr.make();
+var n=qr.getModuleCount();var cell=QR_SIZE/n;
+x.fillStyle="#000000";
+for(var r=0;r<n;r++){for(var cc=0;cc<n;cc++){if(qr.isDark(r,cc)){x.fillRect(qrX+cc*cell,qrY+r*cell,Math.ceil(cell),Math.ceil(cell));}}}
+x.fillStyle="#55524a";x.font='22px "PingFang SC","Microsoft YaHei",sans-serif';
+var ql="扫码看这条";x.fillText(ql,qrX+(QR_SIZE-x.measureText(ql).width)/2,qrY+QR_SIZE+44);
+}catch(e){}
+return cv;
+}
+function buildShareText(c){
+var lu=latestUpdate(c);
+var parts=[];
+parts.push(""+c.title);
+if(c.summary)parts.push(c.summary);
+if(lu)parts.push("最新进展（"+fmtDate(lu.occurred_at)+"）："+lu.body);
+var src=lu?(lu.source_name||c.source_name):c.source_name;
+if(src)parts.push("来源："+src);
+parts.push("详情："+detailUrl(c));
+return parts.join("\n");
+}
+var SHARE_MAX_PNG=4500*1024;
+function canvasToPngBlob(cv,done){
+try{
+if(cv.toBlob){cv.toBlob(function(b){done(b);},"image/png");}
+else{
+var durl=cv.toDataURL("image/png");
+var bin=atob(durl.split(",")[1]),arr=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);
+done(new Blob([arr],{type:"image/png"}));
+}
+}catch(e){done(null);}
+}
+function supportsFileShare(blob,name,type){
+try{
+if(!navigator.share||!navigator.canShare||!blob)return false;
+var f=new File([blob],name||"aixk-share.png",{type:type||"image/png"});
+return!!navigator.canShare({files:[f]});
+}catch(e){return false;}
+}
+/* 探针：记录 canShare({files}) 对 JPEG 与 PNG 的真实返回值（接口缺失记 null），供构建核查读取 window.__shareProbe */
+var shareProbe={shareApi:!!navigator.share,canShareApi:!!navigator.canShare,jpeg:null,png:null};
+window.__shareProbe=shareProbe;
+function probeFileShare(blob,name,type){
+if(!blob||!navigator.canShare)return null;
+try{
+var f=new File([blob],name||"probe.bin",{type:type||blob.type||""});
+return !!navigator.canShare({files:[f]});
+}catch(e){return false;}
+}
+function logShareProbe(){
+try{console.info("[share-probe] "+JSON.stringify(shareProbe));}catch(e){}
+}
+function runShareProbe(){
+try{
+var pc=document.createElement("canvas");pc.width=2;pc.height=2;
+canvasToJpegBlob(pc,0.85,function(jb){if(jb){shareProbe.jpeg=probeFileShare(jb,"probe.jpg","image/jpeg");logShareProbe();}});
+canvasToPngBlob(pc,function(pb){if(pb){shareProbe.png=probeFileShare(pb,"probe.png","image/png");logShareProbe();}});
+}catch(e){}
+}
+var SHARE_PNG_LIMIT=400*1024;
+var SHARE_JPEG_TARGET=300*1024;
+function dataUrlToBlob(durl){
+var parts=durl.split(","),mime=(parts[0].match(/:(.*?);/)||[])[1]||"image/png";
+var bin=atob(parts[1]),arr=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);
+return new Blob([arr],{type:mime});
+}
+function canvasToJpegBlob(cv,quality,done){
+var finished=false;
+function finish(b){
+if(finished)return;finished=true;
+if(b){done(b);return;}
+/* Safari 上 toBlob 可能存在但回调给 null：改走 toDataURL 兜底，不要直接放弃 */
+try{done(dataUrlToBlob(cv.toDataURL("image/jpeg",quality)));}
+catch(e){done(null);}
+}
+try{
+if(cv.toBlob){cv.toBlob(function(b){finish(b);},"image/jpeg",quality);}
+else{finish(null);}
+}catch(e){finish(null);}
+}
+/* 「分享」按钮递出的文件按参考站做法单独生成（与弹窗里长按保存的 2 倍 PNG 原图分开）：把 2 倍画布 drawImage 缩到宽 1080 的新画布（白底、高质量平滑），单次导出 JPEG 质量 0.85，文件名 aixk-<事件>.jpg。实测量级约 237KB。 */
+function prepareShareFile(pngBlob,cv,c,done){
+if(!cv){done(null);return;}
+try{
+var TW=1080;
+var TH=Math.max(1,Math.round(cv.height*TW/cv.width));
+var nc=document.createElement("canvas");
+nc.width=TW;nc.height=TH;
+var nx=nc.getContext("2d");
+nx.fillStyle="#ffffff";nx.fillRect(0,0,TW,TH);
+nx.imageSmoothingEnabled=true;
+try{nx.imageSmoothingQuality="high";}catch(e){}
+nx.drawImage(cv,0,0,TW,TH);
+canvasToJpegBlob(nc,0.85,function(jb){
+if(!jb){done(null);return;}
+/* 文件名和 type 跟实际字节走：Safari 的 toBlob 可能不按要求出 JPEG 而回 PNG，硬标 .jpg 会让 canShare 判不过 */
+var isPng=jb.type==="image/png";
+done({blob:jb,name:"aixk-"+shareSlug(c)+(isPng?".png":".jpg"),type:isPng?"image/png":"image/jpeg"});
+});
+}catch(e){done(null);}
+}
+var IS_MOBILE=/iPhone|iPad|iPod|Android|MicroMessenger|Mobile/i.test(navigator.userAgent);
+/* 「分享」按钮打开弹窗即常驻可见：未就绪时禁用显示「生成中…」，就绪后可点；失败不隐藏按钮，原因写进 #shareStatus 并亮出下载兜底 */
+function syncDownloadBtn(){
+var dlBtn=document.getElementById("btnDownload");
+if(!shareState.pngReady){dlBtn.hidden=true;return;}
+/* 分享可用时移动端按参考站隐藏下载；分享不可用时下载必须可见，任何情况至少留一个图片出口 */
+dlBtn.hidden=!!(IS_MOBILE&&shareState.shareOk);
+}
+function refreshShareBtn(){
+var shareBtn=document.getElementById("btnDoShare");
+if(shareState.shareOk)return true;
+if(shareState.sblob&&supportsFileShare(shareState.sblob,shareState.sname,shareState.stype)){shareState.shareOk=true;}
+/* 小图 canShare 没过时再用弹窗里的 PNG 原图试一次，任一过就算就绪，点击时用过检的那份 */
+else if(shareState.blob&&shareState.blob!==shareState.sblob&&supportsFileShare(shareState.blob,shareState.name,"image/png")){
+shareState.sblob=shareState.blob;shareState.sname=shareState.name;shareState.stype="image/png";
+shareState.shareOk=true;
+}
+if(shareState.shareOk){
+shareBtn.disabled=false;shareBtn.textContent="分享";
+if(shareState.pngReady)document.getElementById("shareStatus").textContent="";
+syncDownloadBtn();
+return true;
+}
+return false;
+}
+function maybeFailShare(){
+if(shareState.shareOk||!shareState.prepDone||!shareState.pngDone)return;
+var shareBtn=document.getElementById("btnDoShare");
+var status=document.getElementById("shareStatus");
+shareBtn.disabled=true;shareBtn.textContent="分享";
+if(!navigator.share||!navigator.canShare){
+status.textContent=shareState.pngReady?"这个浏览器不支持直接分享图片：已显示「下载图片」，也可以长按图片保存到相册再发。":"这个浏览器不支持直接分享图片，图片也没能生成出来，换个浏览器再试。";
+}else if(!shareState.sblob&&!shareState.blob){
+status.textContent="分享图片生成失败：可以先用下面的「复制文字版」，或换个浏览器再试。";
+}else if(!shareState.pngReady){
+status.textContent="这个浏览器不支持直接分享，图片也没能生成出来，换个浏览器再试。";
+}else{
+status.textContent="这个浏览器不支持直接分享，已为你显示下载按钮，长按图片也能保存到相册再发。";
+}
+syncDownloadBtn();
+}
+function openShare(id){
+var c=byId(id);if(!c)return;
+var modal=document.getElementById("shareModal");
+var img=document.getElementById("shareImg");
+var status=document.getElementById("shareStatus");
+var shareBtn=document.getElementById("btnDoShare");
+var dlBtn=document.getElementById("btnDownload");
+var fb=document.getElementById("shareTextFallback");
+shareBtn.hidden=false;shareBtn.disabled=true;shareBtn.textContent="生成中…";shareBtn.onclick=null;
+dlBtn.hidden=true;dlBtn.removeAttribute("href");
+fb.hidden=true;fb.value="";
+img.removeAttribute("src");
+status.textContent="正在生成图片…";
+modal.classList.add("open");
+modal.scrollTop=0;
+document.body.style.overflow="hidden";
+shareState.cluster=c;
+shareState.sblob=null;shareState.sname="";shareState.stype="image/png";
+shareState.blob=null;
+shareState.prepDone=false;shareState.pngDone=false;shareState.pngReady=false;shareState.shareOk=false;
+shareState.name=shareFileName(c);
+shareState.text=buildShareText(c);
+setTimeout(function(){
+var attempt=function(scale){
+var cv;
+try{cv=buildShareImage(c,scale);}
+catch(e){
+if(scale>1){attempt(1);return;}
+shareState.prepDone=true;shareState.pngDone=true;
+status.textContent="图片生成失败，换个浏览器再试。";
+maybeFailShare();
+return;
+}
+shareState.canvas=cv;
+/* 分享文件照参考站做法直接从画布生成（缩到宽 1080 出 JPEG），不挂在大图 PNG 的 toBlob 回调后面——Safari 上多一跳异步链断了按钮就不出现 */
+prepareShareFile(null,cv,c,function(sf){
+shareState.prepDone=true;
+if(sf){
+shareState.sblob=sf.blob;shareState.sname=sf.name;shareState.stype=sf.type;
+if(sf.type==="image/jpeg")shareProbe.jpeg=probeFileShare(sf.blob,sf.name,sf.type);
+else shareProbe.png=probeFileShare(sf.blob,sf.name,sf.type);
+logShareProbe();
+}
+refreshShareBtn();
+maybeFailShare();
+});
+canvasToPngBlob(cv,function(blob){
+if(!blob||(blob.size>SHARE_MAX_PNG&&scale>1)){
+if(scale>1){attempt(1);return;}
+if(!blob){shareState.pngDone=true;status.textContent="图片生成失败，换个浏览器再试。";maybeFailShare();return;}
+}
+shareState.blob=blob;
+shareState.pngDone=true;shareState.pngReady=true;
+shareProbe.png=probeFileShare(blob,shareState.name,"image/png");logShareProbe();
+if(shareState.url)URL.revokeObjectURL(shareState.url);
+shareState.url=URL.createObjectURL(blob);
+img.src=shareState.url;
+dlBtn.href=shareState.url;
+dlBtn.setAttribute("download",shareState.name);
+status.textContent="";
+refreshShareBtn();
+syncDownloadBtn();
+maybeFailShare();
+});
+};
+attempt(2);
+},30);
+}
+function closeShare(){
+document.getElementById("shareModal").classList.remove("open");
+document.body.style.overflow="";
+}
+document.getElementById("btnCloseShare").addEventListener("click",closeShare);
+document.getElementById("shareModal").addEventListener("click",function(e){if(e.target===this)closeShare();});
+document.getElementById("btnCopyText").addEventListener("click",function(){
+var status=document.getElementById("shareStatus");
+var fb=document.getElementById("shareTextFallback");
+var text=shareState.text||"";
+if(!text){status.textContent="文字还没生成好，稍等一下。";return;}
+function ok(){fb.hidden=true;status.textContent="文字版已复制，去粘贴发送。";}
+function fail(){
+fb.value=text;fb.hidden=false;
+try{fb.focus();fb.select();}catch(e){}
+status.textContent="自动复制失败，长按下面文字手动复制。";
+}
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(text).then(ok).catch(function(){legacy();});
+}else{legacy();}
+function legacy(){
+try{
+fb.value=text;fb.hidden=false;fb.focus();fb.select();
+var done=document.execCommand&&document.execCommand("copy");
+if(done){ok();}else{fail();}
+}catch(e){fail();}
+}
+});
+document.getElementById("btnDoShare").addEventListener("click",function(){
+var status=document.getElementById("shareStatus");
+if(!shareState.sblob){status.textContent="图片还没生成好，稍等一下。";return;}
+try{
+var f=new File([shareState.sblob],shareState.sname,{type:shareState.stype});
+if(navigator.canShare&&navigator.canShare({files:[f]})){
+navigator.share({files:[f]}).catch(function(err){
+if(err&&err.name==="AbortError")return;
+status.textContent="系统分享没成功，长按图片保存到相册再发。";
+});
+return;
+}
+}catch(e){}
+status.textContent="这个浏览器不支持系统分享，长按图片保存到相册再发。";
+});
+
+runShareProbe();
+renderFilter();
+renderTimeline();
+renderLatest();
+function openFromHash(){
+  var m=/^#e(\d+)$/.exec(location.hash||"");
+  if(!m)return;
+  var c=byId(parseInt(m[1],10));
+  if(c)showDetail(c.id);
+}
+openFromHash();
+window.addEventListener("hashchange",openFromHash);
+</script>
+</body>
+</html>
