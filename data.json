@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-12T20:58+08:00",
-    "lastChecked": "2026-12-12T20:58+08:00",
+    "lastUpdated": "2026-12-13T13:04+08:00",
+    "lastChecked": "2026-12-13T13:04+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-12T20:58+08:00",
+    "checkedAt": "2026-12-13T13:04+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-13T13:04+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-12T20:58+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
@@ -557,6 +561,18 @@
             {
               "label": "Regulatory Oversight",
               "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmVheTNqZlEyMVYwcFZ6eTlNQnlnNDdDNmZkdWJKZWcxM3dWRk9GT3VBLWlGZng1dGNWcTVobm1NRG94M3FrdmR4Ukk4MkxjR0VTejZ5UkdSdFY1OWZTM1gxTzdJdmN6NEdYaDJFclV0YWRJNXFZMlFSa2VuY1VmVFlnejgzMlFkX1AtSUhXODlMWXp3eVptenBYRmdLVDhVb3E2NDR1R2x2aXdWWTAxUEZacjc2NnUwNVJ1Unp6RHBKOC1SNVRFWVZ5SnpxZ2d1ZkE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-13T13:04+08:00",
+          "atNote": "Sat, 12 Dec 2026 19:59:40 GMT",
+          "text": "Character.AI Watchdog: 100M+ Accounts May Belong to Minors - AI Weekly（AI Weekly）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI Weekly",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3VhRUVFYUdpemNqa3RTcXB0ZzJySndKTF8tdWtrTmhzam5leVJzdTlMTzRhY3ppcURndjZ2YXlCU0l1ZjlrTW5ieTVGdmVCZlRmZU9OSFlKNlpiR1dqYnFOLWxmWjczcGRWMG1ocmFYaERxWWxYZHowYXJZREc1VVdiOWdrYkQtQUE?oc=5"
             }
           ]
         }
@@ -953,6 +969,18 @@
             {
               "label": "지디넷코리아",
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHZ3VvQ24xTHFsRmNJQ0Myd3JnRXBDeGNETVdYX2lfQi1IQ1ZtQ2UyXzZpa1ZjNF9FY3RjeUotczRzY2RhZFdYdWVNbDh3Z3BWUHdhaFFR?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-13T13:04+08:00",
+          "atNote": "Sat, 12 Dec 2026 17:52:57 GMT",
+          "text": "'Dating' an AI Companion? Here Are 4 Precautions - Psychology Today（Psychology Today）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Psychology Today",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3YwaURsZ003ZC1UbHRJUGVGdVdGZ0NrUzQycGZMQlR6ZTk2U0pvb29raWJzQlRRMkxxb1c1Y21xVi01VGIydklfOXRJLXRFbWJzN2t1bVpKUmw2MFFJVUlzN1d0MHpKQ1Z6RU5MU1VFOW9vcnVtRGV3cXJIbDNGTWhHaUlWZ3BOYkJHQ1c5bHFFdDRtaEpDOVRlU1ViYXY5cUZkWjN4VUtnRWFpN2JjOV9oWQ?oc=5"
             }
           ]
         }
@@ -1391,6 +1419,30 @@
             {
               "label": "TradingView",
               "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdFhuZkMtd29QSXNXT3hRbDdOekUxNm85U3lsRjAwaEJhZmhtYTdJSkFjWFpzeEhjcnZzTkdrUWJvUE16SHVMTWsxSnhXTk1Ta1N6al9uTlRvVVlJLVQ4eHoxTFBueXZRNjRQZGpZVXctVE5UOFJvZ0JIQnREdm5aT2YxVm1hLURzWklBbi1ZTlJoR25zanZNQWxSb0U5b2FLYkxIdUQzSndlM0M0YzVBX25BaXhWVHRWS215ZVJ6Rk9NQWdBcWdEc1V1TkxkVEpaTkhkUFRSTlZVUWZaZkJlN05rOA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-13T13:04+08:00",
+          "atNote": "Sat, 12 Dec 2026 16:46:53 GMT",
+          "text": "Ask first, sell later: Character.ai ombudsman wants opt-in for chats - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDExR25NQmdtZlYxVlZFNVd1TUE4aDdSYnBvVmgtUDZrTkJUUTZhazFDSnN5TEx5Q0tPQzVJZVlDYkV0VVI4VmxWWEl1VWQxRVFkaFc0SGlrblhoUU5UY01mbTk5NU82Y1NrN3hWUU8tWms3UHprSGJhcFRsMEkydTRxczlXbUowQ0F1WA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-13T13:04+08:00",
+          "atNote": "Sat, 12 Dec 2026 19:36:46 GMT",
+          "text": "Character.AI data sale: opt-in safeguards sought - CASRAI（CASRAI）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "CASRAI",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQm9uT3FsaDlkendpcUtpcEZXbURONDM2c2JyLTVTUmU3WUVlTklvQ3A0VmIwU2dYT3F5NjJmUnJielp4elpKTmFRaS0wRzlMQjdKcy1yWXhIR3FRY2tSdVZVLVA5ajZZVTFZblhpQ1NVLVR6Q2RfUnd4clc3TElLYlNZWThMVXQ5a3VJekJFQQ?oc=5"
             }
           ]
         }
