@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-13T13:04+08:00",
-    "lastChecked": "2026-12-13T13:04+08:00",
+    "lastUpdated": "2026-12-14T03:51+08:00",
+    "lastChecked": "2026-12-14T03:51+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-13T13:04+08:00",
+    "checkedAt": "2026-12-14T03:51+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-14T03:51+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-13T13:04+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
@@ -573,6 +577,18 @@
             {
               "label": "AI Weekly",
               "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3VhRUVFYUdpemNqa3RTcXB0ZzJySndKTF8tdWtrTmhzam5leVJzdTlMTzRhY3ppcURndjZ2YXlCU0l1ZjlrTW5ieTVGdmVCZlRmZU9OSFlKNlpiR1dqYnFOLWxmWjczcGRWMG1ocmFYaERxWWxYZHowYXJZREc1VVdiOWdrYkQtQUE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T03:51+08:00",
+          "atNote": "Fri, 11 Dec 2026 23:47:00 GMT",
+          "text": "Ombudsman Says Character.AI Sale Needs Users' Opt-In - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1SzZFZW1ZdEpRYmh5d0l2MEhYVlVvYTE5b2d3bGNNRzYxY2hoRG01TnBWTFpxdld6MHpHb182X2F5Rk9tQUVOZW9WLUhZLWdYSjk3eUpmTXU5eURIaEppN3I0N2lhanBMaUlxblZkcTRXUdIBckFVX3lxTFA1SzZFZW1ZdEpRYmh5d0l2MEhYVlVvYTE5b2d3bGNNRzYxY2hoRG01TnBWTFpxdld6MHpHb182X2F5Rk9tQUVOZW9WLUhZLWdYSjk3eUpmTXU5eURIaEppN3I0N2lhanBMaUlxblZkcTRXUQ?oc=5"
             }
           ]
         }
@@ -1443,6 +1459,18 @@
             {
               "label": "CASRAI",
               "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQm9uT3FsaDlkendpcUtpcEZXbURONDM2c2JyLTVTUmU3WUVlTklvQ3A0VmIwU2dYT3F5NjJmUnJielp4elpKTmFRaS0wRzlMQjdKcy1yWXhIR3FRY2tSdVZVLVA5ajZZVTFZblhpQ1NVLVR6Q2RfUnd4clc3TElLYlNZWThMVXQ5a3VJekJFQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T03:51+08:00",
+          "atNote": "Sun, 13 Dec 2026 12:57:21 GMT",
+          "text": "Character.AI’s $32 Million Sale Could Transfer Millions of Users’ Private Conversations - 매일경제（매일경제）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6WmdIX0kyd2J6TmNKOUpjaC1lQ2U5RFZaVkhvd1RXZ0dIRDNpN0o5MTBlT0dkcmVkRXZjYUdRa05XVXpNNFpKd0hSbw?oc=5"
             }
           ]
         }
