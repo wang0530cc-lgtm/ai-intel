@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-14T03:51+08:00",
-    "lastChecked": "2026-12-14T03:51+08:00",
+    "lastUpdated": "2026-12-14T19:34+08:00",
+    "lastChecked": "2026-12-14T19:34+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-14T03:51+08:00",
+    "checkedAt": "2026-12-14T19:34+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-14T19:34+08:00",
+      "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-14T03:51+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
@@ -997,6 +1001,66 @@
             {
               "label": "Psychology Today",
               "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3YwaURsZ003ZC1UbHRJUGVGdVdGZ0NrUzQycGZMQlR6ZTk2U0pvb29raWJzQlRRMkxxb1c1Y21xVi01VGIydklfOXRJLXRFbWJzN2t1bVpKUmw2MFFJVUlzN1d0MHpKQ1Z6RU5MU1VFOW9vcnVtRGV3cXJIbDNGTWhHaUlWZ3BOYkJHQ1c5bHFFdDRtaEpDOVRlU1ViYXY5cUZkWjN4VUtnRWFpN2JjOV9oWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T19:34+08:00",
+          "atNote": "Mon, 14 Dec 2026 05:53:23 GMT",
+          "text": "무료 국민 AI에 밀릴라…국내 유료 AI 기업들 생존 셈법 알아보니 - www.ebn.co.kr（www.ebn.co.kr）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "www.ebn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vZ0xkUmtUUzBFMmZNa2R3bUFIUmJYRnM0RFFld2JJb1pJeVVaeHdDdC1ndGhXZ1UzWHlwMzFCXy1jbzFoX29VaGpFQTJRZFc3Z2RYTmp3MUthSGRwQll1S2dycU1ZbEtp?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T19:34+08:00",
+          "atNote": "Mon, 14 Dec 2026 06:16:00 GMT",
+          "text": "인티큐브, 공식 IP 기반 AI 캐릭터 대화 서비스 '후츄' 출시 - AI타임스（AI타임스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI타임스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zb1VJODBLRjM1V283TGxSOGdfUzUtZnlDazhuQkpNaWhXVFFkdTBHekpLSEZSMXBmd1JVVUotdHE4bVNpT1hNM2M3WDZCWVBWaW1lckF2Zk5Rd1M1QWhkV0NXb0xULVdlNmc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T19:34+08:00",
+          "atNote": "Sun, 13 Dec 2026 23:28:18 GMT",
+          "text": "인티큐브, AI 캐릭터 대화 서비스 '후츄' 선보여...로보트태권V IP 제휴 - 지디넷코리아（지디넷코리아）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNFBCQ01sdjdoRk01RXZheGFXakcycC02YXRwWWJfQUJldF9odkQ0N1ByZVFKeVo4Z2hvX0hrTFQ3N1hOTmJ2Um1kcG4zYnl5V3BMbGtR?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T19:34+08:00",
+          "atNote": "Sun, 13 Dec 2026 22:51:06 GMT",
+          "text": "\"최고 7억 벌어\"…AI 고도화 시대, 새로운 창작자군 등장[콘텐츠산업 결산과 전망] - 파이낸셜뉴스（파이낸셜뉴스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84MUY3SnJqRFA0WFVTWmY5UWV3ZnpsRE4zc1kwQU1YTzJxUWVNUjFTTUNTd21ZaXotak9USW9HcGZVd1ozcld5bkhaN3dYakdPeDBxUWE5cHRqQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T19:34+08:00",
+          "atNote": "Sun, 13 Dec 2026 09:24:12 GMT",
+          "text": "AI의 답, 현실에서 검증하고 실행해본 사람이 ‘인재’ [AI시대 채용 전쟁 (하)] - 서울신문（서울신문）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "서울신문",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdmNUZ0ZvUHFkemh1U1V2Z0Q1V1ZIM3FnYzJoRzQxSVFuYTVURHRCaG92TldZc1BnbTQ3ZFFlb3Q1S1RGV01vUFZXTWxaSUp4ZDF1Uy1tYw?oc=5"
             }
           ]
         }
