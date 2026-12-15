@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-14T19:34+08:00",
-    "lastChecked": "2026-12-14T19:34+08:00",
+    "lastUpdated": "2026-12-15T16:55+08:00",
+    "lastChecked": "2026-12-15T16:55+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-14T19:34+08:00",
+    "checkedAt": "2026-12-15T16:55+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -228,6 +228,10 @@
     "中立红线：全站仅呈现已核事实、一手出处与事件阶段判断，不输出针对任何特定公司的影响推测。"
   ],
   "log": [
+    {
+      "at": "2026-12-15T16:55+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
     {
       "at": "2026-12-14T19:34+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
@@ -593,6 +597,42 @@
             {
               "label": "Law360",
               "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1SzZFZW1ZdEpRYmh5d0l2MEhYVlVvYTE5b2d3bGNNRzYxY2hoRG01TnBWTFpxdld6MHpHb182X2F5Rk9tQUVOZW9WLUhZLWdYSjk3eUpmTXU5eURIaEppN3I0N2lhanBMaUlxblZkcTRXUdIBckFVX3lxTFA1SzZFZW1ZdEpRYmh5d0l2MEhYVlVvYTE5b2d3bGNNRzYxY2hoRG01TnBWTFpxdld6MHpHb182X2F5Rk9tQUVOZW9WLUhZLWdYSjk3eUpmTXU5eURIaEppN3I0N2lhanBMaUlxblZkcTRXUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-15T16:55+08:00",
+          "atNote": "Mon, 14 Dec 2026 16:49:24 GMT",
+          "text": "Bankrupt Character.AI is selling personal data - FlowingData（FlowingData）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "FlowingData",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3puQWFqVHdXcktQSVI5bEJNWU5lY3U3V1d0RkpOYzIyazV4bXFYUlptcFRuSTZicFUxb2dzRkJUcTBtOTJZelVHUl9zN090cVFGbjRabHZQQmFrcDdJeVUxYVduRlB4eHhrNXBMd1U4dXFkWkR2bDJMckpPSGtpZS11Z3NJQUNIVVE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-15T16:55+08:00",
+          "atNote": "Tue, 15 Dec 2026 00:51:57 GMT",
+          "text": "Character.AI Reaches Privacy Deals Tied To Ch. 11 Sales - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWVBzamR2Wkc0VUJHRkRMYlNvbDdfbEZKc0dTWmNvMjlmM1BtWnA2anpObFBVc3A1RjJXLUo1XzVEY0x6cmpHWnR1LS1lWUVyOHRnY1gta0YxRHBDUTBCMlpVbm5xUXE2d3M0SVpuR1JldXpkWHRMOE52ZGJVUDloTUpEQk5kMVV2UlFvbXprRzBrX0tIRUthTk9tUm1JSFFWaGpDTlA3RVAtSjk1Uy1EYnJVMWRrVFp1MVFDTzJBTXrSAXJBVV95cUxOTzkxTzFJeXdVaHB3QWZCLVdsZjI1aXF0dW51YmFyZjBCbW0zMWVBbG5va2pYZUFobzdvWXczSnpvVmRMWDAtV04tRms2VVNHelpSXzZtaGlTcHVKTUFTYk5tbzZIcUhnNTFsV3pUX2I2UVE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-15T16:55+08:00",
+          "atNote": "Tue, 15 Dec 2026 00:31:36 GMT",
+          "text": "Character.AI finalizing resolution of US state privacy concerns in bankruptcy sale - MLex（MLex）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "MLex",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0I5M1F5cVVLcWs5XzY4cWd0NEdJS3pidHp6SnY1Tnc5ck9qdUt4bmV1WjRNYTV6bmlYQ0tVY0JpVGJBSGphN2haTTVFUlBnWC1BV3UwdmlwTXdNODJ3M3RLYnBZekZVZElqSTFXSFU4anZlaG1qZ3NYRnFQZHdjWmVsTDRpWnlabWxxRzRNSDhZdjNXbnUyTzhQdWNXRElCdG44eENma0RxWlRuQ21XMnRQQ0xxbjdoYlV2RDg2V29GRVHSAVpBVV95cUxOcmdFaHA0MUhsUVRjMFVRNGg2MDd1YlB1TXFuZTAzMUdHZmVMcWxhTXNzS2ZwSFM3cnZoU0gycVp3dkZmTjd5SW95cm9fX2ZRR1pob2huNkg4eUE?oc=5"
             }
           ]
         }
@@ -1535,6 +1575,30 @@
             {
               "label": "매일경제",
               "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6WmdIX0kyd2J6TmNKOUpjaC1lQ2U5RFZaVkhvd1RXZ0dIRDNpN0o5MTBlT0dkcmVkRXZjYUdRa05XVXpNNFpKd0hSbw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-15T16:55+08:00",
+          "atNote": "Mon, 14 Dec 2026 19:18:53 GMT",
+          "text": "Character.AI plans to sell all user data for $10 million - The Ticker（The Ticker）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Ticker",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUpnWDRTY1JxWVJmZ2dlNHJBSW9SRHBYMHdXN3c2Zmt3NUdDckhienNXcklKY1pueVYxWlBsazRzZ256Q0V0dks2Zkx5SjFtSDVTV2xZZFVzczBxai1UekJCSUd1WGpGRWhET21tTUxGT3NPYWtPb19BYTZmYUdib2xEY2gzQUFDZG1vREdzRnNsbTlxUnNyaA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-15T16:55+08:00",
+          "atNote": "Tue, 15 Dec 2026 04:11:03 GMT",
+          "text": "Character.ai's draft Disney order would still let the $20m deal close at once - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYV9qOV82VHpQdE1WaXFJTjJsaUFublBteElnb2N1WHltUUpnMHFDTkhhZEl1ZVhYaXpQVl9RaFR3Wld4OHhwaE5KY0t0bEx5LTFRb0JsYnJ5Ri1DdkphaDRVYUJmaGxyOTM4N1NaNUstTUFpREE2ZFNlcjNheXYwNElTOUthbk1JWlJPc1BlQzBiVVFGejNyTw?oc=5"
             }
           ]
         }
