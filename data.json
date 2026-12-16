@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-16T11:59+08:00",
-    "lastChecked": "2026-12-16T11:59+08:00",
+    "lastUpdated": "2026-12-16T23:10+08:00",
+    "lastChecked": "2026-12-16T23:10+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-16T11:59+08:00",
+    "checkedAt": "2026-12-16T23:10+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-16T23:10+08:00",
+      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-16T11:59+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-03T16:03+08:00",
       "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未增量触发新突发事件"
-    },
-    {
-      "at": "2026-12-03T15:59+08:00",
-      "text": "更新 Character.AI 拍卖最终成交细节与各方竞标确认；更新 10 区商店实测矩阵"
     }
   ],
   "events": [
@@ -1161,6 +1161,18 @@
             {
               "label": "코리아스타트업포스트",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13SU9KU2dHc1pXMG1WTHdXSW5MX3N2Z0gyaTN2aWNlQlhoQ2V2elk4ZGl0dFZfQkNOaWFJc09NR05YNlprRGJvMk9TV1MtLWlLdlM2Vg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-16T23:10+08:00",
+          "atNote": "Wed, 16 Dec 2026 03:00:00 GMT",
+          "text": "[AI Companion] Gwangdeok High School Team Uses AI to Protect Personal Data in Photos - DongA Science（DongA Science）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "DongA Science",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45NnpHaV9Fb3Y5dXVLQlN6aFVpZmZqNlIycmpoV2ZNTjloWTdEaVBJdVp1TlYtNFdsODlrN0FUS0pNVjQyT0xYbXF3aEd0eXh3UUx2aA?oc=5"
             }
           ]
         }
