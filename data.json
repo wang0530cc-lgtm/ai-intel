@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-17T11:54+08:00",
-    "lastChecked": "2026-12-17T11:54+08:00",
+    "lastUpdated": "2026-12-17T18:42+08:00",
+    "lastChecked": "2026-12-17T18:42+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-17T11:54+08:00",
+    "checkedAt": "2026-12-17T18:42+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-17T18:42+08:00",
+      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-17T11:54+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-03T16:55+08:00",
       "text": "第 #5/#0 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-03T16:24+08:00",
-      "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未触发新突发事件"
     }
   ],
   "events": [
@@ -1295,6 +1295,42 @@
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOGF2anFFeG4zcG9sc2dhS3NHWjZ4V0hmUmhZNW5VN3QzczU0RUdGNmZjekVDeWpEcWJiMVZBYzdiWVp5Z0FKUTB4X0Q0TVpMODlGWXlNTjdVcEloanltNW1nWTJHNktSaC03X0g4VWRHazctNG1oU2FiLXpVdXM?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-17T18:42+08:00",
+          "atNote": "Thu, 17 Dec 2026 03:26:45 GMT",
+          "text": "Human-AI relationships go to the next level - The Hustle（The Hustle）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Hustle",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBON0xpT1NNcEJVM1dJbHdQcm9mY3JBTXIxREN4Mno4dkQ4QV9fZUVRbkhkdkJoV1NJZTJ3Tkx1UDFUM0RUM2pBV0NVQUx4MVkzYmJoamppeFdueEQyV1Y0ZkdKRVlQcWt5dl9ISnNPVHVpdzFOa3loeg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T18:42+08:00",
+          "atNote": "Thu, 17 Dec 2026 01:32:00 GMT",
+          "text": "Human-AI relationships go to the next level - Yahoo Finance（Yahoo Finance）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbG5udUd6a1VKSHNwMlc1dW1sSWJpYWRERmJPS211MWhyb01YZ1pKUjE1UnZJZGNQSGZmY0E3UkkybHNNUG9pa2RIZTEyWWwzSHJuSmd2YVNsaVRUbG5RNm5UUk8tTW04U1VJUUJwZEFOcTlmUVZxVkVieG1aY0I5enpuRFlnMFdZVDBHeHlLZWVmZ2ZsOE9kMTVUMjAyUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T18:42+08:00",
+          "atNote": "Thu, 17 Dec 2026 09:20:00 GMT",
+          "text": "Blanda Price Today, Historical Data & Market Cap - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Yzh1dF9PQVVxSUJlalFjX19CUTlrN1FSR0xVTDBsc3lJN2huOWY4Um9Ma3AxX21BLUlVT3kxR0MxOVlfSFdGOEtXd09ScnNEUjIzSnpsVG5QVDFwckx2VA?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -1577,6 +1613,18 @@
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GT0NhblVOSUVjaHRSeWMxbm9SbnZtQVh2VzFKVDc2YjEwV0lrWTVqVnFCS0kxQWtIYXlDTmpxbUp1QVQ2VE51UXlDNWpPcm83Q0VlRlA3aWYwX0IzeDdnVUgtdXkyVVFqNUJhSlkyZTV3cWxWaUE?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-17T18:42+08:00",
+          "atNote": "Wed, 16 Dec 2026 21:08:44 GMT",
+          "text": "Gemini Live Duplex 1 vs Sesame Preview: API vs App - OrcaRouter（OrcaRouter）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtR1pUbXFveUh5TG5zcWNnVzktbmZnZlVuZWlHYjhhUnBWd3ZwWTdITUthb3k3bnAwQWxzd1JNLXR4TzNzTjNOdWFQX3E5MXR2RmNfMDZIQW8yY19JRks0X1ZtMGhBLVJvV0tydzQ1d3o5NWlvOWlvNg?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -1605,6 +1653,18 @@
             {
               "label": "23ABC News Bakersfield",
               "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOG9zXzdSR0E3TTdjeWJfWkQ0Z1d2R3JKNWtzOFRYSW9QRmxnMVJURlhKWmJ2LXNRb0FDYmhyc3ZXQ25fbk4wbDRwZ2xpMW9fMXZ4NDItekQzOWpNN3Jwa1lqU3FOZGRkd1FYYjY4eEgzTWRHNlkzZ09QMGswTzRsUmZQT1dTRERIV0JsZWotYU5nay05RnB4X05JSWw0dl92YVBXMVFMbDR4cnp2REswWHN5TVoxOEdkZWZMUnJvTGRSM3IyVW9rTk5VNUJmQk8zNmVV?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T18:42+08:00",
+          "atNote": "Thu, 17 Dec 2026 04:05:59 GMT",
+          "text": "🤖 Rent-a-friend - The Hustle（The Hustle）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Hustle",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RHJvVU9CQ3c2UUx1NjN6M2h6LXFrOElRSVQ4QnR5X0p5S21EWjYtQVRuY2FtSnNYYXRtVUdGMm9ETWluVGVIMGw5Y1lnRm9SelEtalV3?oc=5"
             }
           ]
         }
