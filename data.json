@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-17T18:42+08:00",
-    "lastChecked": "2026-12-17T18:42+08:00",
+    "lastUpdated": "2026-12-18T00:57+08:00",
+    "lastChecked": "2026-12-18T00:57+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-17T18:42+08:00",
+    "checkedAt": "2026-12-18T00:57+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-18T00:57+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-17T18:42+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-03T16:56+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-03T16:55+08:00",
-      "text": "第 #5/#0 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -429,6 +429,18 @@
             {
               "label": "Cleveland Jewish News",
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTHRZcGJ2c3VEZjBIaXl2SVk1Vmc5c1phOF9CUWhVcnlGVllRaGt3WmIxc2xyMHZDUFJmRXdYNWE4ajc4ZEdBSWlFeTNVVXZHWUw1MEFfUnRvdHFhczg0OWhRbTYyeDFwbDZGbWVsWXBVTkdTd3BHU1ZvckdUQm9EeXkxVVRWcGF3YS1RODJ2YjdLMURlSWNNRkRXVUJscmFMamp1WDFSTGRNWnYwTGJMQno2d1B5bmtxZ1M5ZV9vckhrSmE4NC1nX3RBRTVjVFFia0d6cHZGVQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T00:57+08:00",
+          "atNote": "Thu, 17 Dec 2026 10:30:06 GMT",
+          "text": "Redfin Relaunches Its AI Companion, Ask Redfin - Property Portal Watch（Property Portal Watch）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Property Portal Watch",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUZNRmVibWFUdHlNek5HM3VrbC1vd3czRElhSl9uMUhsNEk0N2ZPTW0zWlhrbDdxWnJ3eFkwdk9NdFNFNWs4a21MYThzWVZPWVU0NDlMZkxMZUFMT08zWUxETFp2RHZzMlhGX2pBTE15LVlwT1BST0szZmVZcTY4TUFHOU1STkxKZ3Q4MU93OHlNRUVz?oc=5"
             }
           ]
         }
@@ -705,6 +717,30 @@
             {
               "label": "Inc.com",
               "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDUxaTV1c2tPS01vVUZMTlJsdHZaUjFVX1dqLUd2eG1rMTZMbVlNd1hhS0JBaEJYb1hRNDM3NzRpZmNNcGI2Qkc4N1lzenB5VUxhMkFkQzlHa29MRTRXWFNycE9PWXBHRkxZN1ljVnlXUWI0c0NKQ2VIOW9QZFBaV3MyeG1CdnRMRXVxcmVwMlJ2enpZOFBZdmFQcUEtZEVFMlE2LXo5U3FFOGZnamZ2UVJDc2ZVdFZy?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T00:57+08:00",
+          "atNote": "Thu, 17 Dec 2026 10:59:43 GMT",
+          "text": "Character.AI gets court approval to sell its business for $25 million - Reuters（Reuters）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T00:57+08:00",
+          "atNote": "Thu, 17 Dec 2026 11:29:31 GMT",
+          "text": "Crypto billionaire Justin Sun behind ousted bid for Character.AI data - 9fin（9fin）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "9fin",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKenJvZ3o5dWZ1V25DLVpZU19JZ0tVS2R5RzJLb3dna2t3Z1pjc3VDeHpRU1o5Z0QxRlZpWVRuRUF4ZlZNWjhYaWEwOHc5YlFDbGxEV1NLd1pUem5ibTIxZVpHYlVTN25n?oc=5"
             }
           ]
         }
