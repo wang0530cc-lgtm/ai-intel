@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-17T06:39+08:00",
-    "lastChecked": "2026-12-17T06:39+08:00",
+    "lastUpdated": "2026-12-17T11:54+08:00",
+    "lastChecked": "2026-12-17T11:54+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-17T06:39+08:00",
+    "checkedAt": "2026-12-17T11:54+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-17T11:54+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-17T06:39+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -342,10 +346,6 @@
     },
     {
       "at": "2026-12-03T16:24+08:00",
-      "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未触发新突发事件"
-    },
-    {
-      "at": "2026-12-03T16:13+08:00",
       "text": "同步本轮 10 区商店实测矩阵 v 字段与 checkedAt 时间戳，未触发新突发事件"
     }
   ],
@@ -657,6 +657,54 @@
             {
               "label": "Law360",
               "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnFHYjBvM2NMU0xGemFYMEJLWnpfOFhSM2l3b0dmS2M0Wkh6eG92WVNtQy0wNUdEZElIVjFxMkpfeXQ2bW81dDdyVElpRUdOZUk3NXhJUUV2T3FuWVpRc1pBZ3lvUXZFeDVEMFZaQl9jQlFheWhKa0pqWExDS3RXb1daVmhiVjF4UGVxeHc2VFBjT0VUSy1qUUln0gFWQVVfeXFMTktaeVJKT29faUpGUG5PR0NOQUc4TVdTRXZGS05BdVg5dkVuRVU2akxUbnBYMk5tZGRDTTFOSXdqOGVYLThDRjY0TkxBbHRsOUE3YmthYWc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T11:54+08:00",
+          "atNote": "Thu, 17 Dec 2026 00:52:05 GMT",
+          "text": "Character.AI Wins Court Approval for App Sale Despite Higher Bid - Unite.AI（Unite.AI）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Unite.AI",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmFlbFFtTGZGWWZXMEwwdmVoYXIySU11X0tra0IxbWJqUmE3Mll3aGVFRF9MTUJQdDVPU1M4OFNDRHYtX0RtbUkxSENpX1Z0TG55cEFQU2tRbDRhaXd1WHdSUWZkcWswdjZLNXo4b1N0eEFGWEkzbVlTQUFoVktFcFJMcDVVdUM5VFVsRERUWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T11:54+08:00",
+          "atNote": "Wed, 16 Dec 2026 23:58:00 GMT",
+          "text": "Character.ai Chatbot Platform Cleared for Bankruptcy Sale - WSJ（WSJ）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0pRT19hNEFvaEpoOEpEQ0Jidm0xTnNMNXBaTm9sREdvSjI0SzVycERVVTVtS01mRXBod0J2SWdmaV9tVEpWQ1JWSDEtdktLWFpYYndSbFhWaGxXNWNuemdjTTVCTlhKN0s0ZGJ6a1I2WTBuRFNwMGlfOVA1NVRIdkxlQjZ2Q24yWU1xSmQ2LUlHeURxbTJEMXVkNjFkeEhjeF9B?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T11:54+08:00",
+          "atNote": "Thu, 17 Dec 2026 01:00:00 GMT",
+          "text": "Character.AI Platform Sale OK'd, But Privacy Issues Remain - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzbEQzLXVPelNQQzB4dTg3N2FnRlIxc19yZk1ZanZaREl3U2hfNGFjdmNQQnZRYzBQdHctM2ZaT0ZDMHFHaDQxRmVnMGUtQm9JbFExNXhjUVItLUgwbjNBY2w3Szg2UUc1cXdqYXgzX3JjZ9IBckFVX3lxTFBzbEQzLXVPelNQQzB4dTg3N2FnRlIxc19yZk1ZanZaREl3U2hfNGFjdmNQQnZRYzBQdHctM2ZaT0ZDMHFHaDQxRmVnMGUtQm9JbFExNXhjUVItLUgwbjNBY2w3Szg2UUc1cXdqYXgzX3JjZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T11:54+08:00",
+          "atNote": "Wed, 16 Dec 2026 16:46:14 GMT",
+          "text": "Character.ai Bankruptcy Sale Advances Amid Fresh Concerns Over Minors’ Chat Data - Inc.com（Inc.com）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Inc.com",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDUxaTV1c2tPS01vVUZMTlJsdHZaUjFVX1dqLUd2eG1rMTZMbVlNd1hhS0JBaEJYb1hRNDM3NzRpZmNNcGI2Qkc4N1lzenB5VUxhMkFkQzlHa29MRTRXWFNycE9PWXBHRkxZN1ljVnlXUWI0c0NKQ2VIOW9QZFBaV3MyeG1CdnRMRXVxcmVwMlJ2enpZOFBZdmFQcUEtZEVFMlE2LXo5U3FFOGZnamZ2UVJDc2ZVdFZy?oc=5"
             }
           ]
         }
@@ -1233,6 +1281,18 @@
             {
               "label": "데일리안",
               "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLUg4V2lkZzNiQ1l3M09NdFZ0RmJnbE5iQWFHbFhoZDZaVUVYcmVpQUxKeTFtRHdLcUd2bVJ3MEticGZhakMtMEhhUGJpN2JXYnFiUVRVTDUtc2NpLVdUTnhsalhUZHdXdFprZ21HRkE4UXh4M0xiWmsyeGR3VzNYWUpIYUVuVkZneGRXSEMzck16dFhjNG9VNEpOWEhCam82YTNON0E4M3hvcmg1Z1JTYndoZEQ1aDQ1cUtqRDN6MEVZSTN6VW1rdW1fUHJQWWJ0aUEtUFByVDNHZFRxNzlsZUlxZGFSSUM4aV9Wc2RKYW9tRnEwUTJfcw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-17T11:54+08:00",
+          "atNote": "Wed, 16 Dec 2026 23:30:13 GMT",
+          "text": "Parents should 'think twice' about AI companion toys for kids this Christmas - Medical Xpress（Medical Xpress）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Medical Xpress",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOGF2anFFeG4zcG9sc2dhS3NHWjZ4V0hmUmhZNW5VN3QzczU0RUdGNmZjekVDeWpEcWJiMVZBYzdiWVp5Z0FKUTB4X0Q0TVpMODlGWXlNTjdVcEloanltNW1nWTJHNktSaC03X0g4VWRHazctNG1oU2FiLXpVdXM?oc=5"
             }
           ]
         }
