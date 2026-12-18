@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-18T00:57+08:00",
-    "lastChecked": "2026-12-18T00:57+08:00",
+    "lastUpdated": "2026-12-18T11:12+08:00",
+    "lastChecked": "2026-12-18T11:12+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-18T00:57+08:00",
+    "checkedAt": "2026-12-18T11:12+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-18T11:12+08:00",
+      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-18T00:57+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-04T14:47+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-03T16:56+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -741,6 +741,42 @@
             {
               "label": "9fin",
               "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKenJvZ3o5dWZ1V25DLVpZU19JZ0tVS2R5RzJLb3dna2t3Z1pjc3VDeHpRU1o5Z0QxRlZpWVRuRUF4ZlZNWjhYaWEwOHc5YlFDbGxEV1NLd1pUem5ibTIxZVpHYlVTN25n?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T11:12+08:00",
+          "atNote": "Fri, 18 Dec 2026 00:07:08 GMT",
+          "text": "Attorney General Ellison secures major privacy and AI safety protections in Character.AI bankruptcy sale - Minnesota Attorney General's Office（Minnesota Attorney General's Office）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Minnesota Attorney General's Office",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMU5ibWxhVDZobldiejVTcGZoUUZBbmlNMkZQdkhBMXhraHk1a2RUN0VXTUE0bWJFZGhhSGlBMUZJeFhmV1BpUVhScXBlX3pZZnBreDFnMUhGMTctSUpoZ1FqQjdNc256M3UyazUtdC0wbVNLVFVINjZEZnNnUURiWg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T11:12+08:00",
+          "atNote": "Thu, 17 Dec 2026 17:59:00 GMT",
+          "text": "Bankruptcy Court Approves Sale of Character.ai’s Chatbot Business for Almost $25 Million in Cash - Variety（Variety）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Variety",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2dpYWFqckZKd0lOVWkxVVhmWktGd0VqcXpybXpIbGplaEZDR2loa1gzeGpJZWxIZXZWRFVzX0dHUWw0YndxWXhWQmlqeUNURHhiYVN0dVpuZEhKa1d2Rlpra2xubGJJMWhZcTEwTEY1bXByN3FCMWUwMGFMcWJMV1BfNzYxZUhnaWl0bzFld3FEdW1TVnFJNDBRWi03R0ZBMmtyaw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T11:12+08:00",
+          "atNote": "Thu, 17 Dec 2026 21:50:00 GMT",
+          "text": "Court Decrees That Bankrupt Character.AI Cannot Sell Users' Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead - Futurism（Futurism）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Futurism",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnY5NlJKYjRYenpvZTl5YkpjVmNhTU9wOEJrc1Z3NVh2M3pib3FXZzNkSWZlbG1zWDloUzZQWFduV0lydm1XdVVPT2h4dVpyem5lWXczbDN6T25WWEJtelFwNHdKbzFJNFFxS0tLSWJYUHQwcVJkVWJweGJReGtzZjB1RnpnQWRDbTFia3BENnZrZw?oc=5"
             }
           ]
         }
@@ -1887,6 +1923,30 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYV9qOV82VHpQdE1WaXFJTjJsaUFublBteElnb2N1WHltUUpnMHFDTkhhZEl1ZVhYaXpQVl9RaFR3Wld4OHhwaE5KY0t0bEx5LTFRb0JsYnJ5Ri1DdkphaDRVYUJmaGxyOTM4N1NaNUstTUFpREE2ZFNlcjNheXYwNElTOUthbk1JWlJPc1BlQzBiVVFGejNyTw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T11:12+08:00",
+          "atNote": "Thu, 17 Dec 2026 22:40:31 GMT",
+          "text": "Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns - KQED（KQED）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KQED",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWFMaEtBTmFqcFlURGpNa3h6anYzOFR1TXdmQWNZOUZRN0FPRGtDWS1aUHNLTkVFQzVwLXV0d2dhSkRsVXBaMGZfeXpoTm42T080NWhubmgxVjM5eUJYeDlVZ2FSSmpUdzBLVy01NGp6UDFyV3M0cEp2akRtMHVyaTlTeE9JajlUS3YxSlBJUEE4MXQ0djh4bllWZDBiRG1MRHluMFp4NmdSZkRB?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T11:12+08:00",
+          "atNote": "Thu, 17 Dec 2026 20:49:32 GMT",
+          "text": "Character.AI wins approval to sell chatbot business for $24.7M - The Journal Record（The Journal Record）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Journal Record",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWhyMF9jdWJDZ0VSM2FTV1FtbzhmM0dxRTZJbWVoazlhNERoZG5ObnZPRFBIQVdZQkhKX0N1dTVLX2NiaTRjUGtYYzBpbi1IWnBjLWg5U08zcEg4dV9sT2YwMWRYd0ZkSVAtTzVBOGRKVFFmQW1uczZWQU44ZG9BRTBPVHMxVWgwRkJwOWRjMA?oc=5"
             }
           ]
         }
