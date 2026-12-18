@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-18T17:40+08:00",
-    "lastChecked": "2026-12-18T17:40+08:00",
+    "lastUpdated": "2026-12-18T23:56+08:00",
+    "lastChecked": "2026-12-18T23:56+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-18T17:40+08:00",
+    "checkedAt": "2026-12-18T23:56+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-18T23:56+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-18T17:40+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-05T06:39+08:00",
       "text": "第 #3/#4 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-04T23:25+08:00",
-      "text": "第 #2/#3 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -819,6 +819,30 @@
             {
               "label": "Futurism",
               "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnY5NlJKYjRYenpvZTl5YkpjVmNhTU9wOEJrc1Z3NVh2M3pib3FXZzNkSWZlbG1zWDloUzZQWFduV0lydm1XdVVPT2h4dVpyem5lWXczbDN6T25WWEJtelFwNHdKbzFJNFFxS0tLSWJYUHQwcVJkVWJweGJReGtzZjB1RnpnQWRDbTFia3BENnZrZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T23:56+08:00",
+          "atNote": "Fri, 18 Dec 2026 14:46:57 GMT",
+          "text": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale - chadronradio.com（chadronradio.com）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "chadronradio.com",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMDNBV1Y0bkZLUXhsR0duZG9zaERfcE80SU4yZ2tyRDNBNG4wWUVpV0twRkpyN1k2MVN5bHl2Qnc1aUNOeWZtY3NlNFFIRjZuS3d5eTVJdmV0X3BZS3EyMnBxMVNlUmxOamJQWVNqYmdib2VIOUl0VGhrVUJLUTNnWC1vQk5CR0t3UjViM24xRG5kMGhWTFZVNHlPZzYtWndWcWFyY2tWRnBILXp4aG9JZnV3VHhKaDZNRC1idWhuVHRfWnlEYXJCbW53?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T23:56+08:00",
+          "atNote": "Fri, 18 Dec 2026 12:46:15 GMT",
+          "text": "Disney wins bankruptcy court approval for Character.AI tech license - Quartz（Quartz）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Quartz",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0xlTGlUbHRjOHR6TzdBajJRN085TXgwdEtaUzFNR2JSZjFhTmx5RWNKeTFxVFJUSE50RXkydGhrS0t4bXNoc01QbW51Z25yRW9wUG9aNlZEb0VYSjd5NzY4cE5iVk5NRVZRYTQxLWhOcE5ZRmloVDJtTl9rZGRiYQ?oc=5"
             }
           ]
         }
@@ -1989,6 +2013,18 @@
             {
               "label": "The Journal Record",
               "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWhyMF9jdWJDZ0VSM2FTV1FtbzhmM0dxRTZJbWVoazlhNERoZG5ObnZPRFBIQVdZQkhKX0N1dTVLX2NiaTRjUGtYYzBpbi1IWnBjLWg5U08zcEg4dV9sT2YwMWRYd0ZkSVAtTzVBOGRKVFFmQW1uczZWQU44ZG9BRTBPVHMxVWgwRkJwOWRjMA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T23:56+08:00",
+          "atNote": "Fri, 18 Dec 2026 11:07:34 GMT",
+          "text": "Disney wins approval for its $20M Character.AI licence as the sale clears - The Next Web（The Next Web）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNENVNHRnbFZoTWh4RmhwdTY4dzd1Sm1rMkRSRVk0Zk5yS0gwdmhWT0J0TFhDSDJoYWI0dEFsVjBzd2xhOEtIQ201ZHVQbXppOFd4S1p6ejNBX2FNSTR3ZHBndVZLdGh1aDVnS0owajJxNEF5Y1NDWFBHWVVId0FzZ2ExZ2xZS1dkRnc?oc=5"
             }
           ]
         }
