@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-18T11:12+08:00",
-    "lastChecked": "2026-12-18T11:12+08:00",
+    "lastUpdated": "2026-12-18T17:40+08:00",
+    "lastChecked": "2026-12-18T17:40+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-18T11:12+08:00",
+    "checkedAt": "2026-12-18T17:40+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-18T17:40+08:00",
+      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-18T11:12+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-04T23:25+08:00",
       "text": "第 #2/#3 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-04T14:47+08:00",
-      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "muse-animates-grok-sesam-team",
+      "title": "Muse Realtime Voice 1.0 vs Sesame Preview: API vs App - OrcaRouter",
+      "category": "团队应对",
+      "importance": "重点",
+      "line": "组织",
+      "product": "Muse / Animates / Grok / Sesame",
+      "region": "全球",
+      "status": "进行中",
+      "judgment": "Muse / Animates / Grok / Sesame 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "团队应对",
+        "全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-18T17:40+08:00",
+          "atNote": "Thu, 17 Dec 2026 21:22:29 GMT",
+          "text": "Muse Realtime Voice 1.0 vs Sesame Preview: API vs App - OrcaRouter（OrcaRouter）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JcEpjMmtCMjZXWTk0aDlXd3FaUG9nSng1MFNHRUQ5WTAxWjRHWDd6ZHZLc3R1ZENOdXRaVFBjdWVlWlhWXzZHQWdPSElwLUx2ZVdCeXY2YVQ1S1VmSW5jaVV5cWUtTldrUmpMNDdPNW1WTUVsODlwLWd1Q00?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ai-policy",
       "title": "Apple eyes 2027 launch for robotic HomeView with larger screen and AI companion features - MacDailyNews",
@@ -471,6 +501,18 @@
             {
               "label": "Sherafy.com",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZlEwVHJLRDdWWnpWY1VvUndCN1Zfb2cwUmVPNUQtS0I5dFdYOGRiZjA0LW91NkRZbDU4SHJ5bXBaS0NUOVNRSHZfT0RJQi1WZVI4TW1vWElZWF9iMWdzNXA0WEQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-18T17:40+08:00",
+          "atNote": "Fri, 18 Dec 2026 03:32:28 GMT",
+          "text": "EXPLAINED | Elon Musk sued over Grok. Why are ChatGPT, Gemini and other AI giants in legal trouble? - Open Magazine（Open Magazine）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Open Magazine",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDJmN3drRmhVTk1QcG9HVVdVNUFCVmFnZGowcmUxclpWY2NxRlF4b0gzUUI3c3FrcURvVmxBY2dGR0dQTU1JV1JTVVRZUkRTMHdRa2owREVTeXEwY1RCbXVZMzFMeTVoQ1p3Y3Yyemdvc3ZMSFRaSDcwMlNXbmtTRFl2RFNwclRRN1FPemlFd2FmVzQ3eGpYX3BMU1ZnZHlIUVY3VVRXejFXZGt1V1dvV1VlaTFFeWtmS09yaXZMZWc5MzdHRG1j?oc=5"
             }
           ]
         }
