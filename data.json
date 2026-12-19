@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-18T23:56+08:00",
-    "lastChecked": "2026-12-18T23:56+08:00",
+    "lastUpdated": "2026-12-19T11:06+08:00",
+    "lastChecked": "2026-12-19T11:06+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-18T23:56+08:00",
+    "checkedAt": "2026-12-19T11:06+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-19T11:06+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-18T23:56+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-05T13:13+08:00",
       "text": "第 #1/#2 格扫描：新增 2 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-05T06:39+08:00",
-      "text": "第 #3/#4 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -843,6 +843,18 @@
             {
               "label": "Quartz",
               "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0xlTGlUbHRjOHR6TzdBajJRN085TXgwdEtaUzFNR2JSZjFhTmx5RWNKeTFxVFJUSE50RXkydGhrS0t4bXNoc01QbW51Z25yRW9wUG9aNlZEb0VYSjd5NzY4cE5iVk5NRVZRYTQxLWhOcE5ZRmloVDJtTl9rZGRiYQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T11:06+08:00",
+          "atNote": "Fri, 18 Dec 2026 22:44:05 GMT",
+          "text": "Character.AI Sale To Disney To Close With Agreed Order - Law360（Law360）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Law360",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWdjS0lSbnJhZDdteFExSkpfaE95MXBzWUNkdWRwR0JkLU1sZEprYjg3SVFXZzBMVFR1X0MwSXRYSXBUamRkZ2xsMHY3cnBkekZtUU1JRm1JYkZfSGxkU2ZrdXBDU2I4SDRrdUlCQ2U2b0NjTlV6R1JyOWVMMFI2c3BUN2lBMEp1cEFXY1prWGJDOXk5alFtSG130gFyQVVfeXFMT3BQN0Z2d3p3VS1ySEhTUExsZFpGa3lFMklyc0FFMk9IZEMxM0dSU1phNVM1TF9BUzhnRjRKWU9QWmY4ZzJGdnhlcmVicGxwM1g0Q3lyRXphelZoWkhxUjdEbjJNaWRvYmQ1NWFOQlRsLWZR?oc=5"
             }
           ]
         }
@@ -1469,6 +1481,18 @@
               "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Yzh1dF9PQVVxSUJlalFjX19CUTlrN1FSR0xVTDBsc3lJN2huOWY4Um9Ma3AxX21BLUlVT3kxR0MxOVlfSFdGOEtXd09ScnNEUjIzSnpsVG5QVDFwckx2VA?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-19T11:06+08:00",
+          "atNote": "Fri, 18 Dec 2026 20:20:08 GMT",
+          "text": "AI companion uses digital art to ease loneliness in older adults - Phys.org（Phys.org）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Phys.org",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGU0RWREZ3X2hFT2t2VlRVU2hEbkg0NHI3Y3hGMG9NVno3TVFla0hlNTlrTXNDQjBwVHFHblphdGVFeHhqVWtJdV83MEp5ZjBxVTk2aVktd0t3RlV4cnBncVUySm12bkNlUXYzM0s4WlNKQQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2025,6 +2049,42 @@
             {
               "label": "The Next Web",
               "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNENVNHRnbFZoTWh4RmhwdTY4dzd1Sm1rMkRSRVk0Zk5yS0gwdmhWT0J0TFhDSDJoYWI0dEFsVjBzd2xhOEtIQ201ZHVQbXppOFd4S1p6ejNBX2FNSTR3ZHBndVZLdGh1aDVnS0owajJxNEF5Y1NDWFBHWVVId0FzZ2ExZ2xZS1dkRnc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T11:06+08:00",
+          "atNote": "Fri, 18 Dec 2026 22:25:03 GMT",
+          "text": "Utah Secures Children’s Privacy Protections in Character.AI Sale - TechBuzz News（TechBuzz News）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TechBuzz News",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDlDWHd4ZFktYmdqY2pkRk96WGlDdENDWUxsUTRvNE83aVNQOFQyVDdUNDhYRHdOeW9uUktPbGxwQ1UwM012dXJfSU5ubUI3OUZMZnA3cnRyS1hxNnpJX3JJX0tqQUJWX1JhOWdrRGpKSDZuZUxPQV81WUVMcDdYNg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T11:06+08:00",
+          "atNote": "Fri, 18 Dec 2026 23:43:49 GMT",
+          "text": "Judge Approves Character.AI's $24.7M Sale and $20M Disney Deal Under Strict New Privacy Rules for User Chats - Latin Times（Latin Times）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Latin Times",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUNXdjM3aXNPY0RHdzhnWmwzb3I3R0QxY1dSRk1yX3ZvZ0JNUXdNN3lvTldEZFdpWmI5Ym5LOTRsTGlNOF9fbXBuUjlQSENfZVh4dDJ2c1FDbFZoR1lnOWhIZ09mRV9mZjJtYVd0aFlWMFVHUUFLMHhFMFhrZmFFbkdpbmxUUTkxY2xmd3lkd3hGdw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T11:06+08:00",
+          "atNote": "Fri, 18 Dec 2026 20:15:36 GMT",
+          "text": "Disney Wins Approval for $20 Million Character.ai Deal - Gizmodo（Gizmodo）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Gizmodo",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzNOSzJ0ZUNRbjcwNWJZekZyRU11SzVabHlRRnVKVW5rX3FkWHlDYjNfZUZVU3NubWMzMFVxYjRJeDZXTGlybHVhRURNbHYxNFBTWnBrM09iYlFlQkhMakE3RFR5ckZGSTY4WE1JeS1OaG1Ya296YkRFMmY4b0puZnZiUGttOEM3OEF1RkN3YUhLenZMRFJhOWdLQ0wyTnFldjJXZ20xOFZwZEdFUzRnRE56UXBLRlRWWjIwV0hEeTNEZw?oc=5"
             }
           ]
         }
