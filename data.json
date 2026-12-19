@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-19T17:03+08:00",
-    "lastChecked": "2026-12-19T17:03+08:00",
+    "lastUpdated": "2026-12-19T22:56+08:00",
+    "lastChecked": "2026-12-19T22:56+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-19T17:03+08:00",
+    "checkedAt": "2026-12-19T22:56+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-19T22:56+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-19T17:03+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-06T05:57+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-05T22:25+08:00",
-      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1017,6 +1017,18 @@
             {
               "label": "KREM",
               "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM21TUndWaXFuZV96U19aQU5DNVhhR2s3b1VvcVBhYUVqQkVJdndfSDNEaWIyN1JWMFEwZTh4ZUZBZ0pVeUxwWUhEUTFzLXVnY1NxSmhrUl9xdEZFWVVOMGlSRDlzdmxVcGFLRlNjcUdfV3NaVUdkS1JsNk5HYWdSY3IxcE03ZTd2cVpJNTg0VUU0OHBBWDFJWDB5b3NoM05walR6Z2Frd1RETzE3TnRibS1sMGVlcDhUMFRwR2hxR0ozcF90Z3l4Q3gxay1Xb3FlTEZRX2c3TU1VVE1ISWhBaEJXXzJNNW52eXFMUEs0X015QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T22:56+08:00",
+          "atNote": "Sat, 19 Dec 2026 09:45:51 GMT",
+          "text": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale - WRNJ Radio（WRNJ Radio）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WRNJ Radio",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5"
             }
           ]
         }
@@ -2163,6 +2175,18 @@
             {
               "label": "character.ai blog",
               "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZG9saU94UFJRbGZMb2YtQmo1emhJZjZfVDg4NjJfcTFaWktwLTZweENQYUd5YkUxZktlQXlVQklLN2d3LUw5Z05fUzZ2dnF3OFRkSC1HaWhtVThZYnZudllDRnhqUUxBdW4tZU9YUF83aVhUVnlVb09OVmpTMDNFWGk5aG1SUEVhYzB5WTJaTVFwX01ndjhKYkV3bWJYakM4aGc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-19T22:56+08:00",
+          "atNote": "Sat, 19 Dec 2026 12:37:20 GMT",
+          "text": "Character AI Statistics (2026): User Count & Revenue Data - DemandSage（DemandSage）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "DemandSage",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ia25TRXBFRTQ4U29NUEFwbUVzZTVxb0JfUUdZRUJXd24yVUpsZmljNUk1ZkFXV0dscnVualpKVkpJTkViaExUT1RwbzgtMjVrVXZCVk9TUW8ybFJpcUVMcw?oc=5"
             }
           ]
         }
