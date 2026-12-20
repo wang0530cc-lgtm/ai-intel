@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-20T10:50+08:00",
-    "lastChecked": "2026-12-20T10:50+08:00",
+    "lastUpdated": "2026-12-20T16:52+08:00",
+    "lastChecked": "2026-12-20T16:52+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-20T10:50+08:00",
+    "checkedAt": "2026-12-20T16:52+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-20T16:52+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-20T10:50+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-07T05:47+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-06T22:05+08:00",
-      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -879,6 +879,18 @@
             {
               "label": "NottinghamMD.com",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3RDSVMyZEpjb1RGR2wxZUt2Nl9NNTVnVXA5VzlUSThvOU5UdnNoMEt1dm1SekdMOTlYTEJ3Tkl1d1pWT3l1WXd0blc2MC04R3hvWWZBc2hoZ3UxdUExLU5TTmZYejFTRnlBM3dqN3hhVm5BZ3pvTExZTWFkM1VLa1JxUmhXenhsT0lGamxNWjBvSXFncnVzaU1keDJJeEZsYlZoR2JvSEVwZWtFMG1N?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-20T16:52+08:00",
+          "atNote": "Sun, 20 Dec 2026 08:18:57 GMT",
+          "text": "Disney wins court approval for a $20 million Character.AI license - Startup Fortune（Startup Fortune）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Startup Fortune",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDlaVE1kTTUxMDVjSzhfWlRWWXZ6cndvUjBEZ3E3Y25GRHpTX1F4cWJIOTNhZlpUMThMMXVkcWw2b0diVlNOM2tibjRXUGc1bEVXSHFHVTBhZk54VVN0YURMZ2NiQWJKd2hueW96M25yZzdGQ05XWGswbWgtcTlSV3lGU0FDYTB1X1lTNzdPUzdxMTNpaGc?oc=5"
             }
           ]
         }
