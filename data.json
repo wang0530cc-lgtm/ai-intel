@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-21T11:08+08:00",
-    "lastChecked": "2026-12-21T11:08+08:00",
+    "lastUpdated": "2026-12-21T18:24+08:00",
+    "lastChecked": "2026-12-21T18:24+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-21T11:08+08:00",
+    "checkedAt": "2026-12-21T18:24+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-21T18:24+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-21T11:08+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-08T01:03+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 0 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-07T13:12+08:00",
-      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1577,6 +1577,54 @@
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFBEVDFxQzNQR09EU3JPa2g4RTBxS2FFMzZBYkZrR1VNQWVwZmlfbFR6VEFTSWpUb2ZDQUYyWGJXRWxjRDk5VEVwcDdVdjc1c1RkVDZKWHBseEpYLXBMRFhleld4ZFJ6Y3FRZmg0QWdnamlnVTZucFUydjBJV1VJVDZVZXVKci1Dc0FHaV9yUS1PWmlremEtaHhmdjZ4amk4NllDbURWMWFqbFE2OGc0?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-21T18:24+08:00",
+          "atNote": "Mon, 21 Dec 2026 02:44:01 GMT",
+          "text": "보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시 - AI타임스（AI타임스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI타임스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51MVR6aGR5NERLUUxjR0VhMWJSdE9KM2hQakF2a1ZiSEVjV2FPZnhIdnVnVEdaS0ZqRWM1bDA5Wl9SNldFOXNmd082bFkxT05xcE9XV2dnSmhEMWlaNnJDUWFadHl6TC1Canc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-21T18:24+08:00",
+          "atNote": "Mon, 21 Dec 2026 03:56:54 GMT",
+          "text": "대화하는 대로 결말이 바뀌는 AI 캐릭터챗, 보이스루 ‘매들랭’ 한·일 동시 출시 - 플래텀(Platum)（플래텀(Platum)）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "플래텀(Platum)",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QYnVqSElFS1pBclFtNUFYa2c4YWlrdGNjNDVDblIySDRhSTVGdjV0U05BSnpHVENubnQ0ZllwOFJyY25rT0p0Qw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-21T18:24+08:00",
+          "atNote": "Sun, 20 Dec 2026 18:11:15 GMT",
+          "text": "梶裕貴、自身の声から生まれたAIキャラクター「梵そよぎ」と共演 「親のような気持ち」 - 山陽新聞（山陽新聞）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "山陽新聞",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByX3ZRNTRIaV9HQTlEWkVCcTktTHV0OXo2MUJFZWFTV19XTHBEelhrQmkxWUtPZnNtMzFFRDg3dVZSZGhsV2hxRjhmOU5OTi1SV2dsZFNNdXM4eUFuc1E?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-21T18:24+08:00",
+          "atNote": "Mon, 21 Dec 2026 05:02:37 GMT",
+          "text": "LINEヤフー、「AI Friends」に『HiGH&LOW』シリーズのキャラクター4名が登場 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI（MEDIAMIXI）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "MEDIAMIXI",
+              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aN1lYWmhFTWRHZ1NvMEFpVmFYNlBaU1N3aWpUdUhWM2trSDlHV3Q4d3oteWdzSXpuTkd6TnhOZGM3d3AyaUMw?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -1725,6 +1773,18 @@
             {
               "label": "아시아투데이",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LRWhnRUFtTVVHei1DTmdnQk5lSU9XWW1Cbll2ZjFzVzJuVWlPYWJwM1hFZ1JQMndXQU1xVWpHNkl5ZUVLTGFCUG9ud0FvTXU3VWhCcVdBMmRLd3FDLTNBTndkcWQ0bGJtVS16S0x3?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-21T18:24+08:00",
+          "atNote": "Mon, 21 Dec 2026 07:50:46 GMT",
+          "text": "'1조 유니콘' 뤼튼, 독일어권 공략 채비···북미·일본 넘어 유럽으로 - 뉴스웨이（뉴스웨이）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "뉴스웨이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JanFkZExJUjNpUTFxNGlvWXdxTWk0a1VRSTV1TjZRZDhIVFk4cnNOdjhWLVotSjdLT3g1Q2ZRTDJOeFlUa1IyVlh3ZFRvSUNoZTRwMVNzMXVsMXNibktac3JrSzBrNHhiT0E?oc=5"
             }
           ]
         }
