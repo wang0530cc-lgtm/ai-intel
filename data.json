@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-22T20:19+08:00",
-    "lastChecked": "2026-12-22T20:19+08:00",
+    "lastUpdated": "2026-12-23T03:28+08:00",
+    "lastChecked": "2026-12-23T03:28+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-22T20:19+08:00",
+    "checkedAt": "2026-12-23T03:28+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-23T03:28+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-22T20:19+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-10T07:41+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-09T16:35+08:00",
-      "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1739,6 +1739,42 @@
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0NvanplODBFaDZxSzBfWlJFMGxEYndLT0FWcEFqUjVPZ2YxZWMyc1BNaTNBalF3ZjhwLWplZEhJNVlLM29CZmduR1prOXZXU2RHTjNFb0daNzZkcUpXRF94c1dUSkg1Mmh5OUx1LU0tREEyWlVrVjRMVlZoN3BZbE4yX2c2Ymo5SzhydTlpUXQtbU9uenhNX1ZrSkZMYXNiZHUtbGRUV21RblY2RmY0NlhHV2F0R3NXMnc?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-23T03:28+08:00",
+          "atNote": "Tue, 22 Dec 2026 07:26:00 GMT",
+          "text": "성남시청소년청년재단, ‘2026 성남 AI 크리에이터즈’ 교육 성료 - 성남일보（성남일보）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "성남일보",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XTkl2U1FYZUdnelFKYk10OXJ1cFlCWjhabkl1MTBDMUtBWVV0WEg1Rzh5NDhrVkFiZFpzOHFDb3o5enNqZVNEVFNYNlhuS0JyUzB2Z0ZRSlRVYjk2akxn?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T03:28+08:00",
+          "atNote": "Tue, 22 Dec 2026 11:01:01 GMT",
+          "text": "信頼：真のAIコンパニオンの基盤。 - Vietnam.vn（Vietnam.vn）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2JlXzd5SDBUTjBQandpbWNXUE1fWG8xZFNkbWM2LWZiRVNkSTVwQWs4UEpGMEtTNGljaTVEdnptenlucng0UjVqcDk5MFhUbElWMkRrNFNNcVVkS1FBYjZoME1NOS0ycW1lSEZwckcyb2owTEkxd21NN3VVX0N4ODJmREdlcFNuNDRkTA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T03:28+08:00",
+          "atNote": "Tue, 22 Dec 2026 00:00:27 GMT",
+          "text": "【日本最大規模】巨大な立体AI「エイリン」と未来を語ろう！あすたむらんどで体験展示を実施中 3/28（日）まで - 山陽新聞（山陽新聞）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "山陽新聞",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12MDRjMU0zdkdabnp2WmR6dHhTUGtWZFQyOG9IekktUkxEOHVpLTlxbWZnZDVseEpnWU9uUEg5MTFLSklPRnVSYThYMFRvR3I5b0xTdjdQVFpDbXc?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -1899,6 +1935,30 @@
             {
               "label": "뉴스웨이",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JanFkZExJUjNpUTFxNGlvWXdxTWk0a1VRSTV1TjZRZDhIVFk4cnNOdjhWLVotSjdLT3g1Q2ZRTDJOeFlUa1IyVlh3ZFRvSUNoZTRwMVNzMXVsMXNibktac3JrSzBrNHhiT0E?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T03:28+08:00",
+          "atNote": "Mon, 21 Dec 2026 15:57:29 GMT",
+          "text": "이세영 뤼튼테크놀로지스 대표 - 전자신문（전자신문）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQSlNWMGk5QnhwRUVIaG85NndPa0VwTHZPejJjdk9ESy12MEowYmh4V0ZUOVEtb0g2ajhFNHBHZDB6cklSU3gyX19uNDJ1VV95UkM2MnoxLVE3d2dnWGlwZXZtcXBrS21IOExRRUY1Qm8xcUJRNWpCLS1DSHpGc3JlRDQ2VEFMd2JjYjJPTGh3NGxkOXBQR2hpWnhDWkx3SVU2UjB1djdtZkxoeWg5SkhRRHRaeVVFSDZTeXkyeFRQRm5kV2Roc2haOVQyQUEtVVpPTFRUbGN0bm1XNTRQeVlpX29YT0hPVnJDYllGczQwYk1tSHF4Ny1XRFdoT1A3dVJxdzhOM0l1QnFOVW9BWVc2RXp4cmNGeEFhUXpzZWxnWnRyQ3N2UVBjQ3MtUHV1VDdRVmtBNUZoZTd2RFM3dUxkNDVWaUNUVWtxMTg3ZFFlc04zRmJtNVFmLUVGYjFXOFgyaldVVTYwWmUxOUVCQ3hiNmY0NlpJTWRuSnB6MlI4MHpyZmYtaGJ2ZkdvYUZ2TklQWUxEZWRyNVdKcXY5MTd4UlZ0UFUzc2VhdThYcEltYkFCQXJQM01sWUJ1cEkweXpJOFRFZmpnSWx1NGFjdkM4djJkdXdVZnRKOHk5Wl9NUVljOEJtbEZiS3NaS05pbTU4ZmpkSVdocE9FOUdPS0g0cjJJRjBJcGhIZUhXQWFXNGVSeTdidmd5Q3pMV0d6aXh3ZmU4WVp5akhCeldpOW9sTE1aX2Nib2JOUkxWdmJkazYtRk5pWGtWN2ZqdkNKUmFoZkpCb0xJWGthLWlwakNBMXFlU3o4aTVjZC00T0E1Q3drUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T03:28+08:00",
+          "atNote": "Mon, 21 Dec 2026 11:47:44 GMT",
+          "text": "뤼튼테크놀로지스의 범용 생성형 AI 서비스 '뤼튼' (뤼튼 제공) - 전자신문（전자신문）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxNaHAzUWFxY3Bld3E5RVlKMTlPVF91TlBJZVBmcjBLVmR3NS1nMFEtNUFHS0oybWIxLWRoWG5wM2JRODlDb1QtaWk1QUFtR2RkWWVKa1ZrVUVSYkpWaVZoMU5oNC1KTDFSX1BPS3VfZXVWUlhVYkg5RjU1MG1GV3dfYXhpU3R4RkhtWFN6S1dWVzV2VS1zV3YxdFdjTFByTTh3WHMyQkpvRVRZUlJlZXFLckhZMXJxNkN1a042UjVmM19uLWs3MkV2REtOSkYtWVJhc29NRHRHSkNnMmNaRnZzWFZPb1J6NzliQnhzSjU2M2R0S2poak5rUXFqY3liUTlZcS1IZW0wNmdRWWtYVUdERWdvWE9CSmN0VlJaYVdjU2xRcUZJekdLR1FjY21rckRfWXJWZzc3ZHJYUjJDNmZzU0hXcE1ZWE5QaTg2dWRmM1QxSG5XMzM1N2NubTR4bVNfTzZldVIyLXBDbHctLVhxbXZ3YzhUMFBZT1hQcFJCMDhjZS1Jd1RrTFNacFFieDJ2Y211bzBsZjd5bnNONkFYNFhMM1pXUnc5aW5wSk5FanRqOXZoNHBDVEw1clJ1a24wODk4cTlVc2xJWnB3YjBoeTZNYzdOczZJUjNRWEN3NTl2ZUpuenl5REdORzJkWGk4VmhBUGNzWXFwZTltOUxrNXNpVGM1S3lzYmx3SkVQeTFfZzdNVTFFeGpRRW1oRG1LR2hKajFfTGtldFVEZ1lncUd3eW9odExMamNmcUdMSE5SUWRMSUtrNXAwR28xbHFldmFGYndWSWtOVHJQU3RycGdJMHRvekU2ak03MmJJVkIxWkduLTJDdmEtRFJHU2xhT3owV3VJVEZFTkpGVHJCYlRHVG5VRDI2eDlVRk9SNUFldmlxTHVybWQwdHctem5ERTVkRWE1aEdLSkFMQ0E0MU5aRE9HSjhBN1J2N3MtdldSb2FXbzV1V2t0MkNDUEVJMDM0NHg0QXFpcWJNT2tkMmdDNUMtd2d2ZHhYemJZbDVwZms2YVIwZG9YS1NxbHBnVDlHT1RSRTRhVlZaZUpZcm9vbDdPVHBmTm13aU5aSm5sUQ?oc=5"
             }
           ]
         }
