@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-22T03:52+08:00",
-    "lastChecked": "2026-12-22T03:52+08:00",
+    "lastUpdated": "2026-12-22T12:52+08:00",
+    "lastChecked": "2026-12-22T12:52+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-22T03:52+08:00",
+    "checkedAt": "2026-12-22T12:52+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-22T12:52+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-22T03:52+08:00",
       "text": "第 #5/#0 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-09T05:18+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-08T17:00+08:00",
-      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -945,6 +945,30 @@
             {
               "label": "Dakota News Now",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmQtd3BtOHlpZ2FJcFREd28xemFMcUdWdko2Y0JyUm5yUjFCeXNxQVIwTEczVE0yb3pvaTNTQnhmSGUtNnBvSENJQkxZenVjQTM2U1VfdzNyLTNPZTZvVnhBZGxzT3FxdkloQlBNbVhIMlVuQmtZMFpwN2Ziek5lTXU1UnVBeFA2MDRFNGdUT21NTk56a1dDVjZOdGdNdmVLdC14c1JHMjI3ZllkdVBTMA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-22T12:52+08:00",
+          "atNote": "Mon, 21 Dec 2026 22:32:00 GMT",
+          "text": "Character.ai Sale Exposes Bankruptcy Code’s Limits in Addressing AI Privacy - WSJ（WSJ）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkR3RWZBNzNCOW81bGFLQjBVaDZqTTNFeGQ1Y21zVk5qT3NwbDdZMnhYQTI5UE1uZXcxR2dCcFRaU0hXZTNQeHlWb2dsRjFWZVF5SktFTGs2Q2FZZFdSWDBCUjZBMlFybUFHb2hUYTBaNFdGQks3LTk0OUgwZW1sZDVQVTVUd3dBUGFBZEQ0QjJyYnJfbWNSZmxPZC1SV0dfRkltYUV6MllCLTdXSzNtSUp3X2NsTTR5WGc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-22T12:52+08:00",
+          "atNote": "Tue, 22 Dec 2026 00:14:06 GMT",
+          "text": "A.G. & Bipartisan Coalition Reach Agreement On Character.AI Privacy And Safety Protections - WHKY（WHKY）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WHKY",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM05fOG5RWlFGQ2xvcHJ4Z3BDR29acEdzNzdFQ0EteTZzeU5qem1zaUhqTkhZYS0xTmtZVEtHeTFUZ01WN1MwOUYwY0M4eDh4ZEN4NUwyRE9XUDJ5Q2kwVVloZnNQaWVEN2daTlhqaTNPTlZLOE5kOEhxb0RaLVRIczFieTBwQzlfYTFEdWVpbEFadi1ncW9OcG9Xd3R5RTJTb1lZNU1kOHM?oc=5"
             }
           ]
         }
@@ -1703,6 +1727,18 @@
               "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OT1l3MlgyaTd6VnpkSm91dVllSUZYRXNvajNHRjVHdS1VYjBDN0JqSi11VDZSdmlyQlpHZXBrNVhGTlpPS2I2VHBZYUtMWUVqN0tfdjQtSHZIU3d1bTJEU1BCSFQ2cVNuYjAxSXNEYXRrM1J6cy1IT2c2NA?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-22T12:52+08:00",
+          "atNote": "Tue, 22 Dec 2026 02:33:00 GMT",
+          "text": "AG Jeff Jackson says he reached privacy agreement with company acquiring Character. AI - WITN（WITN）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WITN",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0NvanplODBFaDZxSzBfWlJFMGxEYndLT0FWcEFqUjVPZ2YxZWMyc1BNaTNBalF3ZjhwLWplZEhJNVlLM29CZmduR1prOXZXU2RHTjNFb0daNzZkcUpXRF94c1dUSkg1Mmh5OUx1LU0tREEyWlVrVjRMVlZoN3BZbE4yX2c2Ymo5SzhydTlpUXQtbU9uenhNX1ZrSkZMYXNiZHUtbGRUV21RblY2RmY0NlhHV2F0R3NXMnc?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2343,6 +2379,30 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjVOZ1FnVkxvMEdMM3RrYXdVZjR1bzlTRERJN1FWRk1ZT2lZMGRCWURaTnJPOXlpOC1obDRnSHlHajFPclp2WENJUjhUTEhFVzNIZUl5ZmFlM1FpSnZVYVlJVnQxTkxKeG5YU2xVa1VteWFjRXJkdm5JVzVNaFFqY09lVklTdzVxQ3pkTkx3?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-22T12:52+08:00",
+          "atNote": "Mon, 21 Dec 2026 20:30:00 GMT",
+          "text": "AG Jackley secures privacy protections in Character.AI sale - KFYR-TV（KFYR-TV）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KFYR-TV",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWRucjFtaFQybzFmOHlHVFRUWE9BUERXbU1FWkMweTd0RUFVWGNfRHNzb0RGTnFuRS1OZHEtX3FRcHFsQ0ozUTJCNEZ1MnE1VXJxVHJBdjBqZkkzZGtNTWk3RnNHdHktVks4bkxnclJaTzllRDBkMmQ5ek9uN0F3VHJvdmFVY1FKRDM2UkZsWlh1ay1h0gGoAUFVX3lxTE1TZ0NZMFExQUJSN19xNS1Ta0tPUnN2ZDk2SDFqNk9ZOF9xSXMwRVNXYmhCYnZBcGt0SzBFSkNCMkl3UlUxR2QzOUgzOXNKcW53SDk2QVlSek8zUnBoT0I3MEtiSTNUT3BYMFVpUldtRjAwemRnVklEdEs1MW1YODdaVlRCbFp4S2NLSXdMUHNfX3h1dE4wa3FYOHR4UkdtOVlLVF9IbXNkMQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-22T12:52+08:00",
+          "atNote": "Mon, 21 Dec 2026 21:41:25 GMT",
+          "text": "Character.AI's buyer gets the chats but can't read them without asking - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQllrRERFaEJxYVE1ZFQtMFZWQU5BRjRNbWZHYWtoMF9mcFJmdXlqLUNCbmpVUzZ1UmRWRXBlUEdhMjZFNzlEa1h3ZXMtQWdULXFHdWlXc3prOXZVbHl6d3Npbmg0aEpObEVmeFBsZUdJRDhydm1LUVZQOFNPT2F3TkJkNDJPOWwwSW04RWVjZw?oc=5"
             }
           ]
         }
