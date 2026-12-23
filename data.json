@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-23T12:00+08:00",
-    "lastChecked": "2026-12-23T12:00+08:00",
+    "lastUpdated": "2026-12-23T19:22+08:00",
+    "lastChecked": "2026-12-23T19:22+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-23T12:00+08:00",
+    "checkedAt": "2026-12-23T19:22+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-23T19:22+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-23T12:00+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-11T13:46+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-10T20:03+08:00",
-      "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1829,6 +1829,30 @@
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12MDRjMU0zdkdabnp2WmR6dHhTUGtWZFQyOG9IekktUkxEOHVpLTlxbWZnZDVseEpnWU9uUEg5MTFLSklPRnVSYThYMFRvR3I5b0xTdjdQVFpDbXc?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-23T19:22+08:00",
+          "atNote": "Wed, 23 Dec 2026 03:45:00 GMT",
+          "text": "作って話せる、あなただけのAIパートナー 音声型AIコンパニオンアプリ「amakuchi(アマクチ)」提供開始 - Newscast.jp（Newscast.jp）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Newscast.jp",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Q1B6U0Q0SVFzNnhZZnYzRjBLaWpLX0dWRnhjQzVEblJvald4SUM4THg5MTVhUEJlekM4SjlWWTVoS0xFb0F4TzN6X1l2ZDg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T19:22+08:00",
+          "atNote": "Wed, 23 Dec 2026 03:33:00 GMT",
+          "text": "電ファミニコゲーマーの記事に「コメント」機能を実装。ただし、書き込めるのはAIキャラクターだけ！ - 電ファミニコゲーマー（電ファミニコゲーマー）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "電ファミニコゲーマー",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVzFVdUwyTWlvMkdLQzJRbnNfYXdQUmJjSzVCU1Ayc0NBRVNObXdjM0JpYWdjNTB6YWh3TWh1SXRYV19ScFoyU3FxVXdyeXJmaXg4UWJPaVM?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2013,6 +2037,42 @@
             {
               "label": "전자신문",
               "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxNaHAzUWFxY3Bld3E5RVlKMTlPVF91TlBJZVBmcjBLVmR3NS1nMFEtNUFHS0oybWIxLWRoWG5wM2JRODlDb1QtaWk1QUFtR2RkWWVKa1ZrVUVSYkpWaVZoMU5oNC1KTDFSX1BPS3VfZXVWUlhVYkg5RjU1MG1GV3dfYXhpU3R4RkhtWFN6S1dWVzV2VS1zV3YxdFdjTFByTTh3WHMyQkpvRVRZUlJlZXFLckhZMXJxNkN1a042UjVmM19uLWs3MkV2REtOSkYtWVJhc29NRHRHSkNnMmNaRnZzWFZPb1J6NzliQnhzSjU2M2R0S2poak5rUXFqY3liUTlZcS1IZW0wNmdRWWtYVUdERWdvWE9CSmN0VlJaYVdjU2xRcUZJekdLR1FjY21rckRfWXJWZzc3ZHJYUjJDNmZzU0hXcE1ZWE5QaTg2dWRmM1QxSG5XMzM1N2NubTR4bVNfTzZldVIyLXBDbHctLVhxbXZ3YzhUMFBZT1hQcFJCMDhjZS1Jd1RrTFNacFFieDJ2Y211bzBsZjd5bnNONkFYNFhMM1pXUnc5aW5wSk5FanRqOXZoNHBDVEw1clJ1a24wODk4cTlVc2xJWnB3YjBoeTZNYzdOczZJUjNRWEN3NTl2ZUpuenl5REdORzJkWGk4VmhBUGNzWXFwZTltOUxrNXNpVGM1S3lzYmx3SkVQeTFfZzdNVTFFeGpRRW1oRG1LR2hKajFfTGtldFVEZ1lncUd3eW9odExMamNmcUdMSE5SUWRMSUtrNXAwR28xbHFldmFGYndWSWtOVHJQU3RycGdJMHRvekU2ak03MmJJVkIxWkduLTJDdmEtRFJHU2xhT3owV3VJVEZFTkpGVHJCYlRHVG5VRDI2eDlVRk9SNUFldmlxTHVybWQwdHctem5ERTVkRWE1aEdLSkFMQ0E0MU5aRE9HSjhBN1J2N3MtdldSb2FXbzV1V2t0MkNDUEVJMDM0NHg0QXFpcWJNT2tkMmdDNUMtd2d2ZHhYemJZbDVwZms2YVIwZG9YS1NxbHBnVDlHT1RSRTRhVlZaZUpZcm9vbDdPVHBmTm13aU5aSm5sUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T19:22+08:00",
+          "atNote": "Wed, 23 Dec 2026 08:57:39 GMT",
+          "text": "[단독] 뤼튼 공동창업 멤버 김태호, 회사 떠났다 - 서울경제（서울경제）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81aWFBR2Vvdnl5Z25jV2tCdWk3SDg4Ny1pZkNYeFB0N0IyR2xJeTVYNEhUYVFxa0RiOGt1R25SMFJyLXF6REhKbTN2UlVTaE9HQUHSAVNBVV95cUxQQUF2RGFKNFBGeE9JVkJhc0YwV3FoWnB3QVlYQTVfSzlrdFVmREc1LVllVW05ZXl2MDdfMndhTE16cmk5ajBuRmhFdW9yTXpQdFRIZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T19:22+08:00",
+          "atNote": "Wed, 23 Dec 2026 08:42:54 GMT",
+          "text": "뤼튼 크랙, 여성향 AI 작품 저작권 매입…대화 1회당 10원 - AI 매터스（AI 매터스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI 매터스",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yY2V6UDIxRGFUREpxejNzN2wxWk4wR09YV2tIREM5YnZneGxPZk5FQThvZEI2T1BfZTR1c1NqUGl3N2xZVElPZnBIRGNDRWhCSGRhSg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T19:22+08:00",
+          "atNote": "Tue, 22 Dec 2026 20:07:45 GMT",
+          "text": "뤼튼테크놀로지스, 기업공개 준비 속 공동창업자 퇴사 - Traders Union（Traders Union）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMldZWWk1aGpyWGVuMXZ5UkN5WDlmZGgtZ3ROTjRKbWI4dzduMmpuN3dVaHhTa0JKM2YyNmxydFBVLWlTOHJFbHl3LXU2VFNha2JfNVV2TERMMTViYzB3LXB3NzBWRHhwU3BxQThKV01lTmdFMlZZRGd5endsaUJGSVhWdkE3eUlvUl80ZUJuUll0T01mdUtYNQ?oc=5"
             }
           ]
         }
