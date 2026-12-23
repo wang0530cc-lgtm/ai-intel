@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-23T03:28+08:00",
-    "lastChecked": "2026-12-23T03:28+08:00",
+    "lastUpdated": "2026-12-23T12:00+08:00",
+    "lastChecked": "2026-12-23T12:00+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-23T03:28+08:00",
+    "checkedAt": "2026-12-23T12:00+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-23T12:00+08:00",
+      "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-23T03:28+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-10T20:03+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-10T07:41+08:00",
-      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "friend-tolan-prelulu-tea-team",
+      "title": "Friend Rebuilds AI Companion and Plans Pendant Relaunch - Unite.AI",
+      "category": "团队应对",
+      "importance": "重点",
+      "line": "组织",
+      "product": "Friend / Tolan / Prelulu / Teasa",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Friend / Tolan / Prelulu / Teasa 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "团队应对",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-23T12:00+08:00",
+          "atNote": "Tue, 22 Dec 2026 21:36:01 GMT",
+          "text": "Friend Rebuilds AI Companion and Plans Pendant Relaunch - Unite.AI（Unite.AI）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Unite.AI",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS3VIZ0wtdktoMkJmRnAxUEE3UXlIWVNCVWFuNlZFMjlzRXRTQjd2MVlCSkIzSHVoclIzN29pMlBnMU1GYlUzQkxPb2p5cWhSRUphM1QtQ0hLdGFhQkY2MTlfTE1abXliOWw3aFVNdXFOTlNsQVh4M1JuYkhkRkFJT1Vabw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ai-capital",
       "title": "SmilePlanet Unveils ROCCO Series of AI Companion Devices for Adults Bringing a Human-Centered Approach to Responsible AI - Newswire",
@@ -969,6 +999,30 @@
             {
               "label": "WHKY",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM05fOG5RWlFGQ2xvcHJ4Z3BDR29acEdzNzdFQ0EteTZzeU5qem1zaUhqTkhZYS0xTmtZVEtHeTFUZ01WN1MwOUYwY0M4eDh4ZEN4NUwyRE9XUDJ5Q2kwVVloZnNQaWVEN2daTlhqaTNPTlZLOE5kOEhxb0RaLVRIczFieTBwQzlfYTFEdWVpbEFadi1ncW9OcG9Xd3R5RTJTb1lZNU1kOHM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T12:00+08:00",
+          "atNote": "Tue, 22 Dec 2026 17:34:38 GMT",
+          "text": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale - Idaho Office of Attorney General (.gov)（Idaho Office of Attorney General (.gov)）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Idaho Office of Attorney General (.gov)",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEtRX3RwVUxFQW9QSHo4Y2E5ZElnU3pEQTEzM3IyR3NwNE1ZOHE1RF9hUU9rNEpNNm9BeUY1aC1WS1YyRjNiR2JlUlJOdzkwaER2TzZKbS1zbUtIRGtjVHotNlhZZ2ZKN29jejRZNFRHcHlmekZNUDdrQVVwQkhPSlV0T3l5SV9ZOWdnakhOSldmcVAwQXhaRjJaWXpqWktKUjZsT2VERUwwUXNMUUxkNTBaeXdvbENldVhZM1FhcW9FcHJGUXc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T12:00+08:00",
+          "atNote": "Tue, 22 Dec 2026 18:29:44 GMT",
+          "text": "Attorneys general secure privacy terms in Character.AI sale - Minnesota Lawyer（Minnesota Lawyer）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Minnesota Lawyer",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXU2aGluVzRJUWdRZ1ZvWVdtT1hhLXh5TU5hYjZqNTk2Zl9JcFRYYmgyd1d5cFhBbTdlMHFJVl9hQ1RvNWVmRmN1Zk45ZXRKbHhRbGc0MUw3VmcxMlFWNVQ3SzBycDFGV3h6WW5Qa1lkZkEzb0J5S1F6aWFGTGtlYk53QWRMV0stZlY0UXpiOWdWRnVTSGpsM3NUVjI5eGVBM2xlbnh0MTg4NnRtYkE?oc=5"
             }
           ]
         }
@@ -2475,6 +2529,30 @@
             {
               "label": "WSJ",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhSVTh4amxJY19ud1djaHdaV0lsZGFhbzh6STRHQV9XNFRPQ25wQ0JoM29ZS21FeVl2aXlRM0ZkdkRXVGlQWXh4M0UwU0tFUGNtWkRvb254QTA4alRrTkpTMUpiQkV5ZVMzWnRkdGctdWliOG9EWVl2YXdpS0xLTnJDdXl3LVM1aDhaeTZ5bjlleThPb0xvRENIakxHMjF1MmJ1OTBn?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T12:00+08:00",
+          "atNote": "Tue, 22 Dec 2026 23:41:00 GMT",
+          "text": "Idaho AG helps secure data privacy in character AI - KTVB（KTVB）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "KTVB",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTU1RVU9sTVA4ZUt0YnRHVUJXSS11RlRXWUxnYTZxUzBUYzJnM0RZUzNXVVdiUFFRWDc4WllUWmJNT082MlpFTW9VUkgwZzMza3NiN0hnNjNOVkdLQmx1QU9zbWFybkRIclFIMXhsMlBWNlVFVEJZeU9ydVNwZEZxcV9YRy1zc244M0JBTVRiTnNNaTIzZGJScl81dlZQZDA3RXdyWTc2QXZWQnJBMS1ua2c3VXMtMjBUTFk5emJVdkwwNkszMUlKVg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-23T12:00+08:00",
+          "atNote": "Tue, 22 Dec 2026 22:51:42 GMT",
+          "text": "Character.AI Buyer Agrees Not to Take Kids' Private Chats in Deal With NY AG Letitia James - Bushwick Daily（Bushwick Daily）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bushwick Daily",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamUtd3QtaExGMEttZVVXQ0lfeUItQVdTOHU3M1pfV0dDMDJsSENGc2NkUFFSV2ZGRmMybGVYaklFYjBoR0FIN3RkOW1GVlVfbHpPdElPWWVvZWUxR3g2d0N5RFl5OXdyUDlMU3ZTUTNNSXNQZWZQWW1YVk1RSGhiTmlmbC1OTWMxVktTUUpVaVZRTDl6MUh1azBfbm9rWWVONkJtbkROZVBTdGg0ZWJsdzJWZ0ZFTllBVTd6TzJVWUpsQm1WT1loUg?oc=5"
             }
           ]
         }
