@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-23T19:22+08:00",
-    "lastChecked": "2026-12-23T19:22+08:00",
+    "lastUpdated": "2026-12-24T02:01+08:00",
+    "lastChecked": "2026-12-24T02:01+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-23T19:22+08:00",
+    "checkedAt": "2026-12-24T02:01+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-24T02:01+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-23T19:22+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-12T06:28+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-11T13:46+08:00",
-      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -2261,6 +2261,18 @@
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RHJvVU9CQ3c2UUx1NjN6M2h6LXFrOElRSVQ4QnR5X0p5S21EWjYtQVRuY2FtSnNYYXRtVUdGMm9ETWluVGVIMGw5Y1lnRm9SelEtalV3?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-24T02:01+08:00",
+          "atNote": "Wed, 23 Dec 2026 17:55:44 GMT",
+          "text": "Friend Turns AI Companion Into $999-per Month Assistant - PYMNTS.com（PYMNTS.com）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PYMNTS.com",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0ctb3pDU1N2cEhuNVFZaVNRUUh5cUxBU1FTTU1mVmd5X2tNYXZORnhjaW5jRHZJUVlaZUo2STVCMTZnR0t2Y0ZBUXc2RlhTNUFmLUtIVUJpVTFYYzhTWnhobVJiSnFBQ1NqMjJiZW4zZGoxWDV2eEc2ZW5Bc1o5UkhwazJRZWwzdkJJbnBSUDJ4VDZGa3NWVGMyV28yTEtvZ0RHeng4RWY5YTJETTBSaVNXaUg1a2RxUGxj?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2613,6 +2625,30 @@
             {
               "label": "Bushwick Daily",
               "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamUtd3QtaExGMEttZVVXQ0lfeUItQVdTOHU3M1pfV0dDMDJsSENGc2NkUFFSV2ZGRmMybGVYaklFYjBoR0FIN3RkOW1GVlVfbHpPdElPWWVvZWUxR3g2d0N5RFl5OXdyUDlMU3ZTUTNNSXNQZWZQWW1YVk1RSGhiTmlmbC1OTWMxVktTUUpVaVZRTDl6MUh1azBfbm9rWWVONkJtbkROZVBTdGg0ZWJsdzJWZ0ZFTllBVTd6TzJVWUpsQm1WT1loUg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T02:01+08:00",
+          "atNote": "Wed, 23 Dec 2026 12:29:22 GMT",
+          "text": "a16z Funded Character.AI, xAI and Nudify Apps, TTP Report Says - AI Weekly（AI Weekly）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI Weekly",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnB1YVRTclR2Y0phUXNPZ2lJNHQ0N0Y5OE40NWpTZmdaX2pDelVaMlR5NS1hbWczLV9IYlJ1c1hiNlhfSFVQUEhGRnQ3Z1RES0Z3ejBsaHRxcjZEeVJsTXFQRXhWbG54RW5aQXBYTEpBTXB1YXczSFk4N2ozWG5wbHFXOG4zbmZlVGpya2U2NA?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T02:01+08:00",
+          "atNote": "Wed, 23 Dec 2026 15:36:35 GMT",
+          "text": "Judge clears Character.AI's $24.7m sale, with 51 chaperones for the chats - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVhaVjA5b0Mzb2xkU2xHXzdQNElSY1lZeWVTY1V5cUtUYjg5YTBwUWMySWhJb0o2cUR1bHBpdmtSVVotUC1LT0YzZFh1YmNYcDZfTTNtZEZpcXFreUxwQm1NenBtRzFwQUoxQ0ptUHBMa284Um81Y0lYZWlmNmUwNi1ZNmpOS29jQWJGTmxXS0gyUQ?oc=5"
             }
           ]
         }
