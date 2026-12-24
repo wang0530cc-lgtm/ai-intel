@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-24T12:07+08:00",
-    "lastChecked": "2026-12-24T12:07+08:00",
+    "lastUpdated": "2026-12-24T19:23+08:00",
+    "lastChecked": "2026-12-24T19:23+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-24T12:07+08:00",
+    "checkedAt": "2026-12-24T19:23+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-24T19:23+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-24T12:07+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-13T13:04+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-12T20:58+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1865,6 +1865,42 @@
               "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVVOZ3hxN1ZGbkZ1RmZZcldWdWR0UmxfaDBTeWttR3Fzc212Ri1sRTBBZ0hMdGVFOTc5SGVSakdNVzdsOXR4Q0tqZ0xfMTNUOHVGcWd3MS03dFlIcWhvZjNXR2VNbkpXaUxKVVZ6c3B5NGtSSXQ0TmtzN2JxX1Bxag?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-24T19:23+08:00",
+          "atNote": "Tue, 22 Dec 2026 12:14:03 GMT",
+          "text": "피클 7300만달러, 국내선 '초고속' 세계선 '출발선' - Daum（Daum）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Daum",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15NklBWEZhUElPSlowMFE3clBNcU9Kb0xCaDVfd2dtRzA1REdJSG5zRUtYWml3UWE5VVVlSGpSY1hHWGRfaEE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T19:23+08:00",
+          "atNote": "Wed, 23 Dec 2026 23:23:13 GMT",
+          "text": "AIコンパニオンアプリ「amakuchi(アマクチ)」｜自分で作る3Dの相手と声で会話 - ライブドアニュース（ライブドアニュース）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "ライブドアニュース",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OS25qUUFFcFl5UEk1NzBRNGpCd3llNEhXMVJxVWJ3QUJNRXlzb1FhVV9EdDlJQmg2Nm9WaFRZUTZUcGE2ZV80Y2ZqX0E4Zi05Mzg4SDBJa3RySFdya1Yw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T19:23+08:00",
+          "atNote": "Wed, 23 Dec 2026 02:38:35 GMT",
+          "text": "AIキャラクターが彩る、生成AIクリエイター向けの展示即売会「AIキャラクターフェスティバル Vol.2」の出展募集を開始 - 朝日新聞（朝日新聞）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "朝日新聞",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QRklDclFuaXJ2cnZNN1JBQnIzOUlLZWVuQzlyYlFNVjFDYkcydWxERC1uVVdFd25tQy1Bazdhb2VlUWIxeFY0TzdINS1HRXY3Z1o0bUxSamE1Qkk?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2085,6 +2121,30 @@
             {
               "label": "Traders Union",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMldZWWk1aGpyWGVuMXZ5UkN5WDlmZGgtZ3ROTjRKbWI4dzduMmpuN3dVaHhTa0JKM2YyNmxydFBVLWlTOHJFbHl3LXU2VFNha2JfNVV2TERMMTViYzB3LXB3NzBWRHhwU3BxQThKV01lTmdFMlZZRGd5endsaUJGSVhWdkE3eUlvUl80ZUJuUll0T01mdUtYNQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T19:23+08:00",
+          "atNote": "Thu, 24 Dec 2026 02:33:00 GMT",
+          "text": "'몸값 1조' 뤼튼에 국회까지 나섰다…'출산 형벌' 뭐길래 - SBS Biz（SBS Biz）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "SBS Biz",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VdFJudzZmaERhNzdlaFdoQlJMVHRLVUJCdndMT1pDNDVBSGF5Wk96UUNjcmZaZXB4MmRDazltUmdHYWV1WWtzVFZkZFRKb285Nldn0gFYQVVfeXFMUEJ4enhsUXlLTF9rd0NRWDRwR0lRdERoM0FJaG04UFVSaGN0U1JRT1Jfd2JmTThJQUVYTHdvNktBc0JDbjNZMlV3T3ZKTWVacFlSSl9uR2UtSg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T19:23+08:00",
+          "atNote": "Thu, 24 Dec 2026 05:40:15 GMT",
+          "text": "'몸값 1조' 뤼튼에 국회까지 나섰다…'출산 형벌' 뭐길래 - 서플 뉴스（서플 뉴스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "서플 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVWZLV29lRUlIQTNYMTN2WHhPU3NLRXFyQlRtczdxNW85aHFKNFN2QkR2bnBxOWN5OWJPRHJfVHNFOHJlajF3Y0FRNDI2WG42S2dhdFdlN3o5eVMz?oc=5"
             }
           ]
         }
