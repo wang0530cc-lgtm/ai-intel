@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-24T19:23+08:00",
-    "lastChecked": "2026-12-24T19:23+08:00",
+    "lastUpdated": "2026-12-25T01:51+08:00",
+    "lastChecked": "2026-12-25T01:51+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-24T19:23+08:00",
+    "checkedAt": "2026-12-25T01:51+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-25T01:51+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-24T19:23+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-14T03:51+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-13T13:04+08:00",
-      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -531,6 +531,18 @@
             {
               "label": "Property Portal Watch",
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUZNRmVibWFUdHlNek5HM3VrbC1vd3czRElhSl9uMUhsNEk0N2ZPTW0zWlhrbDdxWnJ3eFkwdk9NdFNFNWs4a21MYThzWVZPWVU0NDlMZkxMZUFMT08zWUxETFp2RHZzMlhGX2pBTE15LVlwT1BST0szZmVZcTY4TUFHOU1STkxKZ3Q4MU93OHlNRUVz?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-25T01:51+08:00",
+          "atNote": "Thu, 24 Dec 2026 12:09:02 GMT",
+          "text": "WhalesBot Launches AI Companion Robot Pubbo for Children - USA Today（USA Today）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "USA Today",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeF9NZkluZ2Zjc0RPbDMyOUtOMFFBWUtVYTNtUl9scGk5WFRKTFRraFpVUjlWWmZLWTBpalRQUmNjZWt1Q2NPMy1FUm1ka2d0YktibllkX2Vma1VGem96cGFSaEs3S0RuMWV5VUVUZ3VHSHRHb3AyTExVb0duMm05NXF1NnNzRC05TTIzdTNORmxNMlFsWnhoQ0F3d1dwZTJqZjRVWllqaGVGRk5f?oc=5"
             }
           ]
         }
@@ -2721,6 +2733,18 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVhaVjA5b0Mzb2xkU2xHXzdQNElSY1lZeWVTY1V5cUtUYjg5YTBwUWMySWhJb0o2cUR1bHBpdmtSVVotUC1LT0YzZFh1YmNYcDZfTTNtZEZpcXFreUxwQm1NenBtRzFwQUoxQ0ptUHBMa284Um81Y0lYZWlmNmUwNi1ZNmpOS29jQWJGTmxXS0gyUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-25T01:51+08:00",
+          "atNote": "Thu, 24 Dec 2026 09:05:23 GMT",
+          "text": "The agreement sets new rules for transferring Character.AI users’ chats and data - CTPost（CTPost）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "CTPost",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXZwZllmdlRVWk0zenBZbkhrRzJxdjlpN015V21Xdmg5bXdpdWw4WGVLN2FRRnBUMEM2ZWpJQ01LTGdEcnk1YVotQ3NTTFR5aFg4dGRERnNMVHdsbjFkQzNEcXJDSkllcGJpNFBuOTNCejN6enlyWUZEWU9QX3JPSzByeFplRDVQOXFwdFlfdjBwT2xKV2YwWko2aUZOQk9OVUNlUUV3?oc=5"
             }
           ]
         }
