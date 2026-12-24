@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-24T02:01+08:00",
-    "lastChecked": "2026-12-24T02:01+08:00",
+    "lastUpdated": "2026-12-24T12:07+08:00",
+    "lastChecked": "2026-12-24T12:07+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-24T02:01+08:00",
+    "checkedAt": "2026-12-24T12:07+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-24T12:07+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-24T02:01+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-12T20:58+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-12T06:28+08:00",
-      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1851,6 +1851,18 @@
             {
               "label": "電ファミニコゲーマー",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aVzFVdUwyTWlvMkdLQzJRbnNfYXdQUmJjSzVCU1Ayc0NBRVNObXdjM0JpYWdjNTB6YWh3TWh1SXRYV19ScFoyU3FxVXdyeXJmaXg4UWJPaVM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-24T12:07+08:00",
+          "atNote": "Wed, 23 Dec 2026 17:17:49 GMT",
+          "text": "Samsung Promises an AI Companion for CES 2027, but Ballie Makes Me Skeptical - Android Headlines（Android Headlines）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Android Headlines",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVVOZ3hxN1ZGbkZ1RmZZcldWdWR0UmxfaDBTeWttR3Fzc212Ri1sRTBBZ0hMdGVFOTc5SGVSakdNVzdsOXR4Q0tqZ0xfMTNUOHVGcWd3MS03dFlIcWhvZjNXR2VNbkpXaUxKVVZ6c3B5NGtSSXQ0TmtzN2JxX1Bxag?oc=5"
             }
           ]
         }
