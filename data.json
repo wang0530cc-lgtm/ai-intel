@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-25T01:51+08:00",
-    "lastChecked": "2026-12-25T01:51+08:00",
+    "lastUpdated": "2026-12-25T11:52+08:00",
+    "lastChecked": "2026-12-25T11:52+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-25T01:51+08:00",
+    "checkedAt": "2026-12-25T11:52+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-25T11:52+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-25T01:51+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-14T19:34+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-14T03:51+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1035,6 +1035,30 @@
             {
               "label": "Minnesota Lawyer",
               "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXU2aGluVzRJUWdRZ1ZvWVdtT1hhLXh5TU5hYjZqNTk2Zl9JcFRYYmgyd1d5cFhBbTdlMHFJVl9hQ1RvNWVmRmN1Zk45ZXRKbHhRbGc0MUw3VmcxMlFWNVQ3SzBycDFGV3h6WW5Qa1lkZkEzb0J5S1F6aWFGTGtlYk53QWRMV0stZlY0UXpiOWdWRnVTSGpsM3NUVjI5eGVBM2xlbnh0MTg4NnRtYkE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-25T11:52+08:00",
+          "atNote": "Thu, 24 Dec 2026 21:56:46 GMT",
+          "text": "Character.AI seeks a 75-day limit on injury claims, with minors exempt - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcndrMUpWNXFpUEk3SkIxaDJmb0V0TkxXMmF5RS1lNjd2VnJXX0hYXzQzVHF6ekphclV1dVpuR0laRDVvbmdBQzFzOE5PVXM0UmVPYzU1V2dsOUR0VXV3RlM4MkVDdkJpU1ZsTUgtVmN2ZjhEMWdJQlk2eEhwc3J0VmpsSTFwMU01aENVYjFZQmc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-25T11:52+08:00",
+          "atNote": "Wed, 23 Dec 2026 18:54:25 GMT",
+          "text": "USA: Character.AI bankruptcy sale approved following agreement with attorneys general addressing users’ privacy and children’s safety concerns - Business and Human Rights Centre（Business and Human Rights Centre）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Business and Human Rights Centre",
+              "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObWlzeXVSZEJuY3JuYk8xT3VlVHdsd2J5Q3RkYVgzSXNOU0g2Y25XOGpzYks1NHJZZUhXVlUxNmZySHBPa1g5MTMzUlJqVTlmWWd0Ui1fNGdzZXExcWN0LUpwMmJuQktEZ0RHaHBaVlVZanBmNjRKRmRMMXBrMkZ6cFNhd0dFQXVHVmZoeTE4eUN2bVlkY0hKMzlnTXZERGZGRmhtMWNvM05ud3oySm9xQUJOd3J4WERmTXhKSTFlT2kyakw2SVpjSTJHbmNTOERzMWE5SGt1MTFUOWc0Tm1kMFlWVEcyWFRxb1U3dWIzc3ZjZUFJNkMxc0s3SmlSTnI2ZG5WNUVMVjhvbG5kb3FCTWE3VWtiTlZMN3pn?oc=5"
             }
           ]
         }
