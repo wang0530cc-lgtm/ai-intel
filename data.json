@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-25T19:15+08:00",
-    "lastChecked": "2026-12-25T19:15+08:00",
+    "lastUpdated": "2026-12-26T01:48+08:00",
+    "lastChecked": "2026-12-26T01:48+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-25T19:15+08:00",
+    "checkedAt": "2026-12-26T01:48+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-26T01:48+08:00",
+      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-25T19:15+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -342,10 +346,6 @@
     },
     {
       "at": "2026-12-16T11:59+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-15T16:55+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
@@ -1937,6 +1937,42 @@
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QRklDclFuaXJ2cnZNN1JBQnIzOUlLZWVuQzlyYlFNVjFDYkcydWxERC1uVVdFd25tQy1Bazdhb2VlUWIxeFY0TzdINS1HRXY3Z1o0bUxSamE1Qkk?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-26T01:48+08:00",
+          "atNote": "Fri, 25 Dec 2026 06:19:50 GMT",
+          "text": "Google and Kaggle open sign-ups for an AI agent reality check - Digg（Digg）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Digg",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WTWNab01wdjlVRHlGYWpVbG5rOXhpUFo2VGdEcWx5QkZhNGxXUllDMDFZaFRCQ1ptSk5VSkl5NjREUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T01:48+08:00",
+          "atNote": "Wed, 23 Dec 2026 18:25:00 GMT",
+          "text": "[invalid] (THIS USER) - $0.0001998 - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyV3BlelY0b2F5ZHA3Qmd5dGNQUjdhc3pUU25Ub2hwaXRyNDRiaXRHSWZZOTl5TUZxOXF0MENKWDJjMS14WEpyVU1heWRaeWZvZzNYMEJlVnVBYkFCUjJzV3ozM3c?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T01:48+08:00",
+          "atNote": "Wed, 23 Dec 2026 18:08:51 GMT",
+          "text": "10 AI Friends and Companions Worth Chatting With in 2026 - Nerdbot（Nerdbot）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Nerdbot",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkprMzhFbFVmVGtzeXZZTFI3OXpqemdhTlRIR2VoWGRLTTJBR3lLa3VYVUdnMkZqTjh2Q0xralZicEU2ZGFLR1dIa3g4VEZ6eUgweVhSb1EyMzNpbGVwWks2N0xkYzIzbWtQRC1XcHduZ2Y1OXRCTzV4ZzlTcVN3eFBQM1hYMm9fQzZfY1RxRktSZw?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2325,6 +2361,18 @@
             {
               "label": "OrcaRouter",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtR1pUbXFveUh5TG5zcWNnVzktbmZnZlVuZWlHYjhhUnBWd3ZwWTdITUthb3k3bnAwQWxzd1JNLXR4TzNzTjNOdWFQX3E5MXR2RmNfMDZIQW8yY19JRks0X1ZtMGhBLVJvV0tydzQ1d3o5NWlvOWlvNg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T01:48+08:00",
+          "atNote": "Fri, 25 Dec 2026 12:16:20 GMT",
+          "text": "Grok AI Statistics (2026) – Users, Traffic & Market Share - DemandSage（DemandSage）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "DemandSage",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ocDRQb2tHbldTb0V6Q0h4aU0zd3lJSFJpVjNXX2o5OTY3bkxrS2FNTUFzYTVndTllRHRjVG9ITzl3aG4tNndTdDN0VTdoUmtkNHVEYml5cmhPZw?oc=5"
             }
           ]
         }
