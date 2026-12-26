@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-26T01:48+08:00",
-    "lastChecked": "2026-12-26T01:48+08:00",
+    "lastUpdated": "2026-12-26T11:50+08:00",
+    "lastChecked": "2026-12-26T11:50+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-26T01:48+08:00",
+    "checkedAt": "2026-12-26T11:50+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-26T11:50+08:00",
+      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-26T01:48+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-16T23:10+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-16T11:59+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1973,6 +1973,30 @@
               "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkprMzhFbFVmVGtzeXZZTFI3OXpqemdhTlRIR2VoWGRLTTJBR3lLa3VYVUdnMkZqTjh2Q0xralZicEU2ZGFLR1dIa3g4VEZ6eUgweVhSb1EyMzNpbGVwWks2N0xkYzIzbWtQRC1XcHduZ2Y1OXRCTzV4ZzlTcVN3eFBQM1hYMm9fQzZfY1RxRktSZw?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-26T11:50+08:00",
+          "atNote": "Fri, 25 Dec 2026 17:47:19 GMT",
+          "text": "Andreessen Horowitz funded makers of nudify apps, a watchdog says - The Next Web（The Next Web）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhPUWttQ0YxN0ZwcEVNUl91RXUzaDVvSEFZUjBmTmNZQ2ltU3pSTS1LXzIzQXEtX21DZVNUZWZzbmdmSUdfRmVaV1ZSUkNiZW9XQkRvWkFsalZJRVNaOFN2R21tZGlhbHVVRnFzZGRkRGVSQUl1cGJFVk9Ka2IzT0I5V2M5Z1Z4QXc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T11:50+08:00",
+          "atNote": "Fri, 25 Dec 2026 06:13:05 GMT",
+          "text": "Disney approved to license tech behind chatbot said to harm kids - The Malaysian Reserve（The Malaysian Reserve）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Malaysian Reserve",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelRJMlpTenFmc2lqR1g0UnJHMDVoVUEwT1ZqR2FKU3k1ckU3akY5M1dGTHZIeWU5Z3g3TFpsZ29zanpjYTVjbmhjTmpkdEp6dzBRSmxsRC1ZRGhaT1kwZzVXbk1iRHh2OERKaEQtTTZjZ2NpUXk4RWJjUGZHVENCYjFaMzlQcWFJTzM3cHJSRUotcmxsem9sdDNTTGEzaW9kR2l2VTdvYjBsZ0Fv?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2829,6 +2853,18 @@
             {
               "label": "Pasquale Pillitteri",
               "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS09XeDhUcFlDM2hYaGxkQjlEZm4yNDFobHQ2M1dIRWI2VGpuYVlTMlNmdmNIQWFMcU9tSzVHQ1VSMUVOZjA0UVZXRlJlek5lQUNLMHdKc0ZYNjNWakh1UWhrMFVpcEIyN0JLUzg0bUt4OWk1eE9PMWQxS3lJaEk4enRNdWlXUEtMb0w4dG55aw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T11:50+08:00",
+          "atNote": "Thu, 24 Dec 2026 09:05:17 GMT",
+          "text": "The agreement sets new rules for transferring Character.AI users’ chats and data - CT Insider（CT Insider）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "CT Insider",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRll0ZlJ0ZmYwRGx5d0tyUi1Scm5ocGNvcU8tcF9Ub0xSczRqYkozNVMtT1VQcDhNRDdtdXFpQzl2bUR5dC00SHZyVmt4dUs3TmlyUExteHJpcnAteWcwYi1kTktMeVYzc1F0Z191NThaUko1MG5la3lnSEpKT3Y4ekxqdHlFY1o3MGItb0lRY0dreElJRl9FOTREQ3ZOdl9zcFI0Q1F4Qy1Xdw?oc=5"
             }
           ]
         }
