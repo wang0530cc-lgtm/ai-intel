@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-26T11:50+08:00",
-    "lastChecked": "2026-12-26T11:50+08:00",
+    "lastUpdated": "2026-12-26T18:44+08:00",
+    "lastChecked": "2026-12-26T18:44+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-26T11:50+08:00",
+    "checkedAt": "2026-12-26T18:44+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-26T18:44+08:00",
+      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-26T11:50+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-17T06:39+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-16T23:10+08:00",
-      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1995,6 +1995,18 @@
             {
               "label": "The Malaysian Reserve",
               "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelRJMlpTenFmc2lqR1g0UnJHMDVoVUEwT1ZqR2FKU3k1ckU3akY5M1dGTHZIeWU5Z3g3TFpsZ29zanpjYTVjbmhjTmpkdEp6dzBRSmxsRC1ZRGhaT1kwZzVXbk1iRHh2OERKaEQtTTZjZ2NpUXk4RWJjUGZHVENCYjFaMzlQcWFJTzM3cHJSRUotcmxsem9sdDNTTGEzaW9kR2l2VTdvYjBsZ0Fv?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-26T18:44+08:00",
+          "atNote": "Thu, 24 Dec 2026 15:19:00 GMT",
+          "text": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’ - MarketWatch（MarketWatch）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYkhORWpfN0V6WWwweU5rc214SkU5LVRXWXUxdHBSSElQekwyT3ZSSU5FLXJlQXhfdVdQU1FYVjdONWxHcmg3MFFYTmdfRm1pMGhNZjBxdG5BRE9ORHJRbG9Gd01KVEFrd1VrSTZKeXNOMlBBUzhBOEw4NVdfa3hmenFQZlU1RjByWWZUWVRYVDk2Nm1PTU01OWsyc3NyUkhaUHVsMVdsRzJ4bVh3SDh3QVdQN3hxcWtqVVlONDUzaGdJMEZDNEE?oc=5"
             }
           ]
         }
