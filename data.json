@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-27T18:36+08:00",
-    "lastChecked": "2026-12-27T18:36+08:00",
+    "lastUpdated": "2026-12-28T01:05+08:00",
+    "lastChecked": "2026-12-28T01:05+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-27T18:36+08:00",
+    "checkedAt": "2026-12-28T01:05+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-28T01:05+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-27T18:36+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-18T00:57+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-17T18:42+08:00",
-      "text": "第 #4/#5 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -2115,6 +2115,54 @@
             {
               "label": "Howl.link",
               "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43clhWZ3pDd2M2bnZpMHh6a0JmY2ZZVW1wc0dfRlg1Sl9YZWpVUGNxMWNJZ2kxd09vZ1Qw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-28T01:05+08:00",
+          "atNote": "Sun, 27 Dec 2026 16:00:56 GMT",
+          "text": "China Wants AI Companion Robots to Have an Emotional Kill Switch to Stop Human Dependency - www.techtimes.co.uk（www.techtimes.co.uk）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "www.techtimes.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHpOd2V4SWIwcHdqX0NIa2NGd3llbWlNR25yU0Y0NXlIZGNtaW1MYTRQcG9NNkp0ekR0Ym9fdlg1LWJqMDZRMkt5eEdiU2xTYWI2eDI3ZThvVXNvWUk4SjJmdmNnMjBZUEJBQzk5NHRGRWVQbzlDQVV0VzNGdlhGRU5nUmxlZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-28T01:05+08:00",
+          "atNote": "Sun, 27 Dec 2026 17:00:00 GMT",
+          "text": "Everthine Brings Its Interactive 3D AI Companion to CES 2027 - PR Newswire（PR Newswire）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PR Newswire",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdHVjkyc1dUWFJidmw4VjFSbDByakdiRV9tSE1ZMFdkNU5QT0taZXVOSG5FdmpoUzZQZ3lPM2NsaUVXSkVjeEJuWE1iYXZ3QWsxQjY3QUozeHRLQ0FfWkUtb2Y4THppTFliZHNWSWwzZ2k3ZUZ3ejduaWdPSzhPRHVveERNcWQwUzZySkxQeEVFQ1QtZ09QZmdLaW02VzFKMmdjR1h2c3pMdVhBaDJLZ2N5Tmp6MWM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-28T01:05+08:00",
+          "atNote": "Sat, 26 Dec 2026 10:29:18 GMT",
+          "text": "AI companion company to host event to 'lose your virginity to AI' - Mashable（Mashable）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Mashable",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92Um1RelFuRFBMaDN4THE2VnJKUFAzcGZ2blNNWnREenhUendhejMwN1pTQzcyR1VGc2l1a2hBWld5ZUx0LXRRN0F4NmhwdEVJOEdtZ29HRWlNYmUya2hTREJNNExpeFpERElSWkFFcw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-28T01:05+08:00",
+          "atNote": "Sun, 27 Dec 2026 13:09:24 GMT",
+          "text": "Samsung TVs need ACR viewing data consent for Vision AI Companion - ShiftDelete.Net（ShiftDelete.Net）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "ShiftDelete.Net",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlBlQ0NwMWlDQ2ttVjkxTTZFMmJySkVkaWNGblF2dy1sWlFFdjFGVnd2b2N5NHJLaFIwVkxZdlZIMWJwYkRjSmJGOGJTZ0c0OVk1N1pWb2xOSjFOMVUyTDI1NEhjZGljb2R1V0FIRWh3SmdjLXp3N2VwVy0wLWVwVXFRWGdzN0x3UFJjTkRKa0dSVUkyUVo0UDZ6OA?oc=5"
             }
           ]
         }
