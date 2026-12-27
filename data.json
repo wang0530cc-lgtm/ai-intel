@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-26T18:44+08:00",
-    "lastChecked": "2026-12-27T00:40+08:00",
+    "lastUpdated": "2026-12-27T11:26+08:00",
+    "lastChecked": "2026-12-27T11:26+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-27T00:40+08:00",
+    "checkedAt": "2026-12-27T11:26+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-27T11:26+08:00",
+      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-26T18:44+08:00",
       "text": "第 #4/#5 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-17T11:54+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-17T06:39+08:00",
-      "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -2009,6 +2009,54 @@
               "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYkhORWpfN0V6WWwweU5rc214SkU5LVRXWXUxdHBSSElQekwyT3ZSSU5FLXJlQXhfdVdQU1FYVjdONWxHcmg3MFFYTmdfRm1pMGhNZjBxdG5BRE9ORHJRbG9Gd01KVEFrd1VrSTZKeXNOMlBBUzhBOEw4NVdfa3hmenFQZlU1RjByWWZUWVRYVDk2Nm1PTU01OWsyc3NyUkhaUHVsMVdsRzJ4bVh3SDh3QVdQN3hxcWtqVVlONDUzaGdJMEZDNEE?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-27T11:26+08:00",
+          "atNote": "Fri, 25 Dec 2026 04:20:51 GMT",
+          "text": "AIキャラクターはどこまで進化したのか？ 国内外60件を調査した「AIキャラクターカオスマップ2027」を公開 - PR TIMES（PR TIMES）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PR TIMES",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ba0lZSUFuYUVDTTdubGtYM1hRNV9jNi16bFhpNGpNYkgydmN0eFl6Y2NLMnY5bEVGdkhuWlkxMmhpcnpQMDBUSVJQM1oyTDhDbzJqRFFjakp6X2NfRndMMmhmbHBDNERSUWFz?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-27T11:26+08:00",
+          "atNote": "Fri, 25 Dec 2026 09:35:23 GMT",
+          "text": "梶裕貴、自身が手がけるAIキャラクター『梵そよぎ』に困惑 声優とAIの新たな共存モデルを切り開く挑戦が認められ受賞 『Public of The Year 2026』授賞式（オリコン） - Yahoo!ニュース（Yahoo!ニュース）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQNFRwR19mY0Y1elMxOGxyUklsTkdQc1ZNY0x2M3B6WTZFUnNGN3l1SEUzT3BBc29ZMmVvY2lXZEJIdi1zUjNOLWRuZlM2WkM3amJReGlubF8xNVpJQk1lVm5HWVdiTjZvLXJoUzhnbXBadUI4Q05ma0xRYThFUXM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-27T11:26+08:00",
+          "atNote": "Fri, 25 Dec 2026 20:28:57 GMT",
+          "text": "梶裕貴、自身の声から生まれたAIキャラクター「梵そよぎ」と共演 「親のような気持ち」 - 山陽新聞（山陽新聞）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "山陽新聞",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50aG5hdG1tZWp4QnZIOHZ5Rk9HcWNKcVJiVUVqZ0NvdDRYSkdyUmdza2hmNjJpQ2FycVZCdVZTRjNka2RySGJGa3JRbXNwQTRPbnVKODVfSFlIWXA0VkE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-27T11:26+08:00",
+          "atNote": "Fri, 25 Dec 2026 05:45:00 GMT",
+          "text": "AIキャラクターはどこまで進化したのか？ 国内外60件を調査した「AIキャラクターカオスマップ2027」を公開 - Excite エキサイト（Excite エキサイト）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Excite エキサイト",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yR2lfSHFvdlZya215OGtlV0Ztc2tUY0xqZGxnQ09Za3B1S1N3Z2laTXZWWUJuUzRFMnJpSGFrYjRrQ0xWLTVYVDdDZWpZbXVvVVdIT3F3TWNZSXBVN1hmd0NVeDY0ckVwR3JnWDJabUx5UWFDWUNfbFZhaE1pUWc?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2253,6 +2301,18 @@
             {
               "label": "서플 뉴스",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVWZLV29lRUlIQTNYMTN2WHhPU3NLRXFyQlRtczdxNW85aHFKNFN2QkR2bnBxOWN5OWJPRHJfVHNFOHJlajF3Y0FRNDI2WG42S2dhdFdlN3o5eVMz?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-27T11:26+08:00",
+          "atNote": "Sat, 26 Dec 2026 20:00:00 GMT",
+          "text": "매출 15배 키운 '뤼튼', 1조원 몸값 관건은 '수익성' - 뉴스후플러스（뉴스후플러스）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "뉴스후플러스",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xblZVYVdzUGN6WHR1cV9vSlhHT3AxTlBUcTJ5VGFxaHJzams4S2V0VF84dDlqdGVxc1B6X21pd3pGT2s2aV91Z24xcGU0MFR2QTk2R3BKNlhoZ1BZd2s4TVhQWUNXdVIxM01TMmJB?oc=5"
             }
           ]
         }
