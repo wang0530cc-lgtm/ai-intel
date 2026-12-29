@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-29T21:38+08:00",
-    "lastChecked": "2026-12-29T21:38+08:00",
+    "lastUpdated": "2026-12-30T04:57+08:00",
+    "lastChecked": "2026-12-30T04:57+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-29T21:38+08:00",
+    "checkedAt": "2026-12-30T04:57+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-30T04:57+08:00",
+      "text": "第 #5/#0 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-29T21:38+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,51 @@
     {
       "at": "2026-12-19T22:56+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-19T17:03+08:00",
-      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "tipsy-legal",
+      "title": "Chinese AI Companion App Tipsy Chat Doubles to $1B+ on $30M 5Y Capital Round Despite Apple Ban - AI Weekly",
+      "category": "监管诉讼",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Tipsy",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Tipsy 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "监管诉讼",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-30T04:57+08:00",
+          "atNote": "Tue, 29 Dec 2026 10:58:03 GMT",
+          "text": "Chinese AI Companion App Tipsy Chat Doubles to $1B+ on $30M 5Y Capital Round Despite Apple Ban - AI Weekly（AI Weekly）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "AI Weekly",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmpaUHZGQUxIR1Z0eDdVeFVFSmR5cU9Ca0RrS25jMXR6UkktNmI4U2xnRFo2TThnQnU4TGtQbXpiWWwwX092dm1BWS0yZ0QzTlliaUQtc2F2YWFYd0Z3NFpQWkhXUFBkZFI5eXA1amxacWFrQThWRmtUZnpST3hQcEYwWXhIUU0tWllxUERsYVJtVWhYTU8zSkhRUmdlYV9VREE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T04:57+08:00",
+          "atNote": "Tue, 29 Dec 2026 03:51:17 GMT",
+          "text": "Apple-banished AI companion app Tipsy Chat hits US$1bn valuation - China Labour Bulletin（China Labour Bulletin）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "China Labour Bulletin",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXp2d3R2TFZEWHdpNlppZ21SN0xTLU56ZXRGSTJWSkFBbFpGcTZKbWQ4MEFQN1ViZUhPWGlZOHpuTTRQYUsyTEh1WEFseExtNmV3cmxWMWxJQWYxRE1XUy00UVdHb0EtU3lhZ0VlY1V2a2lYY25oV3ZfRmxoS21hTHkxVzRISC1rYTMxSW5iLVh2VUlOaGRQd250NGJJbFE?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "tipsy-policy",
       "title": "Apple-barred Chinese AI companion app Tipsy Chat reaches US$1 bln valuation - The Standard (HK)",
@@ -1169,6 +1211,18 @@
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxadVgtMWZXalc4cUI1QmRObUppOE5yUjQ4OU5TckNCZkpSMkxkMTA4b0hxdmxQWWtBMkVvR0pfb2ZtNldVVGVickxDQ2JIdEQ5dlE4R3NweWZLUThxNF9VSHY0cFkxZDgwRTduSVRNMTNkOWlLOV9VRU1pclNfM000bEQxQTVxWHM0Q2tJTFIyaWlrSWc?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-30T04:57+08:00",
+          "atNote": "Tue, 29 Dec 2026 17:22:23 GMT",
+          "text": "Attorneys General Get Privacy and AI Safety Protections in Character.AI Bankruptcy Sale - San Jose Inside（San Jose Inside）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "San Jose Inside",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3JlTXFVSDVpc2lVc3k0STB2QXZqLWRXVDBNbmk0SnhhVVRRVEozbFZlangxNGlOemxBSUk0T2tZZVFJaHhZZm54WExZeEdmQUdIRjVoa3BGNXpvWEhLUDhsYkk4RGRleW5oTjBsS3EyYkVjemFMTnJ2cDF6NElmS3NxM3JiOWs1MjhHRmlYRUJremdTckZvb0hxMmxXQWFNcHBDaDNEa2lBS0NRMmFZQWVYa25JYnBSSVJQdUE0bDc?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -1365,6 +1419,18 @@
             {
               "label": "Yahoo Finance",
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm9NS2dHb2VuMHpTcjNjUkJwVDZHZWVfdlc0N1h0MEZZUzh4THRycE9XaHhVRWlmZGhrZnhtR0tiYzBMNWRNXzZsYk8xRWE1alE5b1dvdTZRWlB3S3Z2NnNZR1F5QmhfNkhfenNVRlNaVVlTbWI0QnF6dnJ2LV90clBLcHFMUnRCRHZCRTk3TDVzejdDZ1F4OHltcw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T04:57+08:00",
+          "atNote": "Tue, 29 Dec 2026 14:00:00 GMT",
+          "text": "California to Ban AI Companion Toys - ForkLog（ForkLog）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "ForkLog",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1SlBKaDZZT2VUclN2ZFA4dWpURXlBNExDNGFCX29rX3dod004Y2pyX2Q4d2VoMGRtOFNINzU0MU5VWGR2V3JScGxzTlI4RnV0ZFNxc0hPWUM0aHVYVTVnQjBQY0t0Z2h4bW1Z?oc=5"
             }
           ]
         }
@@ -3285,6 +3351,18 @@
             {
               "label": "CT Insider",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRll0ZlJ0ZmYwRGx5d0tyUi1Scm5ocGNvcU8tcF9Ub0xSczRqYkozNVMtT1VQcDhNRDdtdXFpQzl2bUR5dC00SHZyVmt4dUs3TmlyUExteHJpcnAteWcwYi1kTktMeVYzc1F0Z191NThaUko1MG5la3lnSEpKT3Y4ekxqdHlFY1o3MGItb0lRY0dreElJRl9FOTREQ3ZOdl9zcFI0Q1F4Qy1Xdw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T04:57+08:00",
+          "atNote": "Tue, 29 Dec 2026 17:02:51 GMT",
+          "text": "Character.AI wants to hold the pen on who gets paid until May 10 - PPC Land（PPC Land）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "PPC Land",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzZhRlpMOHZ3azAzOUdHSjBtR0NNSGg1SVJOSmlmNklsRGlyY3cwVC1oQ0JTbFlpNnRQTk1BYVQ3WXJNeVhLRXdoYlpHVXNPLVVQdl8tY1dmM0w0TE56Mm43cFBoWUZYZzJDaTVHdngzb2dFUWdIV3lXVGEwVmM4dDBBbnFtOGhUdXc?oc=5"
             }
           ]
         }
