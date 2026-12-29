@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-29T07:01+08:00",
-    "lastChecked": "2026-12-29T07:01+08:00",
+    "lastUpdated": "2026-12-29T13:17+08:00",
+    "lastChecked": "2026-12-29T13:17+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-29T07:01+08:00",
+    "checkedAt": "2026-12-29T13:17+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-29T13:17+08:00",
+      "text": "第 #1/#2 格扫描：新增 1 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-29T07:01+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-19T11:06+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-18T23:56+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "tipsy-policy",
+      "title": "Apple-barred Chinese AI companion app Tipsy Chat reaches US$1 bln valuation - The Standard (HK)",
+      "category": "政策与审核",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Tipsy",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Tipsy 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "政策与审核",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-29T13:17+08:00",
+          "atNote": "Tue, 29 Dec 2026 03:51:17 GMT",
+          "text": "Apple-barred Chinese AI companion app Tipsy Chat reaches US$1 bln valuation - The Standard (HK)（The Standard (HK)）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Standard (HK)",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMzVvNzJQYmNYdWpSaUlaTXJRdlEyVzUxVnFFZUpLREt0TjVJdl9RbWhlR1ZIamRjRWFlUTQ4Xy0zZkQ0bjlkNmlLdHJWOEF1TUpLZWRkZldOWTUtV0NkTnNSQWFoa0FCbHhCLXJCT0wtR3lFSnhmeXlSakJXRDZfOUl1X1J3NUIwTkdKVk9rUzhzWTVVSDZWazRCTVZpNXRqQU8xUWwtU2lCbXhwb29EZnVON2ktZHVSbEdPNVdobW1UYS1ta3lF?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "muse-animates-grok-sesam-capital",
       "title": "Elon Musk’s AI ‘Grok’ Officially Arrives on iPhone CarPlay - آي-فون إسلام",
@@ -435,6 +465,18 @@
             {
               "label": "Newswire",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaV9ZVW5DQWZaMTljTXBCN2FGR1BLVm1DUldqTWlqNkJvSnVMQlJQZnI0VFBZZmU1ejE1YnJFbUdpN05PYVZyVjNKaERJVk0yVTlXRWk1aFhjU0RfNFNTOGlxMk4yUzd0ZmdmRHRTdVJvT0RDYXFTUkNNNW9BVlotUkRod3FEa3h2REg0LS13Vy04OVNSNWNyVHNFMEw2QVBocWpzTDVpUXN4aE1TMnhlTDVjbmhubHlmU1YtMk9DMDI3TXdqQURtelE1MGxibTZNTTc5RkRjbHV5TjZ0czRISEdIX0E?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-29T13:17+08:00",
+          "atNote": "Tue, 29 Dec 2026 03:43:08 GMT",
+          "text": "AI Character Chat Apps In-App Purchase Revenue Hits $760 Million: 194% YoY Surge | 2026 AI Companion & AI Character Chat App Market Insight - 36Kr（36Kr）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "36Kr",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PNHpReUg2anlVYno1WGVlM2tVb3JRUUxzaWlXN3lURnVIQjhVT3pVLXVzUFd3YTNpZUZYUlA4M3NPa0xSSWVza3BfbUl2aUtRZ2lv?oc=5"
             }
           ]
         }
@@ -1311,6 +1353,18 @@
             {
               "label": "EIN News",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTnZVUVAzbHFiT202NEVxdlp5UFBuNVRnUDJCODN0S0xDRFkxSVJ0czRLTi1vNXpwLS1PeWFZYnhlc29waURlb09zMmV2X04xREJvN1ZZSHpVY3dFTlVjOXdwc0RuZnpYcDVuVnBQQ2VkaHdCTnN1X2JfSXhLY1JMRGpZY2lZWFRyQnRMYkpNOU9HTmppSFJ6cmJ2bXFzdnJ1Z20tMU5UWWZXQjdla09pY2J3NWFLanpWd2pJRU9BdGViUHVNTFhnTUgyMGVzcEtm?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-29T13:17+08:00",
+          "atNote": "Tue, 29 Dec 2026 01:26:00 GMT",
+          "text": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value - Yahoo Finance（Yahoo Finance）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm9NS2dHb2VuMHpTcjNjUkJwVDZHZWVfdlc0N1h0MEZZUzh4THRycE9XaHhVRWlmZGhrZnhtR0tiYzBMNWRNXzZsYk8xRWE1alE5b1dvdTZRWlB3S3Z2NnNZR1F5QmhfNkhfenNVRlNaVVlTbWI0QnF6dnJ2LV90clBLcHFMUnRCRHZCRTk3TDVzejdDZ1F4OHltcw?oc=5"
             }
           ]
         }
