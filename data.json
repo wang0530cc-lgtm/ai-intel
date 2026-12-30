@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-30T12:09+08:00",
-    "lastChecked": "2026-12-30T12:09+08:00",
+    "lastUpdated": "2026-12-30T19:48+08:00",
+    "lastChecked": "2026-12-30T19:48+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-30T12:09+08:00",
+    "checkedAt": "2026-12-30T19:48+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-30T19:48+08:00",
+      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-30T12:09+08:00",
       "text": "第 #0/#1 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-20T10:50+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-20T02:58+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "crack-legal",
+      "title": "Nio Wins Damages in China Court Case Tied to NOMI Crackdown - Electric Vehicles",
+      "category": "监管诉讼",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Crack / キャラぷ",
+      "region": "全球",
+      "status": "进行中",
+      "judgment": "Crack / キャラぷ 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "监管诉讼",
+        "全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-30T19:48+08:00",
+          "atNote": "Tue, 29 Dec 2026 17:04:53 GMT",
+          "text": "Nio Wins Damages in China Court Case Tied to NOMI Crackdown - Electric Vehicles（Electric Vehicles）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Electric Vehicles",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGVZVklvclcxMXNhaGpJVTcydk5yVzczVWJqME5BcGs2WGRXZHFBY0l5aEoxZU80SzBaMHN5bFVaejRUSlpxSkV5Ul96THNzUWlRNlBmbXVPRzc3UnhJT190TUdZWkdrVGlTeERJbG9vVkQ0NGF4clhxYlZnN1VRQ1M5NDdLcU9MV245ajljSTJuT3BzRE1kag?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "tipsy-legal",
       "title": "Chinese AI Companion App Tipsy Chat Doubles to $1B+ on $30M 5Y Capital Round Despite Apple Ban - AI Weekly",
@@ -2423,6 +2453,42 @@
               "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43OGhuZ19peVRERUFSTUZxUldWMDBDTi1nZXBQVExVM0VrZEkxVmxlWFBHbDE3ZjZ3NmRjUnJWSXllZTVDaFljQXo1UkcyVThpdnQ4aGNwWExlamhHaWZzU3hpWGVUNjVO0gFsQVVfeXFMTnYzQmV4Uk4yYzBiTkFVdXY1VFhZOGJGakFpWWFnTTBMRlN1TG1GVVpNZ1BockVwa0VRS0Uyel9aTUJ4N1VJRFN4Xy0zcjlEZTM3a0YtazJqMXE4M1d4RlNjRTRTYmZMdkx0SGho?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-30T19:48+08:00",
+          "atNote": "Tue, 29 Dec 2026 17:28:33 GMT",
+          "text": "Best AI Character Chat for Sci-Fi, From the Captain’s Chair to the Alien Brig - STARBURST Magazine（STARBURST Magazine）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "STARBURST Magazine",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rcFVIcUo4aUoxMVVIbDFyUVJ2aVRsclZuVldXM0hSR3kxMGtwSjdGakFydm5jal9VemJEMW0tNnhxQkhXTDRHVUVvcUZmWVNXcjBRUjNwRGRtTDNXeWMtY0hNM2pNSU9XR1EzUlE3cmlnb1FkTDB5ZzljLVpOZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T19:48+08:00",
+          "atNote": "Wed, 30 Dec 2026 01:34:00 GMT",
+          "text": "United States Oil Ventures (USOV) - $0.000162 - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ucnpVM3diSG1ENXVicVNSQjhMXy1jNU9yUFhoMFVmTnhHaVVTOWlkQWtwb2l5eVA5UmhwT3BESmk2RFNBRThOTEJuTWV5RjlQcmM3SGc3WVZWWjJ5QjNDWXVHUzN1YnJRSnlJVDlGeEc3MnM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T19:48+08:00",
+          "atNote": "Tue, 29 Dec 2026 22:42:00 GMT",
+          "text": "Post Quantum Cat (PQC) - $0.0001753 - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRkI1dmZRSzNzYThtZUI0RDRnYWhKbllDYnkxekJHSk54TXlDZEo1Y0FCZXBLclJvemM3bmpDQmgwMjBzZzU4Z2huaTFkQ1dUT2VWU3ZidlZGT1gxaE1yY3RUQU41QkNxSkg5bjJZTQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2883,6 +2949,18 @@
             {
               "label": "DemandSage",
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ocDRQb2tHbldTb0V6Q0h4aU0zd3lJSFJpVjNXX2o5OTY3bkxrS2FNTUFzYTVndTllRHRjVG9ITzl3aG4tNndTdDN0VTdoUmtkNHVEYml5cmhPZw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-30T19:48+08:00",
+          "atNote": "Tue, 29 Dec 2026 01:49:12 GMT",
+          "text": "Cursor CLI (Grok Build) in Docker: 12 Steps, 70 Min - shattered.io（shattered.io）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "shattered.io",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2xIdmhKenBaczd2S2s0NWF4ZV9NR2k2bTRSNTBLemdhQWJzZ1B2MUp6LXlxd0FOWlVfYTUtZlFDUkNDWWlDOUlLV2FFMGx1WTJDR3pyY0lfb3ZaQktnZ2R2SlBnZnNVUEpxTUx6TXpOWEFlWmtCQXNrZ3RpUUpIZG0zWWJiVlpt?oc=5"
             }
           ]
         }
