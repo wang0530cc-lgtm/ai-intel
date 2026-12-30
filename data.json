@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-30T19:48+08:00",
-    "lastChecked": "2026-12-30T19:48+08:00",
+    "lastUpdated": "2026-12-31T02:45+08:00",
+    "lastChecked": "2026-12-31T02:45+08:00",
     "trackingSince": "2026-11-01",
     "scope": "六格轻量轮跑 #4 已跟踪产品点名 + #5 追踪站与新品 · Apple 10区实测（12 款）",
     "gaps": [
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-30T19:48+08:00",
+    "checkedAt": "2026-12-31T02:45+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-31T02:45+08:00",
+      "text": "第 #4/#5 格扫描：新增 1 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-30T19:48+08:00",
       "text": "第 #4/#5 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-20T16:52+08:00",
       "text": "第 #5/#0 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-20T10:50+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "tipsy-store",
+      "title": "Tipsy Achieves Unicorn Status: AI Companionship Sector Unveils 2024 Year-End Performance Report - 36Kr",
+      "category": "商店变化",
+      "importance": "重点",
+      "line": "产品",
+      "product": "Tipsy",
+      "region": "全球",
+      "status": "进行中",
+      "judgment": "Tipsy 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "商店变化",
+        "全球"
+      ],
+      "nodes": [
+        {
+          "at": "2026-12-31T02:45+08:00",
+          "atNote": "Wed, 30 Dec 2026 00:33:37 GMT",
+          "text": "Tipsy Achieves Unicorn Status: AI Companionship Sector Unveils 2024 Year-End Performance Report - 36Kr（36Kr）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "36Kr",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PZGc5Z085Nzg4NHhOcEw4a1AzRXVORGw1LU84bDhWcUtrQ1kzRzJlR3FHWFdmbkxiTk15eVEzSHE2T2ZpbzBxcXNUOU1pcnhzVEo4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "crack-legal",
       "title": "Nio Wins Damages in China Court Case Tied to NOMI Crackdown - Electric Vehicles",
@@ -2487,6 +2517,30 @@
             {
               "label": "Bleap",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRkI1dmZRSzNzYThtZUI0RDRnYWhKbllDYnkxekJHSk54TXlDZEo1Y0FCZXBLclJvemM3bmpDQmgwMjBzZzU4Z2huaTFkQ1dUT2VWU3ZidlZGT1gxaE1yY3RUQU41QkNxSkg5bjJZTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T02:45+08:00",
+          "atNote": "Mon, 28 Dec 2026 21:31:20 GMT",
+          "text": "Aging Matters: AI now used to help caregivers, aging adults - The Apopka Chief Newspaper（The Apopka Chief Newspaper）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Apopka Chief Newspaper",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3E5X05CQTl0UmptdzNLYUFNQWpzOGwzWEkwRmp3dl81TUNkMGpERTNYYVdCS3RXUzdYYnZrQW44RnVtaDRtMy12TGs4VXF5Vk14WGhtOWxpSnZ5eDBBRnBrS0lGV0h4QVVaaFlRYkM2Y1pwR3AxclEySUNmaVJOWDlvVkphVzF2T0tEbg?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T02:45+08:00",
+          "atNote": "Tue, 29 Dec 2026 23:45:00 GMT",
+          "text": "Assembly Price Today, Historical Data & Market Cap - Bleap（Bleap）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Bleap",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lQ2wxeUdBVHFZOTFFMncteU44YzIxMVZyd0xnLWRlUHpDZ2NNMWQ2TkhxbVJjdTB5b2VCQnhsaXh2TVVRQ1gxM2oxTDRwcGV6MlhNZ3pRVkkwX1RCR1Rrb1lOTQ?oc=5"
             }
           ]
         }
