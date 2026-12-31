@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-31T12:20+08:00",
-    "lastChecked": "2026-12-31T12:20+08:00",
+    "lastUpdated": "2026-12-31T20:34+08:00",
+    "lastChecked": "2026-12-31T20:34+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #2 社区外圈 + #3 韩日媒体 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-31T12:20+08:00",
+    "checkedAt": "2026-12-31T20:34+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2026-12-31T20:34+08:00",
+      "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-31T12:20+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-21T18:24+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-21T11:08+08:00",
-      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 2 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -2555,6 +2555,42 @@
               "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pdmctYVlLbmFvdnBGRTBOSGdQb3JSeTllbUdubEROOU5ORHFfTDhDVm1Hdy1OSDZiYWF0Q3dvRlJqN1d0Zm1nVkkzVHBzejl6UHk2SXQ1SEhxS0NtVGpjRdIBeEFVX3lxTE1JLVdfaFZIeGNQR1E0aTZKSm5Ka2syaFh2QUQyVGs1UXlKcWFiS0h1d0lXMGw4b21nX2J5U0E1R2hUdTVkSms2SnltUTA4bjRZb0Mway1mSnJsbm9ySWc3SVF4M2Q1UzBESG54cFlGQzlRWXU1V2Q5VA?oc=5"
             }
           ]
+        },
+        {
+          "at": "2026-12-31T20:34+08:00",
+          "atNote": "Wed, 30 Dec 2026 05:27:11 GMT",
+          "text": "韓 AI 캐릭터챗 1위 '제타', 애플 앱스토어 복귀…연령별 대화 기준 손질 - 전자신문（전자신문）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HQ2l5Wm9YVWdadnJoSVVtd1VoMWczXzNXLXR2MHc4dGlwVFAzYm9UR195R052NHVZSUo0RzRNZlRaOEw1UzRiOGFrQlJZdw?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T20:34+08:00",
+          "atNote": "Thu, 31 Dec 2026 02:00:00 GMT",
+          "text": "SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新 長期記憶と音声合成を強化、声優陣のキャラクターとの対話がより自然に - 株式会社インプレス（株式会社インプレス）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "株式会社インプレス",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81Z3djTzFnb1VMY0xGQ3hsVUxEbHBPWW14cTlNQnVleThjc21GTWY4dy0tWjQwQ2xSbXZDaTk3cEpyVExDTDZfbXVXbmx6XzN5OHNHZFIyblliWUphdm1iMlJoVQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T20:34+08:00",
+          "atNote": "Wed, 30 Dec 2026 02:20:55 GMT",
+          "text": "中学生のAIキャラクターチャット、月間累計利用時間がKakaoTalk・Roblox上回る - 디지털투데이（디지털투데이）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVBnY00zQlBQeEg2R2VETVcyMkNlT25hR1I1d3JwU1hXdWlhMzlpUG8yamluUmQ4ZHFWc3Zod0pIMkNNT2ZUQUJHcEZtVUV6T2NGNlpObzdDa0xwUFBLNHF6dk12SWxqWHpNWXVtV0s4NWlmdS01OXNnb3M3V2JrVF9RQURPY2tTQllzLS1yQTFmRzYwdkM0UUlpeE94dzZnN2JIVGhSZ0Z5dDB2U1dJYWh6Mkw1N01CY215TlVEZnBrUGptdUxYdXZZWQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2907,6 +2943,30 @@
             {
               "label": "매일경제 마켓",
               "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GU01NWFlYTW5GWkVKQUtGX1BaYTZ4dWJ4M0xOdVpYQTBnZXlVZVlhbFJWYzl5OWxkQk1MelpTZEJPVDMwV05jNG41V21xWEFtYlE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T20:34+08:00",
+          "atNote": "Thu, 31 Dec 2026 07:06:33 GMT",
+          "text": "“선정성 논란” “과도한 검수”…뤼튼 ‘크랙’이 마주한 딜레마 - 매일경제（매일경제）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5weUhWSFpGU295NVAzaERWQWJCRXlSSUJqMmktUzJoaG5XeU8tSlJTZHFwRDNTenBQc2EyWURyOVZuUjVjOFQ5a0Ntb08xQ3d3blloTmZ3?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T20:34+08:00",
+          "atNote": "Tue, 29 Dec 2026 14:06:58 GMT",
+          "text": "‘출산 형벌’까지 등장한 AI 채팅… 뤼튼 “무겁게 받아들인다” - 천지일보（천지일보）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "천지일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UZDFGMzVEV0pLWmRVUzcwWXd5SjZ1ZzY1OGFGVkJzdm1FYzVROWNHM1FqdU00WkF5aHU1Yy04bGVpNG4wa29Nd3ZnbWdpbmFWWVBYUWdjeGlHdHFwVjZtUTNCVEZ3Vks1a2c?oc=5"
             }
           ]
         }
