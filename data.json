@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2026-12-31T20:34+08:00",
-    "lastChecked": "2026-12-31T20:34+08:00",
+    "lastUpdated": "2027-01-01T04:09+08:00",
+    "lastChecked": "2027-01-01T04:09+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2026-12-31T20:34+08:00",
+    "checkedAt": "2027-01-01T04:09+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2027-01-01T04:09+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2026-12-31T20:34+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-22T03:52+08:00",
       "text": "第 #5/#0 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-21T18:24+08:00",
-      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -753,6 +753,30 @@
             {
               "label": "36Kr",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54dmUzQmlmai1ndmhIUDNzWkVSRm1qYUtGNlFLY19OT3NqVmo0cFpZbGhVcE5lMy1icFBnVFNfenh4NWhMTG5CU2lFblpJbmVJZWtn?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T04:09+08:00",
+          "atNote": "Thu, 31 Dec 2026 04:26:00 GMT",
+          "text": "Meizu AI Cube: key specs of AI companion device leaked ahead of launch - Notebookcheck（Notebookcheck）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Notebookcheck",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjY2cVB6Vi1oWWtOUTJVeUxmMjJqMFYtTmg2T0t0RzgxY3lhd2cxcDRyeTZ6MHRPcHRrc1puVGF1Q3Y1aTlLdFdYbk5ZZU05QV9sbkhHMnRyRGhuR1VQWnJiNUNOdldnRWFaLWJKTzJIR2FYMk03VWFrU0NESGZ0TWJ2dkU0bnRKMnJwbzJlV0g3TXZvdS1wQ3Fxekhva1RpOUZzU2duYzlaMm1vLUR6X1JVNGo?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T04:09+08:00",
+          "atNote": "Thu, 31 Dec 2026 06:00:00 GMT",
+          "text": "What happens when your AI girlfriend gets a software update? - Stuff（Stuff）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Stuff",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yOWh6Ym50alFsS18wRERYMks5dlJObGNJVG1pSWtTazlPWkw2NWQzSmVGSTMxTWxHanNXWUhSbWR2NFNxeEUyTWs2VnRVNkx2am5nZjFndkFHWndoOC03LXhqb3FPN01YMC1NUg?oc=5"
             }
           ]
         }
@@ -1503,6 +1527,18 @@
             {
               "label": "ForkLog",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1SlBKaDZZT2VUclN2ZFA4dWpURXlBNExDNGFCX29rX3dod004Y2pyX2Q4d2VoMGRtOFNINzU0MU5VWGR2V3JScGxzTlI4RnV0ZFNxc0hPWUM0aHVYVTVnQjBQY0t0Z2h4bW1Z?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T04:09+08:00",
+          "atNote": "Thu, 31 Dec 2026 18:59:39 GMT",
+          "text": "Washington and Connecticut AI companion chatbot laws take effect Jan. 1 - MLQ.ai（MLQ.ai）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "MLQ.ai",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWJqNF9qRTNORXpXcVkxc05zLTNXektRTUlXYmFSbVRKVjNwNzdzLWJIbE5GQXFkVnV0dFNOZ2sxbEM2eGZ0enVHNnhRZzZEazRxUDJ4LTdiZ18tTGdkcnhpVVVja0FRSDhjMjd6N3ozVFRKU2habmF5Qk5pTl9jMU5WWDlabGNZTXFDckdOZVBkX0tQTHc?oc=5"
             }
           ]
         }
@@ -2589,6 +2625,30 @@
             {
               "label": "디지털투데이",
               "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVBnY00zQlBQeEg2R2VETVcyMkNlT25hR1I1d3JwU1hXdWlhMzlpUG8yamluUmQ4ZHFWc3Zod0pIMkNNT2ZUQUJHcEZtVUV6T2NGNlpObzdDa0xwUFBLNHF6dk12SWxqWHpNWXVtV0s4NWlmdS01OXNnb3M3V2JrVF9RQURPY2tTQllzLS1yQTFmRzYwdkM0UUlpeE94dzZnN2JIVGhSZ0Z5dDB2U1dJYWh6Mkw1N01CY215TlVEZnBrUGptdUxYdXZZWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T04:09+08:00",
+          "atNote": "Thu, 31 Dec 2026 08:51:52 GMT",
+          "text": "A son's worry, an AI solution: Avinash Ranganath on building a companion for aging Indian parents back home - New India Abroad（New India Abroad）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "New India Abroad",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY3o3VDNmQkdZdE9DdlZVODZlM2NvWHc1U1Vxb3dGVXV6U0pqMjdqaENTRFRxSmJvVE82TGVVd1A0Sk1QRGtoVENpU2VlTTZKMFZNUFVxcjBRaTJyTUx5dDlEWHJEamhmZEUzTkVQblQzcUxEMkprdEdoREVObklkYXBFd3FkaXA2NFNPanpDYTJrTEtOMXY2V01CMjFzdi1lVEM3VV9jT3dfM0VkX2QxU3F5bTJwTjRyNzJ0R1ExRDM4T1RjbWZqR2JsM3NhUFNmcU5MZUxnbFpzcUJHSGh0NFY1SWxfVmM?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T04:09+08:00",
+          "atNote": "Thu, 31 Dec 2026 18:30:00 GMT",
+          "text": "The AI graveyard: a running list of projects and startups that didn’t make it - TechCrunch（TechCrunch）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5"
             }
           ]
         }
