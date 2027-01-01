@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2027-01-01T21:10+08:00",
-    "lastChecked": "2027-01-01T21:10+08:00",
+    "lastUpdated": "2027-01-02T04:52+08:00",
+    "lastChecked": "2027-01-02T04:52+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2027-01-01T21:10+08:00",
+    "checkedAt": "2027-01-02T04:52+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2027-01-02T04:52+08:00",
+      "text": "第 #5/#0 格扫描：新增 1 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2027-01-01T21:10+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,13 +347,39 @@
     {
       "at": "2026-12-23T03:28+08:00",
       "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-22T20:19+08:00",
-      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
+    {
+      "id": "character-ai-team",
+      "title": "Disney Forms Applied AI Team with Former Character.ai Staff to Build In-House Models for Theme Parks & Streaming - WDW News Today",
+      "category": "团队应对",
+      "importance": "重点",
+      "line": "组织",
+      "product": "Character.AI",
+      "region": "北美 / 全球",
+      "status": "进行中",
+      "judgment": "Character.AI 相关动态已收录，后续按关键节点持续跟踪。",
+      "next": null,
+      "tags": [
+        "团队应对",
+        "北美 / 全球"
+      ],
+      "nodes": [
+        {
+          "at": "2027-01-02T04:52+08:00",
+          "atNote": "Fri, 01 Jan 2027 16:52:59 GMT",
+          "text": "Disney Forms Applied AI Team with Former Character.ai Staff to Build In-House Models for Theme Parks & Streaming - WDW News Today（WDW News Today）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "WDW News Today",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelllaXl3dFBOZ2U5S2NqMFlqVU4tay0zMHlUaUJKb1BDQzNrTHMyaUw3WjhTSWx3YjkzOE1qWG84MGZxdkN0NENVUW1LYVhQUndpYmRvWnpSRjRLYUduN244V0ZSMEp2XzRSRmVtajNoQ3dQYnlJSWZMWk1MeGJaeGtmYXRsa3ZGRzk5MnllVjA3aC1wT2VXU1BwTnJpbHF0dUtOUm5VclVuSXpPT3p4WWp1b1FUVlQxMnkyeWFfZzh4NGtqb21mV0tSTE9kMm0zMnFv?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "tipsy-store",
       "title": "Tipsy Achieves Unicorn Status: AI Companionship Sector Unveils 2024 Year-End Performance Report - 36Kr",
@@ -1565,6 +1595,30 @@
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUJtUDE3YWZadklKTzJOckhRdEFvdWE0clNyVEpSMUZPQV9rTWZOeG5zOXZkeWc3ZFhicjVnY3hTb2EtRmdaeTh6bF9UTmV1UFdwWmlkQU5tUXJNR2toOHF5T192ejZ0T3k0OGMzQUFqSmJDaGFneXZqY09oUGlFQUhnaTZVeW0ybVBLSHdWZy12QjRoNjNZ?oc=5"
             }
           ]
+        },
+        {
+          "at": "2027-01-02T04:52+08:00",
+          "atNote": "Fri, 01 Jan 2027 11:18:53 GMT",
+          "text": "Washington Requires Hourly AI Companion Notices for Minors - The Defiant（The Defiant）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Defiant",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWY1Q3lmZHlNX3E0MDZHRzBNcm9lSXlXaC1ncWpXVDVXeW5hOVNKeWdIcUlEOFRkRDlQbk94Nm1wdTNHd21FZ1ZBNXNVd1dPT1JFVnBWWGFMTXFxYk1IbEpnME92Z3BmZTNmSXU2TjZnSzczdEM4SFUxTFdMOVhheDItTDlSdTFWWWNYUlhMYXhfMEFZcmpoZDE0TmFtNVNzTUE?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-02T04:52+08:00",
+          "atNote": "Fri, 01 Jan 2027 14:14:17 GMT",
+          "text": "Washington law requires AI chatbots to remind kids hourly that they’re not human - Crypto Briefing（Crypto Briefing）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Crypto Briefing",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NQjlXTm9zOUgwb0VIN0xrVXFfa2lzeHVDa09oT1IyYW1JbnR5eVU2c0l1aFhjNFdOdkFVWGdnWDhTWDVFdnNfbi02QjZzOWdKdUVNSC1TNU1rSFA1dkRDM0p1R1ZGc2dHSDJQNF9RRHAtTUtNdTRINQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2733,6 +2787,18 @@
             {
               "label": "BlogMickey.com",
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWROanBEWFBQQm5RNDVVXzNXV2FSa3RRZldwUGJTNGFwRTJUQWxha1lTRF9HV3l0MU5NWVlSUmJJbXNXS3ZBbVltSm1YMFIxSzZqc0VLdUd2dmdjLXYwVWRqNlB6OUxjQjBob1RUVlRXOEVTZmt4SVNSSmVUa0NOSGd4YXpRWmJIb2M1eUVVaElCU2hSVVpOOHJ2ZlpvckJLekhDYTZXUXU0WlQ5V0FpQnJSSzJwSUNVZnM4VUF3?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-02T04:52+08:00",
+          "atNote": "Fri, 01 Jan 2027 15:47:42 GMT",
+          "text": "The dark side of AI empathy - EurekAlert!（EurekAlert!）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "EurekAlert!",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZHJkN0RHTmZMN0xYTUg4b3dqZmNGek5UN2FOdThRMmV5LUYtRlo0RDc1S3pxaFhpQlhFNjBhT2dSMW0wVS1rWHlJOEVoeWVqSEFCNnBNdFpNSmxE?oc=5"
             }
           ]
         }
