@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2027-01-01T12:38+08:00",
-    "lastChecked": "2027-01-01T12:38+08:00",
+    "lastUpdated": "2027-01-01T21:10+08:00",
+    "lastChecked": "2027-01-01T21:10+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #3 韩日媒体 + #4 已跟踪产品点名 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #1 主流媒体 RSS + #2 社区外圈 · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2027-01-01T12:38+08:00",
+    "checkedAt": "2027-01-01T21:10+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2027-01-01T21:10+08:00",
+      "text": "第 #1/#2 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2027-01-01T12:38+08:00",
       "text": "第 #3/#4 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-22T20:19+08:00",
       "text": "第 #1/#2 格扫描：新增 0 条事件、追加 1 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-22T12:52+08:00",
-      "text": "第 #5/#0 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1553,6 +1553,18 @@
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWJqNF9qRTNORXpXcVkxc05zLTNXektRTUlXYmFSbVRKVjNwNzdzLWJIbE5GQXFkVnV0dFNOZ2sxbEM2eGZ0enVHNnhRZzZEazRxUDJ4LTdiZ18tTGdkcnhpVVVja0FRSDhjMjd6N3ozVFRKU2habmF5Qk5pTl9jMU5WWDlabGNZTXFDckdOZVBkX0tQTHc?oc=5"
             }
           ]
+        },
+        {
+          "at": "2027-01-01T21:10+08:00",
+          "atNote": "Fri, 01 Jan 2027 01:03:12 GMT",
+          "text": "California’s Ban on AI Companion Toys Takes Effect - The Defiant（The Defiant）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "The Defiant",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUJtUDE3YWZadklKTzJOckhRdEFvdWE0clNyVEpSMUZPQV9rTWZOeG5zOXZkeWc3ZFhicjVnY3hTb2EtRmdaeTh6bF9UTmV1UFdwWmlkQU5tUXJNR2toOHF5T192ejZ0T3k0OGMzQUFqSmJDaGFneXZqY09oUGlFQUhnaTZVeW0ybVBLSHdWZy12QjRoNjNZ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -2711,6 +2723,18 @@
               "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GMmRieHpMMVhuQ21EeTU1aWZKc1hoaHBXNk8zOXNrZTlOcFh1eGRhMXZjRkx5RDhqendVNGt6dkJmTkJacnJNR25sMWRaY0tYcWdGUFRhcw?oc=5"
             }
           ]
+        },
+        {
+          "at": "2027-01-01T21:10+08:00",
+          "atNote": "Thu, 31 Dec 2026 22:06:07 GMT",
+          "text": "Disney's New In-House AI Team Is Building Experiences for Theme Parks, Disney+, Hulu, and More - BlogMickey.com（BlogMickey.com）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "BlogMickey.com",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWROanBEWFBQQm5RNDVVXzNXV2FSa3RRZldwUGJTNGFwRTJUQWxha1lTRF9HV3l0MU5NWVlSUmJJbXNXS3ZBbVltSm1YMFIxSzZqc0VLdUd2dmdjLXYwVWRqNlB6OUxjQjBob1RUVlRXOEVTZmt4SVNSSmVUa0NOSGd4YXpRWmJIb2M1eUVVaElCU2hSVVpOOHJ2ZlpvckJLekhDYTZXUXU0WlQ5V0FpQnJSSzJwSUNVZnM4VUF3?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -3747,6 +3771,18 @@
             {
               "label": "PPC Land",
               "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzZhRlpMOHZ3azAzOUdHSjBtR0NNSGg1SVJOSmlmNklsRGlyY3cwVC1oQ0JTbFlpNnRQTk1BYVQ3WXJNeVhLRXdoYlpHVXNPLVVQdl8tY1dmM0w0TE56Mm43cFBoWUZYZzJDaTVHdngzb2dFUWdIV3lXVGEwVmM4dDBBbnFtOGhUdXc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-01T21:10+08:00",
+          "atNote": "Fri, 01 Jan 2027 02:01:05 GMT",
+          "text": "Answers to Frequently Asked Questions from Smirks and Pangs - character.ai blog（character.ai blog）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "character.ai blog",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSTdFcVd0UzBTTXlqd2l0VWZqY2tIbEZoSkZlb2NCRkNORFE2QzgyOGZFb1BnazBFZXJMTXN1SU81eURkRmZib1NWcjBnSV83YzROeXctejZLZlk?oc=5"
             }
           ]
         }
