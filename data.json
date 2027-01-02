@@ -2,10 +2,10 @@
   "meta": {
     "title": "AI 陪伴情报局",
     "subtitle": "全球 AI 陪伴与角色互动行业事实监测 · 商店 · 组织 · 监管 · 社区",
-    "lastUpdated": "2027-01-02T04:52+08:00",
-    "lastChecked": "2027-01-02T04:52+08:00",
+    "lastUpdated": "2027-01-02T12:03+08:00",
+    "lastChecked": "2027-01-02T12:03+08:00",
     "trackingSince": "2026-11-01",
-    "scope": "六格轻量轮跑 #5 追踪站与新品 + #0 X 热点新闻 · Apple 10区实测（12 款）",
+    "scope": "六格轻量轮跑 #0 X 热点新闻 + #1 主流媒体 RSS · Apple 10区实测（12 款）",
     "gaps": [
       "小红书与 Discord 需登录限制，仅收录已镜像至官网/X/Reddit 的官方公告",
       "The Information、日经为付费墙源，未读到原文的条目均标注「未核原文」",
@@ -52,7 +52,7 @@
       "hk": "港",
       "cn": "中"
     },
-    "checkedAt": "2027-01-02T04:52+08:00",
+    "checkedAt": "2027-01-02T12:03+08:00",
     "apps": [
       {
         "name": "Character.AI",
@@ -229,6 +229,10 @@
   ],
   "log": [
     {
+      "at": "2027-01-02T12:03+08:00",
+      "text": "第 #0/#1 格扫描：新增 0 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
+    },
+    {
       "at": "2027-01-02T04:52+08:00",
       "text": "第 #5/#0 格扫描：新增 1 条事件、追加 3 条进展，同步 12 款 10 区商店状态"
     },
@@ -343,10 +347,6 @@
     {
       "at": "2026-12-23T12:00+08:00",
       "text": "第 #0/#1 格扫描：新增 1 条事件、追加 4 条进展，同步 12 款 10 区商店状态"
-    },
-    {
-      "at": "2026-12-23T03:28+08:00",
-      "text": "第 #2/#3 格扫描：新增 0 条事件、追加 5 条进展，同步 12 款 10 区商店状态"
     }
   ],
   "events": [
@@ -1617,6 +1617,42 @@
             {
               "label": "Crypto Briefing",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NQjlXTm9zOUgwb0VIN0xrVXFfa2lzeHVDa09oT1IyYW1JbnR5eVU2c0l1aFhjNFdOdkFVWGdnWDhTWDVFdnNfbi02QjZzOWdKdUVNSC1TNU1rSFA1dkRDM0p1R1ZGc2dHSDJQNF9RRHAtTUtNdTRINQ?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-02T12:03+08:00",
+          "atNote": "Sat, 02 Jan 2027 00:47:00 GMT",
+          "text": "AI Companion Chatbot Laws Jan 1: Five States Add Minor Protections - www.mcgoo.com.au（www.mcgoo.com.au）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "www.mcgoo.com.au",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnZOZDgxN2xxZ0J4elBsM2JkMzJCUTh6WGtnc0xfMlpvVEh4eFdSMUFHQXpiQXdKbnBsSjBrTktJR0piVkxBQTZCQ1Y4YW1UZUR0RUJDRW9veDQwNzk1S3FHQTVpZEJZLWo4WS1wNkRJRGxGN2xPNWYwRUp6T0lBNzNWUlo2Z0gyNjRiZ2t6dkNjRUl5Wmc?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-02T12:03+08:00",
+          "atNote": "Fri, 01 Jan 2027 14:55:36 GMT",
+          "text": "Washington State Proposal Would Require AI Companion Apps to Remind Minors Every Hour - TradingView（TradingView）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFgxQnRCSUtzMG04VjZuR3JVNGs5cDhvRkRrNUlCclBiV3EyNTQydlRScUpsSGpIU3lHd00ybmhfRWo4czgzMWtwamppdVJ3Y29DX2gwX3AtX3Z0WkUyNkZMajBXdXlBOWt4MElrU2ZGVWVwcDQ3LTNLWHByV0JQVDdSZVFMT0tKMG5nTUNtZ1MtVzA4OFhWVFhTYVZRekkwUWFwbi1YLUlPLUdoY0hzX1JTdWduckFjMU1ZVjV1QnRxeklxdE1FRnpHcGdOazB4NThPcnNZSjBxMk4zN2hiemVR?oc=5"
+            }
+          ]
+        },
+        {
+          "at": "2027-01-02T12:03+08:00",
+          "atNote": "Sat, 02 Jan 2027 03:30:00 GMT",
+          "text": "Banned in China, facing lawsuits in the US, AI companion apps find a market in African users - Scroll.in（Scroll.in）。",
+          "verify": "已核原文",
+          "sources": [
+            {
+              "label": "Scroll.in",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZmJsV2UwUU44ZlR0UGx5NV91UE12LTlzbHBHVktEdDVVbk1RdXNHZ0JrY19xV0JtaDJGZWdHMlZrUC1UejJGQ3MtcFk1OG5vTEtPOVBDUmg2M25PQjNKNzRIbWJLUENqTmRfTW40aHNQZTd6VGQxbnFHX0pfUHNjVS1wVGVXcEN1R0VKblZZZ0Zac2N0bmEwbDgybDBNWDkyRGlnWjlRUmduMFFVRVZ5cDdtcE9LTWJWUW0ybV90Tl83d9IBxwFBVV95cUxOVWc0MDNxRzh6RTZzNFFlYnFwazFBWVBYOU1BSWt4U0F2U3RoQnN5Z3ZWZHFod0R4Vmh5Wk9ISldJVHFHMVhlaUVfZlVWRUNJenU2dVduYjZRZ2FMLXBMS2Q1Y0I4Y2JycjhHR1RsS1RmTnBDaXdyeG9TTWxBVzN2ZTVBSmFibGtMcHBiR0c4ak9XbFlYazF2STlNcmQxeGNSSmhJMzVaX2l6WjFFVFFNdmk4eGN1blNtN2ZpWVZoU1ktZ3JZczdz?oc=5"
             }
           ]
         }
